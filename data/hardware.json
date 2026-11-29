@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T19:44:10.621630+00:00",
+  "generated": "2026-11-29T06:31:27.326019+00:00",
   "query": "AI hardware OR AI chips OR GPU accelerator (Nvidia OR AMD OR TPU)",
   "articles": [
     {
@@ -10,25 +10,18 @@
       "summary": "Chinese AI chips to jump nearly sixfold by 2030, UBS says, as Nvidia woes mount&nbsp;&nbsp;South China Morning Post"
     },
     {
+      "title": "NVIDIA cuPhoton: GPU-Accelerated Scientific Data Processing - NVIDIA",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHh1NTJ0QVdnakQ4bENuSVBZNU5WTk85Qzhqdjh1SDdKV01YMEREVUtiNzU5NkVvYnVSbnFUZHRYUDNxdFp0RTY5OEhIaW9KcG1hdm9MQ1FzZ1VGMlpWalJFS0RsODBZZDVvMDd5OGJQQkVMS3dCaWFGeVhIMnhvd1EybWdtQWc?oc=5",
+      "source": "NVIDIA",
+      "published": "2026-11-29T03:00:52+00:00",
+      "summary": "NVIDIA cuPhoton: GPU-Accelerated Scientific Data Processing&nbsp;&nbsp;NVIDIA"
+    },
+    {
       "title": "Broadcom’s custom AI chips are becoming a real threat to Nvidia - Crypto Briefing",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4UDh3UjFaVE1WajBKbG1ORXhlN25wbHRaUXlidXZYb2dHQURzLWZrVDRELUI3RU5zR3NBUEx2UkF6dzFocndaZzI5a1FsRjl1amlONFZsekZXaThCbkYyako4dmtlUnhwQzkxTnpVT1RsaVNS?oc=5",
       "source": "Crypto Briefing",
       "published": "2026-11-27T17:20:04+00:00",
       "summary": "Broadcom’s custom AI chips are becoming a real threat to Nvidia&nbsp;&nbsp;Crypto Briefing"
-    },
-    {
-      "title": "Nvidia's Biggest Buyers Build Their Own AI Chips as Custom Silicon Set to Hit 20% of Market - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tMTJaSUREdUNFbFVISE1MZUctSkpGbTRjTXJqX1E5SDZqaHMwRXRVYTJpRHBBTFNseUU0S2E1WlNxd1Q1dFd4cnU5c2Z6TzdYSEQwcmpyeUZoaWdvSl94Q1dlckJzeEVQS0dyaFg1TzRPcXNWT0E?oc=5",
-      "source": "BigGo Finance",
-      "published": "2026-11-25T15:05:00+00:00",
-      "summary": "Nvidia's Biggest Buyers Build Their Own AI Chips as Custom Silicon Set to Hit 20% of Market&nbsp;&nbsp;BigGo Finance"
-    },
-    {
-      "title": "Amazon scoops up AI accelerator tech to keep chips busy at all times - The Register",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamM1eERYd1dVMXVUc1Y4eFZ2dGNGT3dWODg5U2NLZUkzN0FUZWs2WXRjWDJ3VE4xTWtfZjFBa1JEQm1PYUx6alJJcFVIQ0t6OUEzOG5qNHBLU1JwcmVXdUFleGY5VlY3aktVRzhWQmVxRTVLbUhmdW9BLUxWUDNOaGJBM3dhYUthd3drNjRRM0hlRVpXQTRveFVaWTM1elB6ZjAzMTF4d1FKREVZNV91aGRQTG9CbTVhNUJfRm9Cc3JqV2M?oc=5",
-      "source": "The Register",
-      "published": "2026-11-23T21:17:15+00:00",
-      "summary": "Amazon scoops up AI accelerator tech to keep chips busy at all times&nbsp;&nbsp;The Register"
     },
     {
       "title": "Intel’s Four-Year-Old Gaudi Chips Deliver 60% Higher Decode Throughput Than NVIDIA’s H100 in Qwen3.5-27B, As AI Software Optimizations Unlock Full Potential - Wccftech",
@@ -38,39 +31,18 @@
       "summary": "Intel’s Four-Year-Old Gaudi Chips Deliver 60% Higher Decode Throughput Than NVIDIA’s H100 in Qwen3.5-27B, As AI Software Optimizations Unlock Full Potential&nbsp;&nbsp;Wccftech"
     },
     {
-      "title": "Anthropic’s Chip Choices Could Change the Nvidia Story. Here’s How. - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSjFtUU1KVFJxZFBxOVh3ZXVGUXhacGJPMHFHUkNiOHRBdXAtYzJ1SE85TGFfTGxJLUZFT29BazRPSVRON3pReXlxNHhBWmlMRERTWG9Xd096N0hlYjhwWEhjSXlMVkt6WURsMlQ1cjAtbjE5d2FYRUlNX1BLQzFOZXVkSnE1QjhEUjJISE1Mcnkxc1hkV1hqYW5zV21PS2h2V0FUbXpaX3ViZTloVXE5dUZSVEFzNHlqV2N0Z21iQ0x2dUJfYVUxdkl2MVA4UzdReHNqUGJxY0pWQzJQY2Y2WUhR?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-11-25T20:54:49+00:00",
-      "summary": "Anthropic’s Chip Choices Could Change the Nvidia Story. Here’s How.&nbsp;&nbsp;The Globe and Mail"
+      "title": "Amazon scoops up AI accelerator tech to keep chips busy at all times - The Register",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamM1eERYd1dVMXVUc1Y4eFZ2dGNGT3dWODg5U2NLZUkzN0FUZWs2WXRjWDJ3VE4xTWtfZjFBa1JEQm1PYUx6alJJcFVIQ0t6OUEzOG5qNHBLU1JwcmVXdUFleGY5VlY3aktVRzhWQmVxRTVLbUhmdW9BLUxWUDNOaGJBM3dhYUthd3drNjRRM0hlRVpXQTRveFVaWTM1elB6ZjAzMTF4d1FKREVZNV91aGRQTG9CbTVhNUJfRm9Cc3JqV2M?oc=5",
+      "source": "The Register",
+      "published": "2026-11-23T21:17:15+00:00",
+      "summary": "Amazon scoops up AI accelerator tech to keep chips busy at all times&nbsp;&nbsp;The Register"
     },
     {
-      "title": "AI Chip Shortage: TSMC 2nm Hits 8% of Revenue in Q3 - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVY3VkJrY1d2VFhES2NoWkRSTEFUMTZzYkRMSjF0Ml9Ga2JIaHl6akJrXzZLa3ltUG8zbE1BSmEyazd2UmtQN0IyZlhsOXM5OGxXTUM5c2ExRHYwZjlneVlMdU1GeTdGdWJRM0lTRS16RmhwUHpkdUVRNm1LZmx3XzhMT0w?oc=5",
+      "title": "HBM4 Price Forecast: Up to $5.50 a Gigabit in 2027 - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDhfR0ltTVF6TElmT2o4QV9GaHp2OTVBREcxZlh1d3pGYzlkUmZxdk1BLXZNa0I2TXBCQ25FZnJaTy1zd19oLW5kT2h4TjB1bmxRZzEzUzVsSHFYSHM1a08tc3AyWUxkMG9KUFk2dXJEYVcwdDJCNThXNjZiY1RNSEdncWFXQ1Yyczh0UE9IMl8?oc=5",
       "source": "shattered.io",
-      "published": "2026-11-26T02:19:57+00:00",
-      "summary": "AI Chip Shortage: TSMC 2nm Hits 8% of Revenue in Q3&nbsp;&nbsp;shattered.io"
-    },
-    {
-      "title": "NVIDIA cuPhoton: GPU-Accelerated Scientific Data Processing - NVIDIA",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHh1NTJ0QVdnakQ4bENuSVBZNU5WTk85Qzhqdjh1SDdKV01YMEREVUtiNzU5NkVvYnVSbnFUZHRYUDNxdFp0RTY5OEhIaW9KcG1hdm9MQ1FzZ1VGMlpWalJFS0RsODBZZDVvMDd5OGJQQkVMS3dCaWFGeVhIMnhvd1EybWdtQWc?oc=5",
-      "source": "NVIDIA",
-      "published": "2026-11-25T18:59:45+00:00",
-      "summary": "NVIDIA cuPhoton: GPU-Accelerated Scientific Data Processing&nbsp;&nbsp;NVIDIA"
-    },
-    {
-      "title": "Google could build more AI accelerators than Nvidia sells in 2028, analyst claims — could push the company to use Intel Foundry to meet its goals - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNMExMVU1Ndm9iY3hNS0VCaWxpQzJaS28xenZlY21SSkNsTUhoY0FyUnZZUGlsNlFNVEZqYjFzMWJKNHR5cVZCNWNxalMwZWhMSjRUZ2RUYXZlcHA5aUs3Z2lOY2F5QVFYTmJZbnNicXplT2w2OUV4TmR3bS1rRjVWWFV0dEl0U1Z5cEdOVGhiMHVScVV2R0xaOFo2cWZhYlVleENGRlU4QldsVEh3Z1dNcGdrMlJxWjY1d0E5djJaRGpobWNyLXVRelU0bGJVbE5ZQk93MXh6T0tGR0RPQTV6dTBnOFotTTFrYmFDUjVwY3kyelF2UHVNaDV2OWpWZzVQVWN5MGpQRzhDblRJbmxFdjFQVC1DbnZ5ZGVCUTQ2OWpHMEI2ZExsYThqN2k5Rm0zNk5r?oc=5",
-      "source": "Tom's Hardware",
-      "published": "2026-07-30T07:00:00+00:00",
-      "summary": "Google could build more AI accelerators than Nvidia sells in 2028, analyst claims — could push the company to use Intel Foundry to meet its goals&nbsp;&nbsp;Tom's Hardware"
-    },
-    {
-      "title": "Intel Gaudi2 Tops NVIDIA H100 In Optimized AI Inference Benchmark - Dataconomy",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeDRCY1paOUVRUnZ3VE1MNlFRREJXdnExcmlGWkFsUzFya1FrYTdKU2ZDdkZJcGQ4WHpwMTdwbzFhRDJER3lmMWFyTFZpalY1cmc1bUxwSURCdnQ4S3o1d2dkUDZOQ2pXSlVUNnhOa0VrMy0zYzU5VDBOVndpcVlLTmtQUTlFb3pKQm5fS0N5WENwZ19q?oc=5",
-      "source": "Dataconomy",
-      "published": "2026-11-27T16:31:33+00:00",
-      "summary": "Intel Gaudi2 Tops NVIDIA H100 In Optimized AI Inference Benchmark&nbsp;&nbsp;Dataconomy"
+      "published": "2026-11-27T02:26:35+00:00",
+      "summary": "HBM4 Price Forecast: Up to $5.50 a Gigabit in 2027&nbsp;&nbsp;shattered.io"
     },
     {
       "title": "Chinese chipmakers claim nearly half of local market as Nvidia's lead shrinks - Reuters",
@@ -80,11 +52,11 @@
       "summary": "Chinese chipmakers claim nearly half of local market as Nvidia's lead shrinks&nbsp;&nbsp;Reuters"
     },
     {
-      "title": "UBS sees Chinese AI chips taking 88% of China's market by 2028 - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUxaZ0FlWXNGQWIzTVlQb1laOXF0YmNkaWdJcXlxclhVYU5jY2FmamxnWkpVSUR6UTEwaWFhNXpkaFZwMTVHbXRDUDFSYWxkd1o3V1BialVtSHNodERYOHI1dXhaczVrUE0ydDNkaVJsc0N3cTNGWENPVU5JSU9IMzZfVGdJT1Ji?oc=5",
-      "source": "MLQ.ai",
-      "published": "2026-11-26T08:24:13+00:00",
-      "summary": "UBS sees Chinese AI chips taking 88% of China's market by 2028&nbsp;&nbsp;MLQ.ai"
+      "title": "Intel Gaudi2 Tops NVIDIA H100 In Optimized AI Inference Benchmark - Dataconomy",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeDRCY1paOUVRUnZ3VE1MNlFRREJXdnExcmlGWkFsUzFya1FrYTdKU2ZDdkZJcGQ4WHpwMTdwbzFhRDJER3lmMWFyTFZpalY1cmc1bUxwSURCdnQ4S3o1d2dkUDZOQ2pXSlVUNnhOa0VrMy0zYzU5VDBOVndpcVlLTmtQUTlFb3pKQm5fS0N5WENwZ19q?oc=5",
+      "source": "Dataconomy",
+      "published": "2026-11-27T16:31:33+00:00",
+      "summary": "Intel Gaudi2 Tops NVIDIA H100 In Optimized AI Inference Benchmark&nbsp;&nbsp;Dataconomy"
     },
     {
       "title": "AMD buys chip startup that hardwires AI models into its silicon - CNBC",
@@ -94,11 +66,32 @@
       "summary": "AMD buys chip startup that hardwires AI models into its silicon&nbsp;&nbsp;CNBC"
     },
     {
-      "title": "HBM4 Price Forecast: Up to $5.50 a Gigabit in 2027 - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDhfR0ltTVF6TElmT2o4QV9GaHp2OTVBREcxZlh1d3pGYzlkUmZxdk1BLXZNa0I2TXBCQ25FZnJaTy1zd19oLW5kT2h4TjB1bmxRZzEzUzVsSHFYSHM1a08tc3AyWUxkMG9KUFk2dXJEYVcwdDJCNThXNjZiY1RNSEdncWFXQ1Yyczh0UE9IMl8?oc=5",
-      "source": "shattered.io",
-      "published": "2026-11-27T02:26:35+00:00",
-      "summary": "HBM4 Price Forecast: Up to $5.50 a Gigabit in 2027&nbsp;&nbsp;shattered.io"
+      "title": "UBS sees Chinese AI chips taking 88% of China's market by 2028 - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUxaZ0FlWXNGQWIzTVlQb1laOXF0YmNkaWdJcXlxclhVYU5jY2FmamxnWkpVSUR6UTEwaWFhNXpkaFZwMTVHbXRDUDFSYWxkd1o3V1BialVtSHNodERYOHI1dXhaczVrUE0ydDNkaVJsc0N3cTNGWENPVU5JSU9IMzZfVGdJT1Ji?oc=5",
+      "source": "MLQ.ai",
+      "published": "2026-11-26T08:24:13+00:00",
+      "summary": "UBS sees Chinese AI chips taking 88% of China's market by 2028&nbsp;&nbsp;MLQ.ai"
+    },
+    {
+      "title": "Maia 200: The AI accelerator built for inference - The Official Microsoft Blog",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUmpHZ054Y1Z4ZDRsZzh0QjBtSlhVaFJRTnFCSnhzbjlGSWNVVXhwb1E1S0ZOVTBzRXNpNzQ4QlVvY19UcnJrZDBTRVU3YWI5aXZmNXFYeHFIa01seUJfS0hjQVR4ZmMzOUcycFZYcVg4dVMxcWVyYUlrM3NjdWxFVjFkRXRGZGVaeVhQY2pYNFkycmpRNkNJ?oc=5",
+      "source": "The Official Microsoft Blog",
+      "published": "2026-01-26T08:00:00+00:00",
+      "summary": "Maia 200: The AI accelerator built for inference&nbsp;&nbsp;The Official Microsoft Blog"
+    },
+    {
+      "title": "AWS and NVIDIA deepen strategic collaboration to accelerate AI from pilot to production - Amazon Web Services",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMXdtQlo5RHBWTERFUzJQRFp2X25STU1JTExtX1A3aDMxVGpycWlPR1cwLTVFMlRpQ3VsTWh2aG0xTlZKY1pTdXBJTHh6V3RXdTNxeVdrOFc5TU5XeGFKUnRicFZzTTFMaXhOOU9ScUVSU1VoQ3RibVZiV1dnRkNrWkVLMzNUcTdNdGp6ZmhGeHFvMEp1enhadjItYlZBQ2dTUlFsSmlHVWtlUnZWMWVsaTdWYXJETUZ1WUlhOHFXdnN1VUtnMlNUOFhRUm9WajA?oc=5",
+      "source": "Amazon Web Services",
+      "published": "2026-03-16T07:00:00+00:00",
+      "summary": "AWS and NVIDIA deepen strategic collaboration to accelerate AI from pilot to production&nbsp;&nbsp;Amazon Web Services"
+    },
+    {
+      "title": "10 top AI hardware and chip-making companies in 2026 - TechTarget",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaEtjczdfNm85VkZhR3V2OFpnZ1N0TjV0enprMkRWdzY3LVRzRm8yaXRvcklvRXQxMmllTW4yUm4xOU53dmFKMkVNNWJoMHE5UzN2dkl2MFdyQmt2aUFZeUVjMjZpemU3MlR1RXdsY1ozdEVpV3JCSUJWbGdVWXpLS3FKaUtvYWlCRkh2eHU3S3ZkQ1JWRjZr?oc=5",
+      "source": "TechTarget",
+      "published": "2026-01-30T08:00:00+00:00",
+      "summary": "10 top AI hardware and chip-making companies in 2026&nbsp;&nbsp;TechTarget"
     },
     {
       "title": "How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents - NVIDIA Developer",
@@ -136,27 +129,6 @@
       "summary": "Inside the NVIDIA Vera Rubin Platform: Six New Chips, One AI Supercomputer | NVIDIA Technical Blog&nbsp;&nbsp;NVIDIA Developer"
     },
     {
-      "title": "Maia 200: The AI accelerator built for inference - The Official Microsoft Blog",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUmpHZ054Y1Z4ZDRsZzh0QjBtSlhVaFJRTnFCSnhzbjlGSWNVVXhwb1E1S0ZOVTBzRXNpNzQ4QlVvY19UcnJrZDBTRVU3YWI5aXZmNXFYeHFIa01seUJfS0hjQVR4ZmMzOUcycFZYcVg4dVMxcWVyYUlrM3NjdWxFVjFkRXRGZGVaeVhQY2pYNFkycmpRNkNJ?oc=5",
-      "source": "The Official Microsoft Blog",
-      "published": "2026-01-26T08:00:00+00:00",
-      "summary": "Maia 200: The AI accelerator built for inference&nbsp;&nbsp;The Official Microsoft Blog"
-    },
-    {
-      "title": "AWS and NVIDIA deepen strategic collaboration to accelerate AI from pilot to production - Amazon Web Services",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMXdtQlo5RHBWTERFUzJQRFp2X25STU1JTExtX1A3aDMxVGpycWlPR1cwLTVFMlRpQ3VsTWh2aG0xTlZKY1pTdXBJTHh6V3RXdTNxeVdrOFc5TU5XeGFKUnRicFZzTTFMaXhOOU9ScUVSU1VoQ3RibVZiV1dnRkNrWkVLMzNUcTdNdGp6ZmhGeHFvMEp1enhadjItYlZBQ2dTUlFsSmlHVWtlUnZWMWVsaTdWYXJETUZ1WUlhOHFXdnN1VUtnMlNUOFhRUm9WajA?oc=5",
-      "source": "Amazon Web Services",
-      "published": "2026-03-16T07:00:00+00:00",
-      "summary": "AWS and NVIDIA deepen strategic collaboration to accelerate AI from pilot to production&nbsp;&nbsp;Amazon Web Services"
-    },
-    {
-      "title": "10 top AI hardware and chip-making companies in 2026 - TechTarget",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaEtjczdfNm85VkZhR3V2OFpnZ1N0TjV0enprMkRWdzY3LVRzRm8yaXRvcklvRXQxMmllTW4yUm4xOU53dmFKMkVNNWJoMHE5UzN2dkl2MFdyQmt2aUFZeUVjMjZpemU3MlR1RXdsY1ozdEVpV3JCSUJWbGdVWXpLS3FKaUtvYWlCRkh2eHU3S3ZkQ1JWRjZr?oc=5",
-      "source": "TechTarget",
-      "published": "2026-01-30T08:00:00+00:00",
-      "summary": "10 top AI hardware and chip-making companies in 2026&nbsp;&nbsp;TechTarget"
-    },
-    {
       "title": "NVIDIA Vera Rubin Opens Agentic AI Frontier - NVIDIA Newsroom",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPMC1CeF95eUx6ZVk0TGNTQVIzYXlUMzhVUHQ3VjRPcG5IR296SmtPd1lRSDJiS09XM0dSdjNndkgxQkQxQVJCVk1RUjQ1UnEwLVoxRGhXdkdmbFg1MEZnUlFCUDNJZF80NjFYeQ?oc=5",
       "source": "NVIDIA Newsroom",
@@ -176,6 +148,34 @@
       "source": "NVIDIA Developer",
       "published": "2026-02-04T08:00:00+00:00",
       "summary": "Build with Kimi K2.5 Multimodal VLM Using NVIDIA GPU-Accelerated Endpoints&nbsp;&nbsp;NVIDIA Developer"
+    },
+    {
+      "title": "NVIDIA and Global Industrial Software Giants Bring Design, Engineering and Manufacturing Into the AI Era - NVIDIA Newsroom",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcjVBblRXWFJhaTVLSVYzelRwUjgxOXRiRHJCdWhIUXhHN25GUDU2ODZPeDBiVnBmUFVYNUw4bkFoOVpVblk3Y2xIVHpRVEZjNW5YQmtOejR5RWNvWmxjS2hueTNCeXJPay1qQm5IMFJzdmNORk5Hb2VYc3o1M1hRMjNvUXhMUHRIN0hSVEhsMUI3X09uWmdiZDRQMlcxam9tTkoyc1J2a2ZHdFE5aHZnNEpYbVVZUEYybTNXSXNNaHNYZlNSbWdBMUhyZ2dJTDZtemZB?oc=5",
+      "source": "NVIDIA Newsroom",
+      "published": "2026-03-16T07:00:00+00:00",
+      "summary": "NVIDIA and Global Industrial Software Giants Bring Design, Engineering and Manufacturing Into the AI Era&nbsp;&nbsp;NVIDIA Newsroom"
+    },
+    {
+      "title": "NVIDIA Launches Space Computing, Rocketing AI Into Orbit - NVIDIA Newsroom",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByTFhFdVBzclhIVjNSbWNVX0tSY0FpZWdKenRYLTJNVU53ZW12ZnFBeE5GaldHTERicEIxUDlWQnJhdFFSQnh6NHNVbXMyUlNTS3AwUFZkaWN4dUxmMkE?oc=5",
+      "source": "NVIDIA Newsroom",
+      "published": "2026-03-16T07:00:00+00:00",
+      "summary": "NVIDIA Launches Space Computing, Rocketing AI Into Orbit&nbsp;&nbsp;NVIDIA Newsroom"
+    },
+    {
+      "title": "NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips, One Incredible AI Supercomputer - NVIDIA Newsroom",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVTdNYW04bUY5N2s2cWlUR25KZzZ3ZlFxdUZ2MWgwZGFmSUJqNGQxV3E5M0ktZDAzOGFkMGtSaThmSnBrc09jN1ZYakpjWDlabmdJcDYxTjV1LXpmVW16MkJ1NDNFNE9sOUYxVUR0UUtWdzdE?oc=5",
+      "source": "NVIDIA Newsroom",
+      "published": "2026-01-05T08:00:00+00:00",
+      "summary": "NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips, One Incredible AI Supercomputer&nbsp;&nbsp;NVIDIA Newsroom"
+    },
+    {
+      "title": "AMD Instinct MI350P PCIe GPUs: Run Enterprise AI on Your Existing Infrastructure - AMD",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ2RaUkpYbW5Ld2JDUVZmTUc0MUdBelFMNUxYSGdNRVJEYUlJWHJTVGFqczlQUUhXak03aS03bWtkR0pjMmgzcXlNR3NzZGl6Rl9nNHJBR0g2cE1LeHptNkozaEQwVG5rMElYYXFYX0pXbGxGby1VRHJ5YVprTXlHTVhtOC1IQUdJZUxoUnd3ZTljWC1CWjBfeDVn?oc=5",
+      "source": "AMD",
+      "published": "2026-05-07T07:00:00+00:00",
+      "summary": "AMD Instinct MI350P PCIe GPUs: Run Enterprise AI on Your Existing Infrastructure&nbsp;&nbsp;AMD"
     }
   ]
 }
