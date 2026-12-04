@@ -1,83 +1,62 @@
 {
-  "generated": "2026-12-04T07:38:07.146370+00:00",
+  "generated": "2026-12-04T20:30:47.783342+00:00",
   "query": "OpenAI",
   "articles": [
+    {
+      "title": "Stock Market Today: OpenAI Slowdown Sparks Slide in Nasdaq; Yields Slip After Jobs Report — Live Updates - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yRDhkR2lXN0tXVWgwNU0yLUVxbDhLNFlTZzl1U3d1TndaUnJ3Q2I1T2o5N193Uk1VNS0wQ2pYS20wSlZxRDJQVzFwTU9GMXFqTWxQZkhUSGU4aG9USDNwVUJGNWtkSGZrMGl0czFoOUg2SFhwNUFVVXNybmFuLU0?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-04T19:55:00+00:00",
+      "summary": "Stock Market Today: OpenAI Slowdown Sparks Slide in Nasdaq; Yields Slip After Jobs Report — Live Updates&nbsp;&nbsp;WSJ"
+    },
     {
       "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
       "source": "WSJ",
       "published": "2026-12-04T01:58:00+00:00",
-      "summary": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue&nbsp;&nbsp;WSJOpenAI Is Falling Behind Internal Revenue Target, Report Says&nbsp;&nbsp;Bloomberg.comStocks hit as OpenAI ‘missing revenue targets’, and encryption fears hit bitcoin – business live&nbsp;&nbsp;The Guardian"
+      "summary": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue&nbsp;&nbsp;WSJNeoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness&nbsp;&nbsp;CNBCOpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO&nbsp;&nbsp;Bloomberg.com"
+    },
+    {
+      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-04T20:12:04+00:00",
+      "summary": "Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports&nbsp;&nbsp;Reuters"
+    },
+    {
+      "title": "Measuring model capabilities for pacing the frontier - Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+      "source": "Anthropic",
+      "published": "2026-12-04T19:47:01+00:00",
+      "summary": "Measuring model capabilities for pacing the frontier&nbsp;&nbsp;Anthropic"
+    },
+    {
+      "title": "OpenAI solved a huge problem in computer science and didn’t even notice - New Scientist",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVdnOE9xbWctUXgtU09sckVvVGtOa1RaMk5BN2J2aXFVWlRMY0xiYVJDN2pDNENlYUFLd1RFODJReW9laXI0bDJhMWFVbVlRV3k1LWdmQ1o1MjdBY3VsMTNJbVFLbXVRdFJaeE9tZjdzV3BsSGZVa2o2dkRhRjZvUXgydVZvY0dJLWpBU0pjbERqb3I0M1V4WmZVcVN1RTQyRk01NTVlcG16TW5FZFZEUHFwYkFmV1E?oc=5",
+      "source": "New Scientist",
+      "published": "2026-12-04T19:29:52+00:00",
+      "summary": "OpenAI solved a huge problem in computer science and didn’t even notice&nbsp;&nbsp;New Scientist"
     },
     {
       "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1FSZ09tVjg4ZHNFUDhuMEZTSGtUSktLLXhwNTBpTWw3Uk5iR2F3Z1paTzVJUmZNTWlsMjI4Nml5eXVJclVNT2R5ZHNoTDM0NFhoLXFrN0RDY1R3b1pKS0JRYU5Ed3NIYk5aRDJpcTNhT1F0QzhJaGYyZ29VbENYbUFZZGtiTzl4cVFTenl4N20xUDFTMTZaYW5fVmVEZlBVSWpGQ3IwSGY1dXUtYzlpdlg1ZkhhZWcwS1g4aENZc0pvYmpmc083UGM1c0ZJYUIzbmN6MU5rRHphOTUwS3c?oc=5",
       "source": "The Guardian",
       "published": "2026-12-03T06:24:00+00:00",
-      "summary": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption&nbsp;&nbsp;The GuardianPrivate OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says&nbsp;&nbsp;The InformationTech companies back US call to upgrade digital security systems as AI f"
+      "summary": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption&nbsp;&nbsp;The Guardian"
     },
     {
-      "title": "FTSE 100 Live: UK Stocks to Dodge OpenAI-Driven Tech Selloff - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQT0hCRVFRSEFkc3c3SERicjVjaHRfaXVFWWYzb0ZkaTY0aGJJUmxWTEFhRXZ0ZGV5WnRDUlNCaThhN2lBQTVPRWtnUnFzUXhkZXBJOGhYRE9MbnJid3FFZTZQN0FjVU93ZmJTVlRfcDFzNVJmZzBwZW9LLVFLT3dHTDRwSzhSRFgzeFd0RzlLLWhvRURSWkZ6ZmdIOFNfdXExR3JGdTJZN0l3dWhiV09UWi05MGNzWGlPLV9hYXphbG9PRHgxRFlEelVMalNNQ0NmVUhzZWFmVDVoOFloTnJCdXE0NHBFdlV5YVpyUHlQVDYxQ0Qt?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-04T06:53:00+00:00",
-      "summary": "FTSE 100 Live: UK Stocks to Dodge OpenAI-Driven Tech Selloff&nbsp;&nbsp;Bloomberg.com"
-    },
-    {
-      "title": "Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk - Forbes",
+      "title": "Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power - Forbes",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV1MwLTlDeDlXbUl3U193Q2FoXzlCSmNCLW9VbjFRUDdSY0VuYTZ0NkZWbTY1U1Y3QkpuZWVjNER5RS1hdUJMb011dmRVRzQzUklqRVFQVUJPZzgxclJ5YUdUQUR1VmZ5dnhqaERQc2NKX0FxWUtGTFJ1NzJ5MHlzM0lNWkFUd2UtMXJvQzFSRVRWYlhua09ES1hFNlltZ2ZUYWdGeEgyZk9wWEg4RzcxTDBDTkJnaHpmU3hXZmtVZ29BclU?oc=5",
       "source": "Forbes",
       "published": "2026-12-03T20:39:28+00:00",
-      "summary": "Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk&nbsp;&nbsp;Forbes"
+      "summary": "Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power&nbsp;&nbsp;Forbes"
     },
     {
-      "title": "Exclusive: OpenAI CFO says trust, monetization top of mind for investors - Axios",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wNTgzdml6YWZRcW92NzgyVXRyTlpFTXp1UHJSVFBkd1NKX3FfZHVSSF9pVTBVZEExa2YtdTZiSEtEYk1sdmRMZjhBYm1GWFZKMGFfdjlPTkhMdTlGcG1fd21BZ1ozdw?oc=5",
-      "source": "Axios",
-      "published": "2026-12-04T01:52:18+00:00",
-      "summary": "Exclusive: OpenAI CFO says trust, monetization top of mind for investors&nbsp;&nbsp;Axios"
-    },
-    {
-      "title": "Tech Futures Tumble On OpenAI News After Anthropic Breakout - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU1djc1N2anpXOG1JNWRRbUdWYzBMU2RwVjloRTA2VDZKSldEeFVVblVOVTZyS1hfS2xoelk4QjZsRGg3S3NOVnFRc1lRdS1WcWtkZHFaaGc3QlFYZjczYUV2MHNxbUt0OHZDa2lUQmx5ak9yUEp1TEFEanNhVkRRSk9WSkZXcFJaWV9pX1VQdjQxUWZMX0wtcDRSeGxKcnJGZExJUkVxbE9aOXU5aHJuNFZaaU4xcXM5UWYtV3JyMVpPWU4yeUtRWDhjZ18zQV9WdFg0R3RjSElhbzhi?oc=5",
-      "source": "Investor's Business Daily",
-      "published": "2026-12-04T04:08:00+00:00",
-      "summary": "Tech Futures Tumble On OpenAI News After Anthropic Breakout&nbsp;&nbsp;Investor's Business Daily"
-    },
-    {
-      "title": "OpenAI Is Hitting Serious Financial Trouble - Futurism",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XVk9OeW9TWFdrMERhMUVyTE8wWjlHbXQ4OGVMVzZ2bWNTd29KVUpoWm1oRGREOHFYaHpraU1qMDVnb3BaV3RPWmR2ZllqT0pUSzNGN0JxQ0Z2SHN2bjlKVGM3Z1dFOTRuN2hvaWIyajR4VVZTNmpmdQ?oc=5",
-      "source": "Futurism",
-      "published": "2026-12-02T19:59:49+00:00",
-      "summary": "OpenAI Is Hitting Serious Financial Trouble&nbsp;&nbsp;Futurism"
-    },
-    {
-      "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-03T00:04:00+00:00",
-      "summary": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models&nbsp;&nbsp;Reuters"
-    },
-    {
-      "title": "OpenAI and SpaceX Are … Friends Again? - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdlJ1SmROaXlrU2RQdVpmY3dLQWx1MWt6UVVnTExBVDJjdkpQVW93VFpnMWxOLVRmcWJZckNKWUZySGpmWi15RHBnRFNXR1NjdFBMbktNNkJhaGc5UVRyOFFxR1l3VUJEUllkRnMwekpLbDliWTFWVkkwUjIzUTc0WTJ2WTdtSDRIS1k5LTNxOWVmZnVKQXlnUUdNdDRTVGN4aDIw?oc=5",
-      "source": "Business Insider",
-      "published": "2026-12-03T05:41:00+00:00",
-      "summary": "OpenAI and SpaceX Are … Friends Again?&nbsp;&nbsp;Business Insider"
-    },
-    {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQblhIYTNHS2JuWW82RE9INl9wQ2dZUktvbVJZWWlLVnpPMEo4Q0dEdHhBMDZkV2hSNVV3VjBwZ01wRGdGXzQtSVhpQmpQOHBGU3Z0enlack0zTG1Tam9aQUo5WE1RSE44WVdYSWsydjg3WDNxZFkwcTF4SGZrdndXOU1iYkU1RVFTbl9weFlHMzVwLTVHQjkwSDdxbVpsbk0?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T02:10:00+00:00",
-      "summary": "OpenAI reverses Cursor cutoff after new deal with SpaceX&nbsp;&nbsp;Yahoo Finance"
-    },
-    {
-      "title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report - Data Center Dynamics",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWFwcGtaQ0tncEZhSEw4MERoVDVoLWtoQ2VkY1pEbnhYd1ptbXhPbXROX3VCVXZqUHAwUks0RjhvQi1LM3QxX1YyQ2NmSmR5VjJDZkZrYnVYaktlQVZIaUZHNjdZbW00d3k5SnpEaEVjY0J3VUJpRHBhYzFRNlRiRF9NMWkxTWlmbzN0YTM1Z21tOEdKdU5FMWhqWUVucGVibXBqdWRxRHhjSmJnQVpVakRrbDdiV2g2ajUzNEVHRHhFYUs0WGt3NFQ2Vlo0ZTZieC12RzNVa1FlMWFNY1lKc3puUi16SzBBdnc?oc=5",
-      "source": "Data Center Dynamics",
-      "published": "2026-12-03T12:29:58+00:00",
-      "summary": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report&nbsp;&nbsp;Data Center Dynamics"
+      "title": "Why CoreWeave and Oracle Are Most Exposed From OpenAI Worries - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTZNanNLemQyclFaY2xJOXJCWFc5M2txYS11Z01EdzNjNWdQSG5iWFRaRWNlenFOWkVnbTl2cXRVRnUweEVmR1RickZKU041TzljWmZVRlUtX1V2NWRzM2NyeGJ1ZjFoSXBMSDVwVERFbDZfSGZNV1VqT0EySG5iM1hWUQ?oc=5",
+      "source": "Barron's",
+      "published": "2026-12-04T17:38:00+00:00",
+      "summary": "Why CoreWeave and Oracle Are Most Exposed From OpenAI Worries&nbsp;&nbsp;Barron's"
     },
     {
       "title": "OpenAI slapped with a human rights complaint over its climate pollution - The Verge",
@@ -87,18 +66,18 @@
       "summary": "OpenAI slapped with a human rights complaint over its climate pollution&nbsp;&nbsp;The Verge"
     },
     {
-      "title": "Does AI breach human rights? ChatGPT at centre of legal action - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTlRjYmprYjhNLWhsVXdONE8tQlZtSVhINzVyS05pRTdtZWx2UklzV2dERE9DdmhtR0VJdHBKcXdMa0ZSQzFPazZMT1plVHU2UExnV1UxNVAtT3ZQcFFqNF9CYVZfSU0xRXdZM1RuVTFLNHpWLVBPN1ZPY0lLSmkyYl90Q3drc2JnUkhEdFE4eGpiU0VFcHZnbkpJeEl0V1ptWFBldjZZajlRWVNXNDUyRGZzRWNRMVBhV1dBUDNn?oc=5",
-      "source": "Euronews.com",
-      "published": "2026-12-03T05:02:12+00:00",
-      "summary": "Does AI breach human rights? ChatGPT at centre of legal action&nbsp;&nbsp;Euronews.com"
+      "title": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVjZRRnF5LTZMdFVOZ3piN0Znc3Z0UWlIVzB0T29FbHFPQkFKaXd3Qzd2ckxuRjdrd3pCOWM5eG44QVFjSGdpVVhWREZLbkttVC1XRGNQRGMxTzRlMl91WGotRnBJNFZhcXNuUFlXQkNKSlYwRHd5aEJJWHhjOV9tTXZ0Rk1fMUF4N3JqT2ZyZll5QndDNHhXeS12Zl9fMHdXQ2I5NkpfNS1yVTJ6eEkzVEFZQnUwWXh0WVRrMXphcEVoX0hXWjJPSVpySVFsVmhQLWc2WjdLRVEzLWEzeG51Qm5n?oc=5",
+      "source": "The Motley Fool",
+      "published": "2026-12-04T13:11:01+00:00",
+      "summary": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX.&nbsp;&nbsp;The Motley Fool"
     },
     {
-      "title": "OpenAI Faces Human Rights Complaint Over Climate Emissions - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVXVqOGlhcEZwd1pmcWxYMVY0YUFGX1Q0S1R6V0hBT25ZdkhOR1UySExlVjRoVTU2TlQ4eEYxMWdwV2NIUFVHWFNkdHh6QmthUWxnN3VnOFBfRTRzcVVwWlJJNm1BTEU5R3pxeUFqbjVCczVyQTdreHBFalVCcURab0xqOHJvR0VLTmU1VkRORmxBMWozWU82ZHFlbW56eDkzNUhBandIRjZGN09XaWc?oc=5",
-      "source": "Bloomberg",
-      "published": "2026-12-03T15:44:22+00:00",
-      "summary": "OpenAI Faces Human Rights Complaint Over Climate Emissions&nbsp;&nbsp;Bloomberg"
+      "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc19mTUlibmUwZ3h4ekxtT0ZqVkx3VnJwWk9ZU0xmVi1lTHhOd1lKX1hlNE9yUzVNZVhSZGpabXhvSGVRaWVTYVBycWxqVEdnUVIwZVk5R0VOYlB0b1NjaXVmWnJUenIwa2J0S2lqRzFaUVZicmpmM2pjd215djRVcmM1RnVJQ2d0Q1B4WHc4SGctT2JYa3BCRkhpcE1Ic0lnclR6TjM4ZFBCOUM0YkU5N1NJbFltQjZRNm1qaTBaZW1ZcHB6aUFoYQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T14:31:28+00:00",
+      "summary": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble&nbsp;&nbsp;Yahoo Finance"
     },
     {
       "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports - Reuters",
@@ -108,11 +87,32 @@
       "summary": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports&nbsp;&nbsp;Reuters"
     },
     {
-      "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN25PZGI1RmpkOURkRDlMc1Q4ejN1bnRIUTFzbHRoOW1aTWt0OER5UHlIUkl6V2FIeUhtcDdQNDM1bHJDc0dWUEFwTk1Fd25qNG80azR5YnpzZ01RalJkVHZNSlZ5ZnpfakFmOUUyZjYyb09UQTVrQ0poYTMyMmQ4Q2tib2ZzZGVUc3d2WA?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-04T02:14:00+00:00",
-      "summary": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion&nbsp;&nbsp;The New York Times"
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWtwQnVkMDYwdFo5a3VPN3ZkR25rMUxyMTFYOUR5Vk9IMVNwaUF0RGlnWHc2MEgyc2VpVnlpUTJFaWxCeldSVFFid3pxbzZFamJ2TnIzbFBhVW8wVVNQdjN0X0FUTXNNd3FLVTFuZ1pzZUx5QVdodHlhNlRObkVPekl5MldyY2VkeTJOUzlPX0VEb2RkdHVscElrSQ?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-04T09:02:00+00:00",
+      "summary": "Fears over OpenAI missing revenue targets prompt tech sell-off&nbsp;&nbsp;The Guardian"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5",
+      "source": "OpenAI",
+      "published": "2026-12-02T14:35:41+00:00",
+      "summary": "Bringing dots to more people in ChatGPT&nbsp;&nbsp;OpenAI"
+    },
+    {
+      "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
+      "source": "Investor's Business Daily",
+      "published": "2026-12-04T15:19:00+00:00",
+      "summary": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall&nbsp;&nbsp;Investor's Business Daily"
+    },
+    {
+      "title": "OpenAI’s revenue growth rate is reportedly stagnating after GPT-6.2’s disappointing debut - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUU1uaWlwZXdnc3VKcHJNYUczczlNWkVYVUo4RlFqUXdFT0FBdHB6YkFIRnFmeDFoaXdGVkZ3dUh3U2hXYktJOHhDSDhvV0kwQ0x0djJJV0ZwMzVWMWo0a0VveHR2UUJ5Ym1yNkF5ZDBjeEdlSlhvd1h6OGZNOXVOQVRoQQ?oc=5",
+      "source": "Fortune",
+      "published": "2026-12-04T20:04:00+00:00",
+      "summary": "OpenAI’s revenue growth rate is reportedly stagnating after GPT-6.2’s disappointing debut&nbsp;&nbsp;Fortune"
     },
     {
       "title": "OpenAI and AWS expand partnership at re:Invent - OpenAI",
@@ -122,39 +122,18 @@
       "summary": "OpenAI and AWS expand partnership at re:Invent&nbsp;&nbsp;OpenAI"
     },
     {
-      "title": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
-      "source": "Investor's Business Daily",
-      "published": "2026-12-04T04:04:00+00:00",
-      "summary": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears&nbsp;&nbsp;Investor's Business Daily"
-    },
-    {
-      "title": "OpenAI trails fourth-quarter targets with $50B annualized revenue - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZMW8zVEFiTWZiYXYwU1hpVjVtVC1idngtNVY1Qk1jV2hLbDRFQUE0M3JDMG4tbGVtamNpX2l1MDZLeUo0MzlUcXo5X3o1MXpkQjBIR1MtNDQyQUJxT3E2d2pvUjBFQncwY0xkX2YxNWhJUQ?oc=5",
-      "source": "Crypto Briefing",
-      "published": "2026-12-04T02:04:57+00:00",
-      "summary": "OpenAI trails fourth-quarter targets with $50B annualized revenue&nbsp;&nbsp;Crypto Briefing"
-    },
-    {
-      "title": "OpenAI falls short of Q4 revenue targets amid GPT-6.2 slowdown- WSJ - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQelgySXJMVnBseEFxenU2VGg2Q3dUNmdiN3JNRDdxWTBFeFR1dFBUVFRONFJVeXhDcWF4RlBpc3NwMVI3MHBhc2NMenFzTWY5OU9qRV80UU42NWEtOEJGUmFRVW1RQXlTNXdCS1BDU0JrY0RaZTl5d2l1ZkJKTE93aDV0VzMyRlZvek9DMlpfU1hIbjU0U1Vwb3ZsdWRfWDRyXzA5WGY4Yl8wVTJUckM0WVR0aE5QT3RZZGNfUHB3?oc=5",
-      "source": "Investing.com",
-      "published": "2026-12-04T02:48:10+00:00",
-      "summary": "OpenAI falls short of Q4 revenue targets amid GPT-6.2 slowdown- WSJ&nbsp;&nbsp;Investing.com"
-    },
-    {
-      "title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report - Bitcoin Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb0NGcE9Dd3hwbFpEdU85VjVqWXlIc3lQTnJkMDg2VGFDTDZNNFZWRTU5QTdzb3dHdzFXV0VJc0RPMHZfUm5jM2JhaHRPQUk4dFdBcC1rZThkalFwTXotWVp4OC1WbnZjT2JOS1B5Zjk5QUJ5SHVDQUdMOEg1eHFGbFF4ZXYyQlZm?oc=5",
-      "source": "Bitcoin Magazine",
-      "published": "2026-12-04T03:28:55+00:00",
-      "summary": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report&nbsp;&nbsp;Bitcoin Magazine"
-    },
-    {
-      "title": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeml4NDJ3RE1PX0tTcExOcW5Ia2g4TXphNFpIMjhmelByY1E1Zm9IcEV0UEJzR3IxekVuOVBvVk5Uc05aMjE2aXVmZktZd1dfZ0I5UlA3YlBBNzFGNnVCRzZYMkp6VENnLXQwZjg2QjUzQjdwWUNVbzAzRkNob1dpWmM5REMtZzlxenpkaDFkRTRpQzZoMlB1TW11NHNGeEllTHVjLUJXamtXT09McjVDbDV1Zw?oc=5",
+      "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
       "source": "Bloomberg.com",
-      "published": "2026-12-04T03:55:00+00:00",
-      "summary": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry&nbsp;&nbsp;Bloomberg.com"
+      "published": "2026-12-04T10:27:37+00:00",
+      "summary": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff&nbsp;&nbsp;Bloomberg.com"
+    },
+    {
+      "title": "OpenAI Reportedly Falls Nearly 20% Short of Internal Revenue Expectations as GPT-6.2 Demand Disappoints - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRnRqVXFKT1FPSmxKOWZmMmdWenc0UXU2c09aZkVJeXhDdFRSZkxkY2ZfMGFOQkFPYnRKNUdKYWdhc1RDMFMzemhmUHJCZWF3YndmdVZidU5hSUUxSm8zcDk4TnRySnFIaktHR0NiUzJMM0N0RVNlbzBnM19hamptWjZlRGlpenFBbVRUR2c5N0sydHoweUF4TjY3Mm5qUQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T10:58:43+00:00",
+      "summary": "OpenAI Reportedly Falls Nearly 20% Short of Internal Revenue Expectations as GPT-6.2 Demand Disappoints&nbsp;&nbsp;Yahoo Finance"
     },
     {
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots - OpenAI",
@@ -164,18 +143,39 @@
       "summary": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots&nbsp;&nbsp;OpenAI"
     },
     {
-      "title": "OpenAI revenue misses target, IPO delayed to 2027: WSJ - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc3JRQkdnc2tQZElFVHJMb09JMmUyWmtkX21wY09td2xCSUNSUURhQVVaeDZ1Z3NOdWVrM0dqZjhPNV9VOWtTb1VRSndwMmE0NHJBS0lHdC1WUjJHT2lsa2pXUENYdEVCaVlFYmJGWmhNMnRWRHBfT3pBQVBHaG0tdHU1RGYxckk?oc=5",
-      "source": "Crypto Briefing",
-      "published": "2026-12-04T02:09:34+00:00",
-      "summary": "OpenAI revenue misses target, IPO delayed to 2027: WSJ&nbsp;&nbsp;Crypto Briefing"
+      "title": "Nvidia Shares Lead Renewed Slide in Tech Shares - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJEbzFfaXMxQ0czQ1FKUjFMYkdOVVNjUEVEeTZLaW03WVBTZTBscUQ5cVFPVGxOTnBKLVE0OEdqSnZOUXhzUENpTlVwU2F6bUZXeWpXR1VuWDZuMkFteGk0ZWo1WGhBSUhhNHl3V29RLUhSVXV0djdpdWZaUDUxa2VCQ0E3VmhaR2FnZFF3WnR1d1hFNmMyUFB1bmFmVEZ3S0RPN2J2blpwdUdQMjhnXzhJZw?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-04T19:41:00+00:00",
+      "summary": "Nvidia Shares Lead Renewed Slide in Tech Shares&nbsp;&nbsp;WSJ"
     },
     {
-      "title": "Bringing dots to more people in ChatGPT - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWUm1xaGt3UV9iUUV0azVTSlFvTXBEWkFWcFVOS0RmblJBTDEwZVFLT3BpUUp4ZmNHcEowSXdEQlByVGlFU29DOTlnV0hubk5HenJXYjBOYWluTFhLZzFfalpR?oc=5",
       "source": "OpenAI",
-      "published": "2026-12-01T19:09:48+00:00",
-      "summary": "Bringing dots to more people in ChatGPT&nbsp;&nbsp;OpenAI"
+      "published": "2026-12-03T14:16:02+00:00",
+      "summary": "Intuit and OpenAI build NightFalcon to secure complex workflows&nbsp;&nbsp;OpenAI"
+    },
+    {
+      "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzlvNG1YZ21mTkJGdHdtUnBHRTVkZzJpRndQemdaVVUxQmF4cjNkcWN5Vnp1Y3N2MGNEcDRWSUREOS1qR1Rjb0VmLTJ1UHc5b3FqOERnb2tQYUJMLXk4Z1VoTmFJdFNybkNOUjdpdDE4SHFKeGtGYl8yZm4xcGdmSUxpM1prUmdWQ3F2UUVfVk9wdw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T06:10:00+00:00",
+      "summary": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target&nbsp;&nbsp;Yahoo Finance"
+    },
+    {
+      "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-04T17:58:46+00:00",
+      "summary": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes&nbsp;&nbsp;Bloomberg.com"
+    },
+    {
+      "title": "SpaceX Stock Is Taking a Hit From OpenAI’s Sales Slowdown - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByMUQ0Q0tQN0xFSTNvMzFDam9aZm1nVlc5Tmt5ZnBtRkVVa2d1RGt1M29CU2NmcFZ4RGJMc19YcTJUZVZzel9HcFh2ZkthYlp3MXBiWGFhZjNENkpTakNGdHE5NzJ6TzN1Q3dpNjBWOGpDSFg3Y2FJaQ?oc=5",
+      "source": "Barron's",
+      "published": "2026-12-04T15:56:00+00:00",
+      "summary": "SpaceX Stock Is Taking a Hit From OpenAI’s Sales Slowdown&nbsp;&nbsp;Barron's"
     }
   ]
 }
