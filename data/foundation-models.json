@@ -1,7 +1,21 @@
 {
-  "generated": "2026-12-03T06:39:25.480170+00:00",
+  "generated": "2026-12-04T07:38:07.146370+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
+    {
+      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+      "source": "mistral.ai",
+      "published": "2026-12-03T14:38:19+00:00",
+      "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model&nbsp;&nbsp;mistral.ai"
+    },
+    {
+      "title": "Mistral AI applies language model architecture to vehicle crash physics - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT05UUlBLZWV3YW81Uk9GNWRPZWZ1VDBzLVRRU2dCcVZ2OTBUa3Y2M2o3R1hVT1ZWdENnWFNjaUtrSEJ0YTd4ZHRadm9SYlNWbkFzUjZVZzlNYXRHZkt3NGd3ZEJEdUlsZ1J2R3AwaklQeVUwM0otcGlKVUFzTFBmRlktQU1yTGh1b2wzbDdiek9lMFBuMS1xamw5RXI?oc=5",
+      "source": "The Decoder",
+      "published": "2026-12-03T14:00:08+00:00",
+      "summary": "Mistral AI applies language model architecture to vehicle crash physics&nbsp;&nbsp;The Decoder"
+    },
     {
       "title": "Introducing the Third Generation of Apple’s Foundation Models - Apple Machine Learning Research",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWFwVWV1S21nVERzdE5Zb2Q4UldqWkFFRjBBQ3cxWXRoSUtPcXc5N25VQU45N3Fma09fSGpKd2E5QUNwOXFjZFd0MEdVOUZiZU4telJOTzA5TWp3dmdSbDk2MllkZW1MS3pHbUZPbDIxUlNMVjBnZVpKaFhoM2J0NXF2Q1lfY2NBMHdzTnpBc3BBdHVKR19oaUxrdU9kX1k?oc=5",
@@ -31,25 +45,11 @@
       "summary": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli&nbsp;&nbsp;AI at Meta"
     },
     {
-      "title": "Japan’s Sakana AI Targets 2027 Launch of Homegrown AI Foundation Model - The420",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JSUh1N3JsWDFwa2ZNRTE3T2hIcl9VVjhCcHZXbmFEckN3SXFsUmJNN3E5UVBaakhJWS1kaG1DMmxqZ1c1U1FRVHZ3amJlSWt6azM3cUpCMXk4VXNpb2RKWUludUJ3LTF6Z040NTAzRllvSEJtY1Njaw?oc=5",
-      "source": "The420",
-      "published": "2026-11-29T13:24:42+00:00",
-      "summary": "Japan’s Sakana AI Targets 2027 Launch of Homegrown AI Foundation Model&nbsp;&nbsp;The420"
-    },
-    {
       "title": "NVIDIA Launches Cosmos 3, the Open Frontier Foundation Model for Physical AI - NVIDIA Newsroom",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeUZlQXhzZ1BxZUpwQlY5LUhuOEw4ZGdycGpKWWdXZUh2VUlZb3pldEEwajFLVVZjZVczTEFVOGE4VmJlc0g2YjdoZjBBWGxIN192R2NJT05ETlBEUUtLT2w5SmhsRFdWMnlobVh2SG1ZWFJ1V0haV2tSSlZ5X1FaXy1BeWtXekt3UGlpZ1hkeGx0OUlTUlFkRHFpM2ZURkFOTFEyWk1PWVl1ZGoyTjVF?oc=5",
       "source": "NVIDIA Newsroom",
       "published": "2026-05-31T07:00:00+00:00",
       "summary": "NVIDIA Launches Cosmos 3, the Open Frontier Foundation Model for Physical AI&nbsp;&nbsp;NVIDIA Newsroom"
-    },
-    {
-      "title": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar - www.pib.gov.in",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55UDJHZDJkNnRudDB1VndSZXVqQlJqTzVLbFlkZWVIanJfYVJHZUo4VzlyNVdsNllPSFlBRlFiY254WTBTT0Y3UTU0TTRKZWFqRjZwMkRtc3BWNXRwanNJQXZ1SWNVdG9U?oc=5",
-      "source": "www.pib.gov.in",
-      "published": "2026-11-03T08:00:00+00:00",
-      "summary": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar&nbsp;&nbsp;www.pib.gov.in"
     },
     {
       "title": "Large language models and multimodal foundation models for precision oncology - Nature",
@@ -129,11 +129,11 @@
       "summary": "Introducing Apple’s On-Device and Server Foundation Models&nbsp;&nbsp;Apple Machine Learning Research"
     },
     {
-      "title": "A multimodal cell-free RNA language model for liquid biopsy applications - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sOG9QaGVlam5ZaHJOSUozMWx6cU5oWldORnFKRXpjaTRJTVVsalVBbTZUVzMwLXFzV2M3NEU1TV95ZHlIdUlqYl9WUFpXc1VfYmFLRENPRm1ZaUg2cl9J?oc=5",
+      "title": "Medical foundation large language models for comprehensive text analysis and beyond | npj Digital Medicine - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FaWhjZWJGQnRyQ2xmRUZSenJRaEh2aUdTUkQ0NlhGbW52MEpyMWZqTFdEazE0WXFoN04yR0NxRllZRFBuUkJleUViVE9rbWpVOENYQjBXYTM5OEhNVVo4?oc=5",
       "source": "Nature",
-      "published": "2025-12-10T08:00:00+00:00",
-      "summary": "A multimodal cell-free RNA language model for liquid biopsy applications&nbsp;&nbsp;Nature"
+      "published": "2025-03-05T08:00:00+00:00",
+      "summary": "Medical foundation large language models for comprehensive text analysis and beyond | npj Digital Medicine&nbsp;&nbsp;Nature"
     },
     {
       "title": "Apple Intelligence Foundation Language Models Tech Report 2025 - Apple Machine Learning Research",
@@ -143,18 +143,18 @@
       "summary": "Apple Intelligence Foundation Language Models Tech Report 2025&nbsp;&nbsp;Apple Machine Learning Research"
     },
     {
-      "title": "Medical foundation large language models for comprehensive text analysis and beyond | npj Digital Medicine - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FaWhjZWJGQnRyQ2xmRUZSenJRaEh2aUdTUkQ0NlhGbW52MEpyMWZqTFdEazE0WXFoN04yR0NxRllZRFBuUkJleUViVE9rbWpVOENYQjBXYTM5OEhNVVo4?oc=5",
-      "source": "Nature",
-      "published": "2025-03-05T08:00:00+00:00",
-      "summary": "Medical foundation large language models for comprehensive text analysis and beyond | npj Digital Medicine&nbsp;&nbsp;Nature"
-    },
-    {
       "title": "AI Cheat Sheet: Large Language Foundation Model Training Costs - PYMNTS.com",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWFFTMU9TMTN0UU44d2N0V0dPQ0pmNjZqVkEyLXJ0U2l1ck9TXzh3Yl9ycjNYR2IyYS1TYlhYeHdDZjJxZXdFbkxlUm4yMC1lc1o4YlVsY0x0UERQSDRfbHRweVJCS2FsR21LRUxYNWZpVXZjUEJKVTcyRjJWT0kzeXVlSEJtb3A2akQtaU12QXhjWk5lSzN4Y3RNdzl2UDhFT09CNlMyaXVzMHZwRVNSLVhrSmpSSklxVHpn?oc=5",
       "source": "PYMNTS.com",
       "published": "2025-02-07T08:00:00+00:00",
       "summary": "AI Cheat Sheet: Large Language Foundation Model Training Costs&nbsp;&nbsp;PYMNTS.com"
+    },
+    {
+      "title": "A multimodal cell-free RNA language model for liquid biopsy applications - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sOG9QaGVlam5ZaHJOSUozMWx6cU5oWldORnFKRXpjaTRJTVVsalVBbTZUVzMwLXFzV2M3NEU1TV95ZHlIdUlqYl9WUFpXc1VfYmFLRENPRm1ZaUg2cl9J?oc=5",
+      "source": "Nature",
+      "published": "2025-12-10T08:00:00+00:00",
+      "summary": "A multimodal cell-free RNA language model for liquid biopsy applications&nbsp;&nbsp;Nature"
     },
     {
       "title": "Exploring the role of large language models in the scientific method: from hypothesis to discovery - Nature",
