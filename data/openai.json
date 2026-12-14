@@ -1,5 +1,181 @@
 {
-  "generated": "2026-12-13T12:32:06.132050+00:00",
+  "generated": "2026-12-14T07:30:24.527851+00:00",
   "query": "OpenAI",
-  "articles": []
+  "articles": [
+    {
+      "title": "Math war erupts as OpenAI undercuts Anthropic proof claims - Scientific American",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5",
+      "source": "Scientific American",
+      "published": "2026-12-13T00:20:00+00:00",
+      "summary": "Math war erupts as OpenAI undercuts Anthropic proof claims&nbsp;&nbsp;Scientific American"
+    },
+    {
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\" - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQenVXQV9UV2c0UzJmZllLY0QwM21YdE5PM0FuQTRSRUFIMUc1Q2lZT09GSktnek1GY3UzbkYtOGlvcnFnRHh0bk5LRFRSdWFuS3ZNN3lOay1haUlZTm1QNTJzeWZBLTIzSmZMOGl3UEM3Z3kyUnhVa3pfbm12bE9Ea0Q0OEtVM29DM085eHR3OVY5OHNjNUhZeG1ZQ05xNmpKODJDQlREOENJbXRiMDJVNUlubWVsRmRsdHpiUExuZHpLM3lHdHY4MmpLM0gtR3dkMGxmM2RTZngzQQ?oc=5",
+      "source": "The Decoder",
+      "published": "2026-12-13T11:22:52+00:00",
+      "summary": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"&nbsp;&nbsp;The Decoder"
+    },
+    {
+      "title": "OpenAI Posts New Math Solutions, Including Approach to Riemann Hypothesis - The Information",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWZMcy04ckM1R0VMbWxfdklvR0JKWUE3X1Qzb0xOeG5FUXp0RElvcWR4M09MZExIVjRfTWpQTEFWLWtlcXBzeHFmNG5nWk9tMk9PM081cElGSUFRTGk4VFloVlducFRadEFZRmdYTkJ2T2MxYk04NkkyQzhzeWVrb3M4UUl2N2FpNjl1RnJBTkIxQTZyR2xMTi1TdkpubXYzLXZMY2RoMWNkTXhjeF9N?oc=5",
+      "source": "The Information",
+      "published": "2026-12-14T02:47:00+00:00",
+      "summary": "OpenAI Posts New Math Solutions, Including Approach to Riemann Hypothesis&nbsp;&nbsp;The Information"
+    },
+    {
+      "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-11T23:53:57+00:00",
+      "summary": "OpenAI Misses Product Revenue Goal by 42%, Report Says&nbsp;&nbsp;Bloomberg.com"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGtPNDd6R25LZkRQRDN5dTMzY24wT2NvMDFSQkJieWcyd05CZmVadGREd1BCOVplaUtZRUwydk40M0FtZktBTzd3LUV5d2pRWXZsMkJidVI3WTlOQnNjS2NBVl84MG1RVDhseFE4NkdQb0hqMDdRX1dPR2pDYTNUcFV5OTNra1dfREd3NXVmZWJyd1FubDlRS2x1M2hmMWVILWc?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-12T17:27:55+00:00",
+      "summary": "OpenAI reportedly sees major revenue slowdown&nbsp;&nbsp;Yahoo Finance"
+    },
+    {
+      "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZNVZheHkwbkhYM2wzMV9BenFzcnpUd1FxVjV0bDcwQTlCTk5ndHRLWjMzNTExeEE5THZJOUJfWHprRVl0MWQzZ0lOZmJKaU1qcmU3WGhQRHBQNGQ5SVBzbVRSZ2htMXBFLWdPdVZCb2g2UVVaX0h3QXhoNUZBdEtySHZYVjJxVTJxSTdZRjRkZTFoSEdRMFJQc3hmazVpbWVKUm1QUE9iMmFLV1E?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-11T23:30:00+00:00",
+      "summary": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches&nbsp;&nbsp;WSJ"
+    },
+    {
+      "title": "Anthropic Shares Drop on Lockup Jitters, New OpenAI Model - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVRvV01UcFJpcFFhamthSUVtYWtsbUNzbVFfWHlZWVE1eHM0VmlLZndsNDlCRFFyU1g4cjBkMEVlT1BpUUJmakJjRklVU0t1V2pyUU1Rejl0cEh3RVJtbTBpZk1ia3JRNF85c2Zpdm95TzItZHRTamc3Q0E1ODYySXdjbG9EY0N5TXdxZ2FhWWFhMjBocV9MdjVQQ09DcmVBNVZUR3c3dTM2ekk?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-14T05:54:00+00:00",
+      "summary": "Anthropic Shares Drop on Lockup Jitters, New OpenAI Model&nbsp;&nbsp;Bloomberg.com"
+    },
+    {
+      "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20 - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2hhUVJYSWh5NTB1bXFqV3dHY0hSWElZSW9OdUJWSERtOXRzUm9VMmxsV3l1NUxNMW9OMU1HaHZ6NnBWbWNfaG1vdU1WVEZCZm1qS2lmNzVHckFPVHZ6LS15bERpLVYxMEtiZDI0eG9GUjFsd2NvWC1TR0xjVWZ6aEI3T3FUWmFjV0lEdkdWQTdZX0E?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-14T01:46:00+00:00",
+      "summary": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20&nbsp;&nbsp;The Guardian"
+    },
+    {
+      "title": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ25NWDNNR0kxZFAta2hQVXN3NnFHREEwQU1lZWQ5Tnc2SWQ1VUJiUUVFcGc5ajJFOTZidmJscGZzM0lhc2ZhRVBQWHJrNTRzWHhYVEFZLUJjN3pmZWhKQ0lMdktfZGVGMXJwSVVBa0pkZzZodEM5Q2dFdkVvVExXZlAwdTVsSk11a2NyQ3FVTGhKdTZDcS10RHFINmZJSEpxR1JiUjJlSWJtQS1kckhhTmVuOW8zOFlXQTA5RGxHU0xrZDZ6Y3E4?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-12T02:23:00+00:00",
+      "summary": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports&nbsp;&nbsp;Reuters"
+    },
+    {
+      "title": "Elite hackers share how they use unreleased AI models to crack the software you rely on - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFV0NHRyMXFGc3l6S1JhNmZYNEJncnl2V190Z2FXeXB0algxQTdyNHllRzlFTWFxT2lzVERUZmlKd1NEY1hQVTR5ck5qNnplN0FiREFYVGVUblVxUzA3X3VsQVYyVVE2ZjVqSG9DQ2pWdHZhMlE0QzhoUzZ4STZKdVdqWjNWbVZvcWtpQlZ1Q1Y?oc=5",
+      "source": "Business Insider",
+      "published": "2026-12-12T10:00:00+00:00",
+      "summary": "Elite hackers share how they use unreleased AI models to crack the software you rely on&nbsp;&nbsp;Business Insider"
+    },
+    {
+      "title": "OpenAI's implied valuation rebounds to $1.4T after GPT-6.3 Astra launch - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDQ5SjROOUpFMXpUOUZYSi00YjVjdU5oVEU3UFpxZGJSMnpmb2lSTFhTekp2LVZkWU9KQml5b19CZU9YT2dMczQtSjN1SkhTWVQwZ3RaRTNxNzBrTi1QeXV0cGFRamVlWE9tZURCcmJ4TUVsUFNEeTFROTlPdG9MN3dVVXl6ZUhRc2t4Y18tREZnRGdmZGxnU2lWSElXNmlYa19QanNhZEk?oc=5",
+      "source": "Seeking Alpha",
+      "published": "2026-12-14T05:43:43+00:00",
+      "summary": "OpenAI's implied valuation rebounds to $1.4T after GPT-6.3 Astra launch&nbsp;&nbsp;Seeking Alpha"
+    },
+    {
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-11T19:05:43+00:00",
+      "summary": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic&nbsp;&nbsp;Reuters"
+    },
+    {
+      "title": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORm1wbmtGRV9CUTE1WnhlR3pIc0htTi1NMnE2VmxWaGdieEFrSFJuSlhEeVdWVGszeVdlSXlQbE0zMlIwQ1drU3NNZGd6Nk4yNXJZaExiQThUZkxWT3hnZ1IwUVhMSmMzd2h6TTkzUGlVZWpac09WdEt0UnJ1VC0zUjBXVHgwNEt5aW1EMnNabDBBU29GMF9JNi1oYnFwSzBrLVQ0WjFsRmVFNGowMGJxNlBTSzN1Zw?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-14T05:37:00+00:00",
+      "summary": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble&nbsp;&nbsp;Bloomberg.com"
+    },
+    {
+      "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRR2x4eEVmb1dSdnNfV0NRVTlVUFQ1Z3A4b0tqYUhqWmZ1V2hJR042d0JlZVBCVXMxQTlrOE5IMktmTjREeFFSaGQtb2Q0YngwWTFJM0dVdkJFeFk1QmQzX3BSNS1meVplMEpFcnpvWnZENkdxbXZqaFFobw?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "published": "2026-12-14T02:16:14+00:00",
+      "summary": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-12T18:00:00+00:00",
+      "summary": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers&nbsp;&nbsp;TechCrunch"
+    },
+    {
+      "title": "Carney meets with heads of Anthropic, OpenAI ahead of G20 summit - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNVYyemxUWmVtVlJ2V2M1eWV6V0h1V08wVm1NcVJtU3hVbVNsN2NaemUtSzB6QlFoZFpBSnZ0a1NSX1F5YlZGY2N2V01HU1lZSmNuZTFfWmFoMkFRbGpyUk5TWEIyNEl1SHpTLVUzNFRGX05aQ01YcXYxU1BKaU1mVVpxbkItMEVnU3dvcU5YT1lfY2QzckhmX1QwWTdfWnJUYXRKR3dKaHdCYXhHZ1liWU43cktPQQ?oc=5",
+      "source": "The Globe and Mail",
+      "published": "2026-12-13T20:21:09+00:00",
+      "summary": "Carney meets with heads of Anthropic, OpenAI ahead of G20 summit&nbsp;&nbsp;The Globe and Mail"
+    },
+    {
+      "title": "Breaking world records with ChatGPT - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iZlItNWR2U0pWOUhDTzRvTUtvWFA1Vzg2SGdtdy0wQl82c2p4clBXZ2wzcmJ0ejk2VHU3c0F6clV6Y1JFRlFpYkUxU1J0Y0N5UDNQZlBRRlNUTlduV1pVaHBSbTM5dw?oc=5",
+      "source": "OpenAI",
+      "published": "2026-12-14T05:50:53+00:00",
+      "summary": "Breaking world records with ChatGPT&nbsp;&nbsp;OpenAI"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-12T17:27:55+00:00",
+      "summary": "OpenAI reportedly sees major revenue slowdown&nbsp;&nbsp;TechCrunch"
+    },
+    {
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-11T19:00:01+00:00",
+      "summary": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model&nbsp;&nbsp;CNBC"
+    },
+    {
+      "title": "OpenAI sets up first mainland China subsidiary - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-11T09:26:00+00:00",
+      "summary": "OpenAI sets up first mainland China subsidiary&nbsp;&nbsp;Reuters"
+    },
+    {
+      "title": "OpenAI confirms it will not reveal its hardware device in 2026 as previously planned. - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONFBXMXFTRHlXc0Q1dk9ocnJlLS1YYWt3S2dmN0drLUNFYWxlc1RZd0VpUC10VmxpNS1PcXJiSjZRamRMZXNnSngyd2ZlaWpRYV84dm5zd3pNTE5XYm1EbUtQVlpralIyVTlTNlBhbXRVaElMUUN1TTFtbllSTFV1NDFsQ1dvSVBkeWJZMnBqeHNNQmhYMWwtZ19ya0wwZUpjYmktSkI4ZGFRMFhuVXc2czAtQnVidlFRNkJwNHVfeUNhMWc2clVSbWRCSUZxREJob0Nn?oc=5",
+      "source": "Fortune",
+      "published": "2026-12-12T00:17:00+00:00",
+      "summary": "OpenAI confirms it will not reveal its hardware device in 2026 as previously planned.&nbsp;&nbsp;Fortune"
+    },
+    {
+      "title": "OpenAI chief says no evidence links company’s models to Australian cyberattacks - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcTU5UXA3dlFlSm9mTWpLY2RPb3h6eWNnUG1rLThJNmF6aGh6MDJ3MWtabHdQU3NMRTVOZ1BkMnZHMWp3NzdLcWhPSkZPWWVRVktTRDk4U3VPYWNZNVM4T2RvdEphTzhTMWFOdVNhVWFJWDI1UGZjcFVYWVJvZFRkSUtPX0xxc3hLeDBDdGpGU1hiZmlOWjdxanZQeW0wTXktMHVVQ0V6Z01Pd3JINnByN0U0WUZrUWFPWVJrU293?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "2026-12-14T06:04:08+00:00",
+      "summary": "OpenAI chief says no evidence links company’s models to Australian cyberattacks&nbsp;&nbsp;Anadolu Ajansı"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lU1pxWHRaUmJRRXFqOHVpa0V2X1piOW1WaWJGakNvRlctN2JIdE5zeTA1ZVVpc2VZR1ptTFZOS1NsbmhYRUtvSVBqNXdxN1JveFB3elpsV0hLSEFYNG9rTnlXWUNzZ1VYNW93?oc=5",
+      "source": "OpenAI",
+      "published": "2026-12-09T20:03:22+00:00",
+      "summary": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm&nbsp;&nbsp;OpenAI"
+    },
+    {
+      "title": "How much water and electricity does AI use? - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5",
+      "source": "OpenAI",
+      "published": "2026-12-09T20:58:22+00:00",
+      "summary": "How much water and electricity does AI use?&nbsp;&nbsp;OpenAI"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5YmVKS01iUlNfRFU4OFAzM1U2aVB1OVJTNTJuejZvdnR6ak1Hdm5pbjBvb2Fja29mbnN0eUlPbmJOOWs5ejBiWGx3QWJpbm9FUzFtQW9CV0x2V2ZTZjl5MTV1UTNoZ1lkYmJtMm9Mc1c2aUtHTjBRRg?oc=5",
+      "source": "OpenAI",
+      "published": "2026-12-10T20:31:06+00:00",
+      "summary": "Reconstructing molecular structures with AI&nbsp;&nbsp;OpenAI"
+    }
+  ]
 }
