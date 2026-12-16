@@ -1,20 +1,13 @@
 {
-  "generated": "2026-12-16T05:43:47.833492+00:00",
+  "generated": "2026-12-16T16:53:03.655951+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
-      "title": "Meta brings the foundation model approach behind modern AI to brain research - The Decoder",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRm1sWURIaFFFcjQ3SjdEWi1aSk9RbFNUYm1saFpVMW5WcF96Ukd6T2NTUHpkQzdWM2FUNDJYUVJndzhtREhLZmxpdGN0dGRmcGZIUWFXZ2VpenotS0kwZFVBQW1XekpBM1MtanVHU0xOZ3hGOFQwZUtsUXZGazBoZXZPLWs5RFNDZnkzcVNzU084ZERvWDl3WmpPcE14dU4xazVZ?oc=5",
-      "source": "The Decoder",
-      "published": "2026-12-10T08:32:45+00:00",
-      "summary": "Meta brings the foundation model approach behind modern AI to brain research&nbsp;&nbsp;The Decoder"
-    },
-    {
-      "title": "Nvidia releases an open Kumo model for tabular in-context learning - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMnZPU1RNVDNBNUxZNEtnaF9VeEcwOXR1d3RzcDJCbTg5TGJ0V3lVTndWSFZBcXh3Y1dtR3RfYWdmVk5QMHJRNTBicXNjUGFSQ3RldUpENGo0aFNhY0c0cktNS3NOM2lvVDlkY2M2dGNlbEtUN2dvZFhjREFsVDRlQUkzc3hrNllaQXluVW5kbVBJeENYaVVFU1BiNG54MUpZOWZtRw?oc=5",
-      "source": "MLQ.ai",
-      "published": "2026-12-15T20:24:05+00:00",
-      "summary": "Nvidia releases an open Kumo model for tabular in-context learning&nbsp;&nbsp;MLQ.ai"
+      "title": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research - Pandaily",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1dLVUdTS1B1eC1KZU1rWDY2OVgxTmNVNXJkdWJIMkFRcUdrQzJrb3pLUmtFelFmTEhMbldONlBKNFk3dGduSE1LZjBNSFdXTDJsRzdORnZSNnd5S3VSUmpPNlBCM0pER0NDSzhXT2Noel91ZVh0c0RwWXhrdUhLRWYzSzhQQnF4VFYzbnNJd0pRcHBtNm53TQ?oc=5",
+      "source": "Pandaily",
+      "published": "2026-12-16T07:17:58+00:00",
+      "summary": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research&nbsp;&nbsp;Pandaily"
     },
     {
       "title": "Neural Network Foundation Model Theta Debuts - App Developer Magazine",
@@ -24,6 +17,13 @@
       "summary": "Neural Network Foundation Model Theta Debuts&nbsp;&nbsp;App Developer Magazine"
     },
     {
+      "title": "Meta brings the foundation model approach behind modern AI to brain research - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRm1sWURIaFFFcjQ3SjdEWi1aSk9RbFNUYm1saFpVMW5WcF96Ukd6T2NTUHpkQzdWM2FUNDJYUVJndzhtREhLZmxpdGN0dGRmcGZIUWFXZ2VpenotS0kwZFVBQW1XekpBM1MtanVHU0xOZ3hGOFQwZUtsUXZGazBoZXZPLWs5RFNDZnkzcVNzU084ZERvWDl3WmpPcE14dU4xazVZ?oc=5",
+      "source": "The Decoder",
+      "published": "2026-12-10T08:32:45+00:00",
+      "summary": "Meta brings the foundation model approach behind modern AI to brain research&nbsp;&nbsp;The Decoder"
+    },
+    {
       "title": "NVIDIA Kumo Tabular Language Predictor: 4B Table AI Model - explainx.ai",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ1RhU0lKT1M1clY3amx0SnJRMmFqNWZaMU1OcHJqT3l6bHd2TktHRWJWMzZ6UGt2eDRhdmZaQUttS0MxZGgweElkLXZzWnZKTnR4NGtKb0lqLVdFaWVEc3RTcHUwQ1NpOERyN2cxY3EweVR5czRIVHFmdS1aQnVnZ2c2bnNOZ0ZJX2w1MG5NU19MVlBRLTk5U25vR0gwaFZuNnhBeWJqd1U?oc=5",
       "source": "explainx.ai",
@@ -31,18 +31,25 @@
       "summary": "NVIDIA Kumo Tabular Language Predictor: 4B Table AI Model&nbsp;&nbsp;explainx.ai"
     },
     {
-      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
-      "source": "Mistral AI",
-      "published": "2026-12-03T14:28:28+00:00",
-      "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model&nbsp;&nbsp;Mistral AI"
-    },
-    {
       "title": "Introducing the Third Generation of Apple’s Foundation Models - Apple Machine Learning Research",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWFwVWV1S21nVERzdE5Zb2Q4UldqWkFFRjBBQ3cxWXRoSUtPcXc5N25VQU45N3Fma09fSGpKd2E5QUNwOXFjZFd0MEdVOUZiZU4telJOTzA5TWp3dmdSbDk2MllkZW1MS3pHbUZPbDIxUlNMVjBnZVpKaFhoM2J0NXF2Q1lfY2NBMHdzTnpBc3BBdHVKR19oaUxrdU9kX1k?oc=5",
       "source": "Apple Machine Learning Research",
       "published": "2026-06-08T07:00:00+00:00",
       "summary": "Introducing the Third Generation of Apple’s Foundation Models&nbsp;&nbsp;Apple Machine Learning Research"
+    },
+    {
+      "title": "Nvidia releases an open Kumo model for tabular in-context learning - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMnZPU1RNVDNBNUxZNEtnaF9VeEcwOXR1d3RzcDJCbTg5TGJ0V3lVTndWSFZBcXh3Y1dtR3RfYWdmVk5QMHJRNTBicXNjUGFSQ3RldUpENGo0aFNhY0c0cktNS3NOM2lvVDlkY2M2dGNlbEtUN2dvZFhjREFsVDRlQUkzc3hrNllaQXluVW5kbVBJeENYaVVFU1BiNG54MUpZOWZtRw?oc=5",
+      "source": "MLQ.ai",
+      "published": "2026-12-15T20:24:05+00:00",
+      "summary": "Nvidia releases an open Kumo model for tabular in-context learning&nbsp;&nbsp;MLQ.ai"
+    },
+    {
+      "title": "Timestral: Mistral's time-series foundation models - Mistral AI",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05ZVhoN0NkX3dmRnJrMGtrbDRQb1NlaVRETlkzZmVyLWFrT1JNWkFhWG4xYnlrQWQzbmh5RS1EU01nYV92ZUMxR1l3?oc=5",
+      "source": "Mistral AI",
+      "published": "2026-10-15T07:00:00+00:00",
+      "summary": "Timestral: Mistral's time-series foundation models&nbsp;&nbsp;Mistral AI"
     },
     {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI",
@@ -73,18 +80,11 @@
       "summary": "Introducing Geospatial Foundation Models in ArcGIS&nbsp;&nbsp;Esri"
     },
     {
-      "title": "Jais 3 Launches: 6 Arabic AI Models Span 375B Params [2026] - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BazFDcTZBQTljempFWVZtSmJIbTFMTEdXaE9UV2VjNWVoTlp6R3VWVTFoQ0JSNDdQSUp5NHpFT0NzdVg0bVRzZUZwajBSZV83V0NiVU1hM3dHdE5WclZYMnhwZk8yeG11OG1QaWU0RQ?oc=5",
-      "source": "shattered.io",
-      "published": "2026-10-15T07:00:00+00:00",
-      "summary": "Jais 3 Launches: 6 Arabic AI Models Span 375B Params [2026]&nbsp;&nbsp;shattered.io"
-    },
-    {
-      "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
-      "source": "Press Information Bureau",
-      "published": "2026-11-26T08:00:00+00:00",
-      "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdkRrN3NWNzFEeGh4eV9qTXBneUxzS0JCN2FJOEY3bnhfN0JIajJDWGszRGlxWEV3UGFTekFmajVLQlFPekZUYkhWWXhQNUVaUG8wNkZZY3lXdDZQTzEwN0wwUzVyWUdKaDBZUTlGWjAzM2hhT1BEV2hJeEtaa213VGpzZk5GQTl5eWtkdGNQZ3hJUHhNZ3NPZHlVQWp3YzNCdC1LX1psUXlNdnYyWFR1Ym9neUt6M2pySnZMcg?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-11-28T08:00:00+00:00",
+      "summary": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security&nbsp;&nbsp;TechCrunch"
     },
     {
       "title": "HOPPR Introduces New AI Model for Chest CT Exams - dicardiology.com",
@@ -94,6 +94,13 @@
       "summary": "HOPPR Introduces New AI Model for Chest CT Exams&nbsp;&nbsp;dicardiology.com"
     },
     {
+      "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
+      "source": "Press Information Bureau",
+      "published": "2026-11-26T08:00:00+00:00",
+      "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
+    },
+    {
       "title": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli - AI at Meta",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Rd2pOUU1CV2NoemxULUp1amQyRU02NkVBUmV1WnJfLVRHV0MyVFFPWl9fMTg3TUhhNFRibG4wbUU0Z2txeWc4MGRkYkdLLUJuMGVUWXh4ZnRJOERieDhNamhpVUxvZktJTENLdkFBVExVR2lmNV9z?oc=5",
       "source": "AI at Meta",
@@ -101,11 +108,11 @@
       "summary": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli&nbsp;&nbsp;AI at Meta"
     },
     {
-      "title": "Predactiv Introduces the People Model, One of the First AI Foundation Models Built for People, Not Text - PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdEpna0NLVUhWN2hIeVhqMXhWWV94Tzd6VjBFNklKOGtRMTBkdVkxWkJMVHMwd05rZ0JaeFMwQ09sTmtiSEM3WmEydmVscVMxOFZkZHBqdkxhNlBzdFBucUQwYTVRRlBKbTJRcGxSeHNrRTVERUdRc1g2SHA4SUZTUkN1bUpFMDZ4bGdrWFVEczgzQ0Nvbm1KTUJsNFpKa1VnSDY1Q3Z4bzM1V19DR2s0Zm9VbHF1OE1fUlFYY2JBbENUd0Q1eUZaX0dKT3QwZ2djd0NTcnMyTHNtVGhDRy1wakdOODFwU0ZvSFdpSGVB?oc=5",
-      "source": "PR Newswire",
-      "published": "2026-09-30T07:00:00+00:00",
-      "summary": "Predactiv Introduces the People Model, One of the First AI Foundation Models Built for People, Not Text&nbsp;&nbsp;PR Newswire"
+      "title": "End-to-end multimodal pathology foundation model with clinical dialogue - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4aU5ITnRzejE4YkRfYkFacDNBWTVRM1hMeEVseUR6RG84UHpJbUgwS2hiZ0FWWm5GZzhobVQ4NnpRYmJEZk9lbEVzNkloMzFzaExiSl9ra2ZocUJ1Z0cw?oc=5",
+      "source": "Nature",
+      "published": "2026-07-31T07:00:00+00:00",
+      "summary": "End-to-end multimodal pathology foundation model with clinical dialogue&nbsp;&nbsp;Nature"
     },
     {
       "title": "Microsoft takes on AI rivals with three new foundational models - TechCrunch",
@@ -113,20 +120,6 @@
       "source": "TechCrunch",
       "published": "2026-04-02T07:00:00+00:00",
       "summary": "Microsoft takes on AI rivals with three new foundational models&nbsp;&nbsp;TechCrunch"
-    },
-    {
-      "title": "Timestral: Mistral's time-series foundation models - Mistral AI",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05ZVhoN0NkX3dmRnJrMGtrbDRQb1NlaVRETlkzZmVyLWFrT1JNWkFhWG4xYnlrQWQzbmh5RS1EU01nYV92ZUMxR1l3?oc=5",
-      "source": "Mistral AI",
-      "published": "2026-10-15T07:00:00+00:00",
-      "summary": "Timestral: Mistral's time-series foundation models&nbsp;&nbsp;Mistral AI"
-    },
-    {
-      "title": "End-to-end multimodal pathology foundation model with clinical dialogue - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4aU5ITnRzejE4YkRfYkFacDNBWTVRM1hMeEVseUR6RG84UHpJbUgwS2hiZ0FWWm5GZzhobVQ4NnpRYmJEZk9lbEVzNkloMzFzaExiSl9ra2ZocUJ1Z0cw?oc=5",
-      "source": "Nature",
-      "published": "2026-07-31T07:00:00+00:00",
-      "summary": "End-to-end multimodal pathology foundation model with clinical dialogue&nbsp;&nbsp;Nature"
     },
     {
       "title": "Scaling up training dataset size for transcriptomic AI models is much pain with little gain - Nature",
@@ -150,6 +143,13 @@
       "summary": "Decipher-MR: a vision-language foundation model for 3D MRI representations&nbsp;&nbsp;Nature"
     },
     {
+      "title": "Predactiv Introduces the People Model, One of the First AI Foundation Models Built for People, Not Text - PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdEpna0NLVUhWN2hIeVhqMXhWWV94Tzd6VjBFNklKOGtRMTBkdVkxWkJMVHMwd05rZ0JaeFMwQ09sTmtiSEM3WmEydmVscVMxOFZkZHBqdkxhNlBzdFBucUQwYTVRRlBKbTJRcGxSeHNrRTVERUdRc1g2SHA4SUZTUkN1bUpFMDZ4bGdrWFVEczgzQ0Nvbm1KTUJsNFpKa1VnSDY1Q3Z4bzM1V19DR2s0Zm9VbHF1OE1fUlFYY2JBbENUd0Q1eUZaX0dKT3QwZ2djd0NTcnMyTHNtVGhDRy1wakdOODFwU0ZvSFdpSGVB?oc=5",
+      "source": "PR Newswire",
+      "published": "2026-09-30T07:00:00+00:00",
+      "summary": "Predactiv Introduces the People Model, One of the First AI Foundation Models Built for People, Not Text&nbsp;&nbsp;PR Newswire"
+    },
+    {
       "title": "TabFM and the Rise of Tabular Foundation Models - Medium",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeU9KMEhILXk0OFptSkdoMWZFWFpNUlZ2eXFQOVQ1UjdoMjQ1LXRCU29oQjdkU0FiNlZZNlhuNzRNTTVBMzE3eVRWMWJ6Z2lDRi1oWEZueklxbm5pWkpuc0sxYVozeEpsVGhOX2lXWGMxZlBLZzFUdVBkeUIyTnRmd1hMSU1RNy1icTBNLWZWeVZFaUtUVVAw?oc=5",
       "source": "Medium",
@@ -164,18 +164,18 @@
       "summary": "RLWRLD releases RLDX-1, a dexterity-first foundation model for robot hands&nbsp;&nbsp;The Robot Report"
     },
     {
-      "title": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar - www.pib.gov.in",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmxtUnJRRWRlVXpmczdWVERGdDhsT2RQX3FDd0dRdEV0MU9XRjZvdzdvSDZNSVdFWm9Ic2ZzbFZXc3pyeUlabk1HOVVHS3plUHd6UUdOZWs5Tm15d3RSU0JMS2NnNXJKeFMxeDgzMnBrWHV0T1htU3drR0h5YnNqWGV3?oc=5",
-      "source": "www.pib.gov.in",
-      "published": "2026-12-09T23:49:33+00:00",
-      "summary": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar&nbsp;&nbsp;www.pib.gov.in"
-    },
-    {
       "title": "Apple’s third-generation Foundation Models explained - 9to5Mac",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRnVNbksyX2MxcEdhZVdMQmQwLWlKc3dWYjNiQ19ibmtfaW5zcF8zWDNoVjd2T1psRXo0LTdsTGZHUllNVXUwM0dENHdVZU1wSWNDejVaNWNzeFVtY3BjYzV3VVZRWXdFMDRWSkdWbVBCQ1ZPNVJfQXVzRGFSMmpXWktJZW44X1A5aUNqdFQwck9zWGlmdU1pZG9ualZ4VE9UOEtXYmh0Z2FabnE4TGxMTVNBX25iVGxIYXc?oc=5",
       "source": "9to5Mac",
       "published": "2026-06-11T07:00:00+00:00",
       "summary": "Apple’s third-generation Foundation Models explained&nbsp;&nbsp;9to5Mac"
+    },
+    {
+      "title": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar - Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3QzRsY1l0S2J4VTMxeGVEZWJtSFVzMEpBcnRxalQ5MUlaNWg3SWJRb0FWbHpuVUFyYndoWExZQU5OSHp0MmhRa0lhWVpGQnAxTTBOdFdTZnhtRDhOTWt4OWdOY2NOV2RuS0dDdENlcmxqdmlfZnF6R2RVUQ?oc=5",
+      "source": "Press Information Bureau",
+      "published": "2026-11-03T08:00:00+00:00",
+      "summary": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar&nbsp;&nbsp;Press Information Bureau"
     }
   ]
 }
