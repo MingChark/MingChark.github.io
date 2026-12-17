@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T12:39:36.689562+00:00",
+  "generated": "2026-12-17T21:54:01.184578+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
@@ -15,13 +15,6 @@
       "source": "Nature",
       "published": "2026-10-29T07:00:00+00:00",
       "summary": "A clinical multimodal vision language foundation model with fine-grain explainability&nbsp;&nbsp;Nature"
-    },
-    {
-      "title": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research - Pandaily",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1dLVUdTS1B1eC1KZU1rWDY2OVgxTmNVNXJkdWJIMkFRcUdrQzJrb3pLUmtFelFmTEhMbldONlBKNFk3dGduSE1LZjBNSFdXTDJsRzdORnZSNnd5S3VSUmpPNlBCM0pER0NDSzhXT2Noel91ZVh0c0RwWXhrdUhLRWYzSzhQQnF4VFYzbnNJd0pRcHBtNm53TQ?oc=5",
-      "source": "Pandaily",
-      "published": "2026-12-16T07:17:58+00:00",
-      "summary": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research&nbsp;&nbsp;Pandaily"
     },
     {
       "title": "Meta brings the foundation model approach behind modern AI to brain research - The Decoder",
@@ -80,6 +73,13 @@
       "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
     },
     {
+      "title": "Jais 3 Launches: 6 Arabic AI Models Span 375B Params [2026] - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BazFDcTZBQTljempFWVZtSmJIbTFMTEdXaE9UV2VjNWVoTlp6R3VWVTFoQ0JSNDdQSUp5NHpFT0NzdVg0bVRzZUZwajBSZV83V0NiVU1hM3dHdE5WclZYMnhwZk8yeG11OG1QaWU0RQ?oc=5",
+      "source": "shattered.io",
+      "published": "2026-10-15T07:00:00+00:00",
+      "summary": "Jais 3 Launches: 6 Arabic AI Models Span 375B Params [2026]&nbsp;&nbsp;shattered.io"
+    },
+    {
       "title": "HOPPR Introduces New AI Model for Chest CT Exams - dicardiology.com",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUU8tWk5ZVHgxMGtuVUFMSmRQWkF3SGF1YUJGOU9LQzE2Vno0WHdvZG5Zel9wSE5vX3djTWFlZTVsRE1jRkRUZ0wzaVZlZ2I4MktkMGtiLURxd1lFLW1zNFdZWlhoZEc0WEVqaVRsMjFxenNnbmV1MUpQeUpuSlVDMDkzMllaOTV3?oc=5",
       "source": "dicardiology.com",
@@ -101,11 +101,11 @@
       "summary": "Microsoft takes on AI rivals with three new foundational models&nbsp;&nbsp;TechCrunch"
     },
     {
-      "title": "Predactiv Introduces the People Model, One of the First AI Foundation Models Built for People, Not Text - PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdEpna0NLVUhWN2hIeVhqMXhWWV94Tzd6VjBFNklKOGtRMTBkdVkxWkJMVHMwd05rZ0JaeFMwQ09sTmtiSEM3WmEydmVscVMxOFZkZHBqdkxhNlBzdFBucUQwYTVRRlBKbTJRcGxSeHNrRTVERUdRc1g2SHA4SUZTUkN1bUpFMDZ4bGdrWFVEczgzQ0Nvbm1KTUJsNFpKa1VnSDY1Q3Z4bzM1V19DR2s0Zm9VbHF1OE1fUlFYY2JBbENUd0Q1eUZaX0dKT3QwZ2djd0NTcnMyTHNtVGhDRy1wakdOODFwU0ZvSFdpSGVB?oc=5",
-      "source": "PR Newswire",
-      "published": "2026-09-30T07:00:00+00:00",
-      "summary": "Predactiv Introduces the People Model, One of the First AI Foundation Models Built for People, Not Text&nbsp;&nbsp;PR Newswire"
+      "title": "TabFM and the Rise of Tabular Foundation Models - Medium",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeU9KMEhILXk0OFptSkdoMWZFWFpNUlZ2eXFQOVQ1UjdoMjQ1LXRCU29oQjdkU0FiNlZZNlhuNzRNTTVBMzE3eVRWMWJ6Z2lDRi1oWEZueklxbm5pWkpuc0sxYVozeEpsVGhOX2lXWGMxZlBLZzFUdVBkeUIyTnRmd1hMSU1RNy1icTBNLWZWeVZFaUtUVVAw?oc=5",
+      "source": "Medium",
+      "published": "2026-07-04T07:00:00+00:00",
+      "summary": "TabFM and the Rise of Tabular Foundation Models&nbsp;&nbsp;Medium"
     },
     {
       "title": "An open vision-language model for diverse medical applications - Nature",
@@ -143,13 +143,6 @@
       "summary": "Decipher-MR: a vision-language foundation model for 3D MRI representations&nbsp;&nbsp;Nature"
     },
     {
-      "title": "TabFM and the Rise of Tabular Foundation Models - Medium",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeU9KMEhILXk0OFptSkdoMWZFWFpNUlZ2eXFQOVQ1UjdoMjQ1LXRCU29oQjdkU0FiNlZZNlhuNzRNTTVBMzE3eVRWMWJ6Z2lDRi1oWEZueklxbm5pWkpuc0sxYVozeEpsVGhOX2lXWGMxZlBLZzFUdVBkeUIyTnRmd1hMSU1RNy1icTBNLWZWeVZFaUtUVVAw?oc=5",
-      "source": "Medium",
-      "published": "2026-07-04T07:00:00+00:00",
-      "summary": "TabFM and the Rise of Tabular Foundation Models&nbsp;&nbsp;Medium"
-    },
-    {
       "title": "RLWRLD releases RLDX-1, a dexterity-first foundation model for robot hands - The Robot Report",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzE2aUVaa2FrWGpodm5LNl9zdDVQOXIxSE8wVnFscTZHVW0xLVhCdEdPNXNxeHV1V1pxMmFlUlZHMnZOSmtKNTU3MjhyaFk4UzV2N2RvQ3NyNlNQcFdXMG9mNGRqdjFiNVcyeVJaUi1yWmpLX0loTzlFUGg0ZzB1eTdLRVU4NnVSM2l2MlJRRmljZ0JDZXpjdVFMR0ZhTlcxRkpDX3BEQlE?oc=5",
       "source": "The Robot Report",
@@ -171,11 +164,18 @@
       "summary": "HUMAIN M3: Saudi Arabia’s Arabic AI Model, Examined&nbsp;&nbsp;vision2030.ai"
     },
     {
-      "title": "Google AI Introduces TabFM: A Hybrid-Attention Tabular Foundation Model for Zero-Shot Classification and Regression - MarkTechPost",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbnplbWpZMHl1N2NsUkNxY0Zia1o4SThnT25icGo1T0s2Q2ZYLUlzdXg5ODM3YjdVbG90Nzc4Q3dScWQ4SWt1ZnhFWHhKeWJWVnRlVWpXemx6eWZvWWFZeU9JaDZEcEN4d2l0aXZXRlppNERPcUZYUDE2M2tlRzFOdEhPTDhCQ003ZTg4eFZGemVLNmxEYmVYblViV3RnUncxOFlILWtCMURQa0M1Tk9lN0NPbU1zWkZqZlNKaFpRZnM3aVExbjVWZWxXV3RyUlVYU2NTY3ZrZF9ucHM5VkNzQUprcldhMV83bjM00gHrAUFVX3lxTE1uemVtalkweXU3Y2xSQ3FjRmJrWjhJOGdPbmJwajVPSzZDZlgtSXN1eDk4MzdiN1Vsb3Q3NzhDd1JxZDhJa3VmeEVYeEp5YlZWdGVVald6bHp5Zm9ZYVl5T0loNkRwQ3h3aXRpdldGWmk0RE9xRlhQMTYza2VHMU50SE9MOEJDTTdlODh4VkZ6ZUs2bERiZVhuVWJXdGdSdzE4WUgta0IxRFBrQzVOT2U3Q09tTXNaRmpmU0poWlFmczdpUTFuNVZlbFdXdHJSVVhTY1NjdmtkX25wczlWQ3NBSmtyV2ExXzduMzQ?oc=5",
-      "source": "MarkTechPost",
-      "published": "2026-07-01T07:00:00+00:00",
-      "summary": "Google AI Introduces TabFM: A Hybrid-Attention Tabular Foundation Model for Zero-Shot Classification and Regression&nbsp;&nbsp;MarkTechPost"
+      "title": "Genome modelling and design across all domains of life with Evo 2 - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52NlhqeTRHUGVIVGxNYmdKMUhJeEhXX0pfVllBbWtwMnhqdm5teEREd1J4YWRQX2pCOFdLVTlkSkVSYzFZQ2JleEZkWXlINF8xWm4xX2N4OWFIdUVrSGNR?oc=5",
+      "source": "Nature",
+      "published": "2026-03-04T08:00:00+00:00",
+      "summary": "Genome modelling and design across all domains of life with Evo 2&nbsp;&nbsp;Nature"
+    },
+    {
+      "title": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar - Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3QzRsY1l0S2J4VTMxeGVEZWJtSFVzMEpBcnRxalQ5MUlaNWg3SWJRb0FWbHpuVUFyYndoWExZQU5OSHp0MmhRa0lhWVpGQnAxTTBOdFdTZnhtRDhOTWt4OWdOY2NOV2RuS0dDdENlcmxqdmlfZnF6R2RVUQ?oc=5",
+      "source": "Press Information Bureau",
+      "published": "2026-11-03T08:00:00+00:00",
+      "summary": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar&nbsp;&nbsp;Press Information Bureau"
     }
   ]
 }
