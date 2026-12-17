@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T05:12:53.846822+00:00",
+  "generated": "2026-12-17T12:39:36.689562+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
@@ -10,6 +10,13 @@
       "summary": "Introducing the Third Generation of Apple’s Foundation Models&nbsp;&nbsp;Apple Machine Learning Research"
     },
     {
+      "title": "A clinical multimodal vision language foundation model with fine-grain explainability - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NSkFyeDNuT2J1ME9SdzgyaURJNG5QQlEyVnRiaXpQZ1ZZVlVvVS1USnBrcm82VWp4TEkyamJldi1oS1BRZlBTdC1lV2ZlYlFJMkV3ZWN5VHFfWU9kT2ZZ?oc=5",
+      "source": "Nature",
+      "published": "2026-10-29T07:00:00+00:00",
+      "summary": "A clinical multimodal vision language foundation model with fine-grain explainability&nbsp;&nbsp;Nature"
+    },
+    {
       "title": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research - Pandaily",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1dLVUdTS1B1eC1KZU1rWDY2OVgxTmNVNXJkdWJIMkFRcUdrQzJrb3pLUmtFelFmTEhMbldONlBKNFk3dGduSE1LZjBNSFdXTDJsRzdORnZSNnd5S3VSUmpPNlBCM0pER0NDSzhXT2Noel91ZVh0c0RwWXhrdUhLRWYzSzhQQnF4VFYzbnNJd0pRcHBtNm53TQ?oc=5",
       "source": "Pandaily",
@@ -17,18 +24,18 @@
       "summary": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research&nbsp;&nbsp;Pandaily"
     },
     {
-      "title": "Neural Network Foundation Model Theta Debuts - App Developer Magazine",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGdEemZvMDhTWFdmNU9SWHBqeExic2h5dk55NGVZbDlDVjgxdzQ5Q216NTBERFp5TXQzZkpmS0xrd19hQmpjQ0FZOF9FSHdyYUx0ejJiUUx2T0kyZk83MWQ2VEdaM1QwY3FFLWFDcXhBMmk0S2JIenAtVlM3aldacXZydm8?oc=5",
-      "source": "App Developer Magazine",
-      "published": "2026-12-10T13:00:54+00:00",
-      "summary": "Neural Network Foundation Model Theta Debuts&nbsp;&nbsp;App Developer Magazine"
-    },
-    {
       "title": "Meta brings the foundation model approach behind modern AI to brain research - The Decoder",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRm1sWURIaFFFcjQ3SjdEWi1aSk9RbFNUYm1saFpVMW5WcF96Ukd6T2NTUHpkQzdWM2FUNDJYUVJndzhtREhLZmxpdGN0dGRmcGZIUWFXZ2VpenotS0kwZFVBQW1XekpBM1MtanVHU0xOZ3hGOFQwZUtsUXZGazBoZXZPLWs5RFNDZnkzcVNzU084ZERvWDl3WmpPcE14dU4xazVZ?oc=5",
       "source": "The Decoder",
       "published": "2026-12-10T08:32:45+00:00",
       "summary": "Meta brings the foundation model approach behind modern AI to brain research&nbsp;&nbsp;The Decoder"
+    },
+    {
+      "title": "Neural Network Foundation Model Theta Debuts - App Developer Magazine",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGdEemZvMDhTWFdmNU9SWHBqeExic2h5dk55NGVZbDlDVjgxdzQ5Q216NTBERFp5TXQzZkpmS0xrd19hQmpjQ0FZOF9FSHdyYUx0ejJiUUx2T0kyZk83MWQ2VEdaM1QwY3FFLWFDcXhBMmk0S2JIenAtVlM3aldacXZydm8?oc=5",
+      "source": "App Developer Magazine",
+      "published": "2026-12-10T13:00:54+00:00",
+      "summary": "Neural Network Foundation Model Theta Debuts&nbsp;&nbsp;App Developer Magazine"
     },
     {
       "title": "Timestral: Mistral's time-series foundation models - Mistral AI",
@@ -59,25 +66,11 @@
       "summary": "Introducing TabFM: A zero-shot foundation model for tabular data&nbsp;&nbsp;Google Research"
     },
     {
-      "title": "An open vision-language model for diverse medical applications - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12S1R2MXpxNnpkQnEzUHVlcEtBNmxpdnNueFB6ck13Nmx4UkowTVpqMXVRb0VlZ0xLcW5LbEZkWGlSaTBOdV9pWkFFQTVrMnJJRU1mNzV3MDFtOERTREFZ?oc=5",
-      "source": "Nature",
-      "published": "2026-10-06T07:00:00+00:00",
-      "summary": "An open vision-language model for diverse medical applications&nbsp;&nbsp;Nature"
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security - TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdkRrN3NWNzFEeGh4eV9qTXBneUxzS0JCN2FJOEY3bnhfN0JIajJDWGszRGlxWEV3UGFTekFmajVLQlFPekZUYkhWWXhQNUVaUG8wNkZZY3lXdDZQTzEwN0wwUzVyWUdKaDBZUTlGWjAzM2hhT1BEV2hJeEtaa213VGpzZk5GQTl5eWtkdGNQZ3hJUHhNZ3NPZHlVQWp3YzNCdC1LX1psUXlNdnYyWFR1Ym9neUt6M2pySnZMcg?oc=5",
-      "source": "TechCrunch",
-      "published": "2026-11-28T08:00:00+00:00",
-      "summary": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security&nbsp;&nbsp;TechCrunch"
-    },
-    {
-      "title": "HOPPR Introduces New AI Model for Chest CT Exams - dicardiology.com",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUU8tWk5ZVHgxMGtuVUFMSmRQWkF3SGF1YUJGOU9LQzE2Vno0WHdvZG5Zel9wSE5vX3djTWFlZTVsRE1jRkRUZ0wzaVZlZ2I4MktkMGtiLURxd1lFLW1zNFdZWlhoZEc0WEVqaVRsMjFxenNnbmV1MUpQeUpuSlVDMDkzMllaOTV3?oc=5",
-      "source": "dicardiology.com",
-      "published": "2026-07-23T07:00:00+00:00",
-      "summary": "HOPPR Introduces New AI Model for Chest CT Exams&nbsp;&nbsp;dicardiology.com"
+      "title": "Nvidia releases an open Kumo model for tabular in-context learning - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMnZPU1RNVDNBNUxZNEtnaF9VeEcwOXR1d3RzcDJCbTg5TGJ0V3lVTndWSFZBcXh3Y1dtR3RfYWdmVk5QMHJRNTBicXNjUGFSQ3RldUpENGo0aFNhY0c0cktNS3NOM2lvVDlkY2M2dGNlbEtUN2dvZFhjREFsVDRlQUkzc3hrNllaQXluVW5kbVBJeENYaVVFU1BiNG54MUpZOWZtRw?oc=5",
+      "source": "MLQ.ai",
+      "published": "2026-12-15T20:24:05+00:00",
+      "summary": "Nvidia releases an open Kumo model for tabular in-context learning&nbsp;&nbsp;MLQ.ai"
     },
     {
       "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
@@ -87,11 +80,25 @@
       "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
     },
     {
+      "title": "HOPPR Introduces New AI Model for Chest CT Exams - dicardiology.com",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUU8tWk5ZVHgxMGtuVUFMSmRQWkF3SGF1YUJGOU9LQzE2Vno0WHdvZG5Zel9wSE5vX3djTWFlZTVsRE1jRkRUZ0wzaVZlZ2I4MktkMGtiLURxd1lFLW1zNFdZWlhoZEc0WEVqaVRsMjFxenNnbmV1MUpQeUpuSlVDMDkzMllaOTV3?oc=5",
+      "source": "dicardiology.com",
+      "published": "2026-07-23T07:00:00+00:00",
+      "summary": "HOPPR Introduces New AI Model for Chest CT Exams&nbsp;&nbsp;dicardiology.com"
+    },
+    {
       "title": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli - AI at Meta",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Rd2pOUU1CV2NoemxULUp1amQyRU02NkVBUmV1WnJfLVRHV0MyVFFPWl9fMTg3TUhhNFRibG4wbUU0Z2txeWc4MGRkYkdLLUJuMGVUWXh4ZnRJOERieDhNamhpVUxvZktJTENLdkFBVExVR2lmNV9z?oc=5",
       "source": "AI at Meta",
       "published": "2026-03-26T07:00:00+00:00",
       "summary": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli&nbsp;&nbsp;AI at Meta"
+    },
+    {
+      "title": "Microsoft takes on AI rivals with three new foundational models - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjVQNERwX2JBZ0ZzMHdZOTQ1LVJOQWN0TUJzT3JlbUU1eUI2NFRWSzZvRHJ2SXdZbFJwNzk5eWdGcDRIc2xMdTV0el9pVHEzMXhaUUswU2o3S1RQQkFObmRLeHZlcDNpME1YM0Y0SzJRZkNZV21la3YwRDdxbk9LV2NpWk85RXU2YUtUMV9oeHhPSk1GNGFHZHd1VmFjRDQ?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-04-02T07:00:00+00:00",
+      "summary": "Microsoft takes on AI rivals with three new foundational models&nbsp;&nbsp;TechCrunch"
     },
     {
       "title": "Predactiv Introduces the People Model, One of the First AI Foundation Models Built for People, Not Text - PR Newswire",
@@ -101,11 +108,11 @@
       "summary": "Predactiv Introduces the People Model, One of the First AI Foundation Models Built for People, Not Text&nbsp;&nbsp;PR Newswire"
     },
     {
-      "title": "TabFM and the Rise of Tabular Foundation Models - Medium",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeU9KMEhILXk0OFptSkdoMWZFWFpNUlZ2eXFQOVQ1UjdoMjQ1LXRCU29oQjdkU0FiNlZZNlhuNzRNTTVBMzE3eVRWMWJ6Z2lDRi1oWEZueklxbm5pWkpuc0sxYVozeEpsVGhOX2lXWGMxZlBLZzFUdVBkeUIyTnRmd1hMSU1RNy1icTBNLWZWeVZFaUtUVVAw?oc=5",
-      "source": "Medium",
-      "published": "2026-07-04T07:00:00+00:00",
-      "summary": "TabFM and the Rise of Tabular Foundation Models&nbsp;&nbsp;Medium"
+      "title": "An open vision-language model for diverse medical applications - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12S1R2MXpxNnpkQnEzUHVlcEtBNmxpdnNueFB6ck13Nmx4UkowTVpqMXVRb0VlZ0xLcW5LbEZkWGlSaTBOdV9pWkFFQTVrMnJJRU1mNzV3MDFtOERTREFZ?oc=5",
+      "source": "Nature",
+      "published": "2026-10-06T07:00:00+00:00",
+      "summary": "An open vision-language model for diverse medical applications&nbsp;&nbsp;Nature"
     },
     {
       "title": "End-to-end multimodal pathology foundation model with clinical dialogue - Nature",
@@ -113,13 +120,6 @@
       "source": "Nature",
       "published": "2026-07-31T07:00:00+00:00",
       "summary": "End-to-end multimodal pathology foundation model with clinical dialogue&nbsp;&nbsp;Nature"
-    },
-    {
-      "title": "Microsoft takes on AI rivals with three new foundational models - TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjVQNERwX2JBZ0ZzMHdZOTQ1LVJOQWN0TUJzT3JlbUU1eUI2NFRWSzZvRHJ2SXdZbFJwNzk5eWdGcDRIc2xMdTV0el9pVHEzMXhaUUswU2o3S1RQQkFObmRLeHZlcDNpME1YM0Y0SzJRZkNZV21la3YwRDdxbk9LV2NpWk85RXU2YUtUMV9oeHhPSk1GNGFHZHd1VmFjRDQ?oc=5",
-      "source": "TechCrunch",
-      "published": "2026-04-02T07:00:00+00:00",
-      "summary": "Microsoft takes on AI rivals with three new foundational models&nbsp;&nbsp;TechCrunch"
     },
     {
       "title": "Scaling up training dataset size for transcriptomic AI models is much pain with little gain - Nature",
@@ -143,6 +143,13 @@
       "summary": "Decipher-MR: a vision-language foundation model for 3D MRI representations&nbsp;&nbsp;Nature"
     },
     {
+      "title": "TabFM and the Rise of Tabular Foundation Models - Medium",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeU9KMEhILXk0OFptSkdoMWZFWFpNUlZ2eXFQOVQ1UjdoMjQ1LXRCU29oQjdkU0FiNlZZNlhuNzRNTTVBMzE3eVRWMWJ6Z2lDRi1oWEZueklxbm5pWkpuc0sxYVozeEpsVGhOX2lXWGMxZlBLZzFUdVBkeUIyTnRmd1hMSU1RNy1icTBNLWZWeVZFaUtUVVAw?oc=5",
+      "source": "Medium",
+      "published": "2026-07-04T07:00:00+00:00",
+      "summary": "TabFM and the Rise of Tabular Foundation Models&nbsp;&nbsp;Medium"
+    },
+    {
       "title": "RLWRLD releases RLDX-1, a dexterity-first foundation model for robot hands - The Robot Report",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzE2aUVaa2FrWGpodm5LNl9zdDVQOXIxSE8wVnFscTZHVW0xLVhCdEdPNXNxeHV1V1pxMmFlUlZHMnZOSmtKNTU3MjhyaFk4UzV2N2RvQ3NyNlNQcFdXMG9mNGRqdjFiNVcyeVJaUi1yWmpLX0loTzlFUGg0ZzB1eTdLRVU4NnVSM2l2MlJRRmljZ0JDZXpjdVFMR0ZhTlcxRkpDX3BEQlE?oc=5",
       "source": "The Robot Report",
@@ -164,18 +171,11 @@
       "summary": "HUMAIN M3: Saudi Arabia’s Arabic AI Model, Examined&nbsp;&nbsp;vision2030.ai"
     },
     {
-      "title": "ETRI begins development of a 100B-scale large foundation model - EurekAlert!",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wTWZ5UkE3NGRMVDRsRmhGaEFDU244WE80WkQyWUdZazNlREZBWEUzTmtKLUF4dUZWeWdMMnBHMmQtNFh4SWtmMmp4TXJ4cm96Rkw0TVBNU19jNmVQ?oc=5",
-      "source": "EurekAlert!",
-      "published": "2026-01-05T08:00:00+00:00",
-      "summary": "ETRI begins development of a 100B-scale large foundation model&nbsp;&nbsp;EurekAlert!"
-    },
-    {
-      "title": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar - Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3QzRsY1l0S2J4VTMxeGVEZWJtSFVzMEpBcnRxalQ5MUlaNWg3SWJRb0FWbHpuVUFyYndoWExZQU5OSHp0MmhRa0lhWVpGQnAxTTBOdFdTZnhtRDhOTWt4OWdOY2NOV2RuS0dDdENlcmxqdmlfZnF6R2RVUQ?oc=5",
-      "source": "Press Information Bureau",
-      "published": "2026-11-03T08:00:00+00:00",
-      "summary": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar&nbsp;&nbsp;Press Information Bureau"
+      "title": "Google AI Introduces TabFM: A Hybrid-Attention Tabular Foundation Model for Zero-Shot Classification and Regression - MarkTechPost",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbnplbWpZMHl1N2NsUkNxY0Zia1o4SThnT25icGo1T0s2Q2ZYLUlzdXg5ODM3YjdVbG90Nzc4Q3dScWQ4SWt1ZnhFWHhKeWJWVnRlVWpXemx6eWZvWWFZeU9JaDZEcEN4d2l0aXZXRlppNERPcUZYUDE2M2tlRzFOdEhPTDhCQ003ZTg4eFZGemVLNmxEYmVYblViV3RnUncxOFlILWtCMURQa0M1Tk9lN0NPbU1zWkZqZlNKaFpRZnM3aVExbjVWZWxXV3RyUlVYU2NTY3ZrZF9ucHM5VkNzQUprcldhMV83bjM00gHrAUFVX3lxTE1uemVtalkweXU3Y2xSQ3FjRmJrWjhJOGdPbmJwajVPSzZDZlgtSXN1eDk4MzdiN1Vsb3Q3NzhDd1JxZDhJa3VmeEVYeEp5YlZWdGVVald6bHp5Zm9ZYVl5T0loNkRwQ3h3aXRpdldGWmk0RE9xRlhQMTYza2VHMU50SE9MOEJDTTdlODh4VkZ6ZUs2bERiZVhuVWJXdGdSdzE4WUgta0IxRFBrQzVOT2U3Q09tTXNaRmpmU0poWlFmczdpUTFuNVZlbFdXdHJSVVhTY1NjdmtkX25wczlWQ3NBSmtyV2ExXzduMzQ?oc=5",
+      "source": "MarkTechPost",
+      "published": "2026-07-01T07:00:00+00:00",
+      "summary": "Google AI Introduces TabFM: A Hybrid-Attention Tabular Foundation Model for Zero-Shot Classification and Regression&nbsp;&nbsp;MarkTechPost"
     }
   ]
 }
