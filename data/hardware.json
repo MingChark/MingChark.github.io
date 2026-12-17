@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-16T23:52:01.115802+00:00",
+  "generated": "2026-12-17T05:12:53.846822+00:00",
   "query": "AI hardware OR AI chips OR GPU accelerator (Nvidia OR AMD OR TPU)",
   "articles": [
+    {
+      "title": "NVIDIA vs. Broadcom: Which AI Semiconductor Powerhouse Has the Edge? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQazJOVzlCbkN2Q0JUTXZVMnRQZ0hnTkVPekdTTGQ0eXB5anZQcGh3MVhvdXpvV01YelZfSWt1NEk4UHBTNHpMVzdTTDIxLW12eXdLX1U5d19rcElsVkJSNXB1dnM0NENtVXdMVGRBczlqWER4eldYbFNZWFdGQWFQTnh5dVduYmVSYWcyZ2l4RVY1WkNFLVZ4b3lRUTZLcUxObGZlLUJkczVpN2FSLWV4ejYwNzYtX21QZnRZTW1hYUZWVHp6UDF1Zy1qM1JwRzlsMUxOU1J4R0dGMW1GQ2JHa0hiZmVOWU0?oc=5",
+      "source": "The Globe and Mail",
+      "published": "2026-12-17T03:02:27+00:00",
+      "summary": "NVIDIA vs. Broadcom: Which AI Semiconductor Powerhouse Has the Edge?&nbsp;&nbsp;The Globe and Mail"
+    },
     {
       "title": "Inside TSMC’s US$22.6bn Move Into Texas for AI Silicon - AI Magazine",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTS11OXhFVWJ6TF9meDdKdmdsSG54LTFUWG1ucDE4U0hqbVh0emNQS1hjYW1pR2pMZWQyUTVETEFuMHdkdmVnUTNmYlNlZ09BSUN5TDNLcGxZQVVDZGtkRDVQQ2RlYkZveGRFUzFac0lzNU9oNTdEcmNZTTBYemdPUDZCSGp4eEtUQzVjT1RlaTZoUjlIS1h2WkRXM3VDb2s1NkVV?oc=5",
@@ -17,13 +24,6 @@
       "summary": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference&nbsp;&nbsp;The Register"
     },
     {
-      "title": "NVIDIA vs. Broadcom: Which AI Semiconductor Powerhouse Has the Edge? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUTllaE5kVkpjOE4zbEJkaXVZLUdhS0l4UTlrYWlkU3p3QmoxSmV1LWx3Q29HZDdMYWdtVjRUcXptb1ctdzdOUktRYmR2ektPN0hYVjVvYm1ERTNyWU10UHBjWm9pcVR4RFVYc1RTRndaTnhTV1V4UGx0T0hvY3ljdXp0MUdyZ0VCQjJPRTJXVmQ3Y3RjZ3pPMjFtRTlxVVVQenY2TFljaVBDZ29FRUhGQUZOY0UtcjcyQzZkaEp3?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-16T12:17:00+00:00",
-      "summary": "NVIDIA vs. Broadcom: Which AI Semiconductor Powerhouse Has the Edge?&nbsp;&nbsp;TradingView"
-    },
-    {
       "title": "AI-Accelerated High-Performance Computing Platforms Market Forecast to Grow from $43.62 Billion (2026) to $125.06 Billion by 2030, Profiling NVIDIA, AMD, Intel & 27 Other Key Players - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1ZDc2lZR1diSnVmU1ZoVWV6ZlF4UHd6LUdvQmRzZzBuNnRJdmhRWjEyWXZjdkdoUk9zTlZiNWJxcXR1ZTNsRG1zVnRTYW9yamJRTmZHV1lzTXZoVmNNdHhLN0lKTW91YWdXLXlHUUdkV1dWVHl5R1hLZjNTcVhra2g5UHRpS1ZYcmo4a1ZqQ2RGbXBmZDFCNFU2TndaYUVlX3F6cUhtZ0g?oc=5",
       "source": "Yahoo Finance",
@@ -36,13 +36,6 @@
       "source": "SiliconANGLE",
       "published": "2026-12-01T08:00:00+00:00",
       "summary": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform&nbsp;&nbsp;SiliconANGLE"
-    },
-    {
-      "title": "Nvidia halts China shipments of several AI chips despite meeting US export rules - varindia",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGpiNUZEQjBSY1M0NnBaWno0eVdTRE9PeU9ya0xzYlJEeGhaWENoVnBXTEVPV05DckM1a3pPZlRtWUkwTnJWYjZEWVUwejdqRHlGeHpVeUxNaUV0RjVBdGhNeGdqQ1FIT0FfTmxfRVd4Q29PTGVYWWgtQnhXVms1SDBpSUVrZldsS3Axb2w4UmpBOTJWTEl6bmlzbmk0SmJ1TmhjRVRiUDZJVUZuai1V?oc=5",
-      "source": "varindia",
-      "published": "2026-12-16T11:25:52+00:00",
-      "summary": "Nvidia halts China shipments of several AI chips despite meeting US export rules&nbsp;&nbsp;varindia"
     },
     {
       "title": "DeepSeek Built An Internal Benchmark That Tests How Well V4.1 Flash Writes Indispensable Code For Huawei’s Ascend 950DT Accelerators Amidst China’s AI Chip Push - Wccftech",
@@ -73,11 +66,11 @@
       "summary": "A Regional \"Central Bank for AI\" Division: Can Broadcom Challenge Nvidia?&nbsp;&nbsp;Oninvest"
     },
     {
-      "title": "Microsoft challenges Nvidia with new Maia 300 AI chip promising 40% greater efficiency - Ynetnews",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TaW9GR0FyMklyc3piSVNLNDRRcEZ5M09yaXpaR3EzV05aUlZoRXEzQ2Q2X3I1bTBDZUg1NDJtaFE5RkNScl9XMG40cHFGRWZaakVJX3ozZzRZV3YzQ0R2MGR0b3FmZUw3bl9veA?oc=5",
-      "source": "Ynetnews",
-      "published": "2026-12-10T05:08:00+00:00",
-      "summary": "Microsoft challenges Nvidia with new Maia 300 AI chip promising 40% greater efficiency&nbsp;&nbsp;Ynetnews"
+      "title": "Cerebras Drops 44% in 3 Months: Should You Buy the Stock on the Dip? - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2RGR3pMejNmMGoxV3Jpb2R6MHdNRF9xdWhvYXVvNnJUc21rZ1N3NmZiUURQdThUNVVUQU13bjVMMEc0SDcyc2g4dUtaTkhURmlOdk9GdDJsekppbzNubVBxbmU4a3RyR1dIaVVya2R3VWg1cV91SFZiZ0dHVTlFQU9zS0tDUDR4ZHQ0aW5UWnRPX1NJbW1NaFVGNVFtWmE0ODhCdEpKWFRaOGRDT2ZoQ1hrVmdQMktqbGZNVWx3?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-16T16:47:00+00:00",
+      "summary": "Cerebras Drops 44% in 3 Months: Should You Buy the Stock on the Dip?&nbsp;&nbsp;TradingView"
     },
     {
       "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension | NVIDIA Technical Blog - NVIDIA Developer",
@@ -101,18 +94,18 @@
       "summary": "GPU vs TPU vs NPU: 4 AI Chip Camps Compared [2026]&nbsp;&nbsp;shattered.io"
     },
     {
+      "title": "Microsoft challenges Nvidia with new Maia 300 AI chip promising 40% greater efficiency - Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TaW9GR0FyMklyc3piSVNLNDRRcEZ5M09yaXpaR3EzV05aUlZoRXEzQ2Q2X3I1bTBDZUg1NDJtaFE5RkNScl9XMG40cHFGRWZaakVJX3ozZzRZV3YzQ0R2MGR0b3FmZUw3bl9veA?oc=5",
+      "source": "Ynetnews",
+      "published": "2026-12-10T05:08:00+00:00",
+      "summary": "Microsoft challenges Nvidia with new Maia 300 AI chip promising 40% greater efficiency&nbsp;&nbsp;Ynetnews"
+    },
+    {
       "title": "DeepSeek AI trains on Huawei Ascend chips for the first time as China cuts its Nvidia reliance - Notebookcheck",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcHRPdWpibVdzZTVhM0FLT2x6Q3Z0cUF2R0F3Rncta1BLWWdTQnI2anNrRTI5M1lSQ0VEdVpCQ2NRR3lKTHJWZWM0UjVtZnNnQ0VBMGhnaFJibDZUVHhxRFJwZjF2bEZYSkZrTUtHYzQ0VVRZQVFMN2hVS0J0dHN2U1l3WXU4YTh5dTdvYWFXOHJsd1BUaTFmTDRDd1BsSG1rcnlZT29hVjg4emhtZDlHbTFGY2hFbmphQzZ2Z2pRMkJ1c0lHeGV0RDN2Sm8xd2N5enZWbTFR?oc=5",
       "source": "Notebookcheck",
       "published": "2026-12-15T15:06:00+00:00",
       "summary": "DeepSeek AI trains on Huawei Ascend chips for the first time as China cuts its Nvidia reliance&nbsp;&nbsp;Notebookcheck"
-    },
-    {
-      "title": "Jensen Huang Admits NVIDIA AI Chips Were Shipped To China - Engadget",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk5yN1VOOU1mREV1bF94czRGS29saUpLUjVmOWZmU0tsMU0yWjVxZVRwM3c2VmJKTkhsTUVuemV3ZWdjTnpLNWJVR0lZckpTVjhzY0VhQ0hNMHFYZnBUbG1hUHJlblJRdzhLYzNTeEFYM3R6QU5vbE5BZXk4X0lrYzI3Qi1LYXhVblQzR1NCYmlGeE5ubnc?oc=5",
-      "source": "Engadget",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Jensen Huang Admits NVIDIA AI Chips Were Shipped To China&nbsp;&nbsp;Engadget"
     },
     {
       "title": "Broadcom built its AI chip business through big deals and custom chips - qz.com",
@@ -122,11 +115,18 @@
       "summary": "Broadcom built its AI chip business through big deals and custom chips&nbsp;&nbsp;qz.com"
     },
     {
-      "title": "What’s new in AI infrastructure and orchestration in November - Google Cloud",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEJLWXRCYmZVWWdnRnoyMUh4dWktaWJEV1NJenBuRTNfMWQyd1RXTkx0V0wycnJFbmxxNHFnZFBsWFZKdl9SN1dXUjFTbVJ4Q1VYbjZCM0ZPMWNDcmRoM3R3ZmZNTUt4TE9vdHpEQTZFSF9oUXg5aXVZWEZhTGVJeURWOXBJaHF4MzE0N21TMW0tZmNTTUtXT19MUl8?oc=5",
-      "source": "Google Cloud",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "What’s new in AI infrastructure and orchestration in November&nbsp;&nbsp;Google Cloud"
+      "title": "Jensen Huang Admits NVIDIA AI Chips Were Shipped To China - Engadget",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk5yN1VOOU1mREV1bF94czRGS29saUpLUjVmOWZmU0tsMU0yWjVxZVRwM3c2VmJKTkhsTUVuemV3ZWdjTnpLNWJVR0lZckpTVjhzY0VhQ0hNMHFYZnBUbG1hUHJlblJRdzhLYzNTeEFYM3R6QU5vbE5BZXk4X0lrYzI3Qi1LYXhVblQzR1NCYmlGeE5ubnc?oc=5",
+      "source": "Engadget",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "Jensen Huang Admits NVIDIA AI Chips Were Shipped To China&nbsp;&nbsp;Engadget"
+    },
+    {
+      "title": "AMD FastFlowLM 1.0.16: GPU-Accelerated AI Inference on Ryzen AI Systems Now Available on Linux - igor´sLAB",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ0pyYV9ULUxzODVjNVExdHhzY1l5UnJ0aUM5eWJtUTZud0RMcmlFalhkZVk1cUJoOE83eFVQUjZVY3ZFRWo0Tkk4akhsdlQ2dVZxTWlJb3VOUTVoZGxuWHVRQ0xGV3lMR2p0RW9mU0x6bTVqSGNGMHF1OU50R2J0TFVqLUcwZ0M0aTl0d2tPdHRfSVVQQVB1dw?oc=5",
+      "source": "igor´sLAB",
+      "published": "2026-12-14T05:00:00+00:00",
+      "summary": "AMD FastFlowLM 1.0.16: GPU-Accelerated AI Inference on Ryzen AI Systems Now Available on Linux&nbsp;&nbsp;igor´sLAB"
     },
     {
       "title": "Huawei's AI chip revenue on track to top 300 billion yuan as Ascend 950 grabs Nvidia's China share - BigGo Finance",
@@ -136,18 +136,18 @@
       "summary": "Huawei's AI chip revenue on track to top 300 billion yuan as Ascend 950 grabs Nvidia's China share&nbsp;&nbsp;BigGo Finance"
     },
     {
-      "title": "Cerebras Drops 44% in 3 Months: Should You Buy the Stock on the Dip? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2RGR3pMejNmMGoxV3Jpb2R6MHdNRF9xdWhvYXVvNnJUc21rZ1N3NmZiUURQdThUNVVUQU13bjVMMEc0SDcyc2g4dUtaTkhURmlOdk9GdDJsekppbzNubVBxbmU4a3RyR1dIaVVya2R3VWg1cV91SFZiZ0dHVTlFQU9zS0tDUDR4ZHQ0aW5UWnRPX1NJbW1NaFVGNVFtWmE0ODhCdEpKWFRaOGRDT2ZoQ1hrVmdQMktqbGZNVWx3?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-16T16:47:00+00:00",
-      "summary": "Cerebras Drops 44% in 3 Months: Should You Buy the Stock on the Dip?&nbsp;&nbsp;TradingView"
+      "title": "AI Chip-Backed Debt Hits $232 Billion: Could Nvidia's GPU Boom Become a Credit Risk? - WEEX",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMVJ6X3dWNE0wQVE3QWhoVFRWWGJ4dVlsMTVHazJtZk5VN0YtSExPQm9tS1dpWFpfUVlnTkJlNV9CUzdkRVRsUVNqbkhhbERRTU8tSnNnTmx4dTd3WmFRNVNtR21aSGRoRER6aWxEQU5KTWdxOWVkY19odVlBQ3o0aWcySXNueFk?oc=5",
+      "source": "WEEX",
+      "published": "2026-12-14T09:31:33+00:00",
+      "summary": "AI Chip-Backed Debt Hits $232 Billion: Could Nvidia's GPU Boom Become a Credit Risk?&nbsp;&nbsp;WEEX"
     },
     {
-      "title": "AWS Plans to Deploy 2 Million More NVIDIA GPUs for AI Compute - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjFkV0JlVHk5RGJrdmJrN3llSzNVSVFtbW5HdEhmMVotZ2lOS0hUX0JhVEJQMHVYenJyN3ItSmtBLVpJZGtHZHRCMUowb002UU1TcGluaVJkNzNqQzBmanlDX1BDYlZUTFE1eFlXTUxWRHNsYjU4dGlUSHdXRF9UZzNOZTdBT0g2T1pZ?oc=5",
-      "source": "Unite.AI",
+      "title": "What’s new in AI infrastructure and orchestration in November - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEJLWXRCYmZVWWdnRnoyMUh4dWktaWJEV1NJenBuRTNfMWQyd1RXTkx0V0wycnJFbmxxNHFnZFBsWFZKdl9SN1dXUjFTbVJ4Q1VYbjZCM0ZPMWNDcmRoM3R3ZmZNTUt4TE9vdHpEQTZFSF9oUXg5aXVZWEZhTGVJeURWOXBJaHF4MzE0N21TMW0tZmNTTUtXT19MUl8?oc=5",
+      "source": "Google Cloud",
       "published": "2026-12-01T08:00:00+00:00",
-      "summary": "AWS Plans to Deploy 2 Million More NVIDIA GPUs for AI Compute&nbsp;&nbsp;Unite.AI"
+      "summary": "What’s new in AI infrastructure and orchestration in November&nbsp;&nbsp;Google Cloud"
     },
     {
       "title": "TPU vs GPU in 2026: 288 GB, 432 GB, 0 Official Prices - shattered.io",
@@ -157,11 +157,11 @@
       "summary": "TPU vs GPU in 2026: 288 GB, 432 GB, 0 Official Prices&nbsp;&nbsp;shattered.io"
     },
     {
-      "title": "How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents | NVIDIA Technical Blog - NVIDIA Developer",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMEtVcFg0YVl6eTVJandzYnUzeW9lM1dEMGRMSW9sRlBTazVaZXp1TS02OTliSFI0N1ROOHhXUW9RNG9SWnQxYlNDWS1KY09aWGRkZkxjd01LNU95U3M0TkVCTEJVcVU4dVItd1VycE5zSFNUZ05wbWEyalRsdGdVMGxDSEh3V2lrWUhqZ2t4UjA?oc=5",
-      "source": "NVIDIA Developer",
-      "published": "2026-10-13T07:00:00+00:00",
-      "summary": "How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents | NVIDIA Technical Blog&nbsp;&nbsp;NVIDIA Developer"
+      "title": "AWS Plans to Deploy 2 Million More NVIDIA GPUs for AI Compute - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjFkV0JlVHk5RGJrdmJrN3llSzNVSVFtbW5HdEhmMVotZ2lOS0hUX0JhVEJQMHVYenJyN3ItSmtBLVpJZGtHZHRCMUowb002UU1TcGluaVJkNzNqQzBmanlDX1BDYlZUTFE1eFlXTUxWRHNsYjU4dGlUSHdXRF9UZzNOZTdBT0g2T1pZ?oc=5",
+      "source": "Unite.AI",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "AWS Plans to Deploy 2 Million More NVIDIA GPUs for AI Compute&nbsp;&nbsp;Unite.AI"
     },
     {
       "title": "3 AI Infrastructure Stocks to Watch as Nvidia Faces New Competition - Simply Wall St",
@@ -171,11 +171,11 @@
       "summary": "3 AI Infrastructure Stocks to Watch as Nvidia Faces New Competition&nbsp;&nbsp;Simply Wall St"
     },
     {
-      "title": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory | NVIDIA Technical Blog - NVIDIA Developer",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWNVcnZJbFJvVWlUZjFEOUladm5ad0lmZTZnSmE0TjFSRGFiQzB5XzBVRUpTNVdTMzk2ZUlsOXFyWHRIaTFMX09rdTNyZFRuNm1nbkowQ2RLTDlxdUhxZXd1clRxT3RQV0ZLUmxBWjJTenV0N1FZaXZwRTZfaDI4dzJ0MmxlN3RoUzJ1ZHpfNnRZQTRFa00zQUhuODhjT2JpV0pCLUw2VThCUzJ5RUNYa1g5bnNqUQ?oc=5",
+      "title": "How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents | NVIDIA Technical Blog - NVIDIA Developer",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMEtVcFg0YVl6eTVJandzYnUzeW9lM1dEMGRMSW9sRlBTazVaZXp1TS02OTliSFI0N1ROOHhXUW9RNG9SWnQxYlNDWS1KY09aWGRkZkxjd01LNU95U3M0TkVCTEJVcVU4dVItd1VycE5zSFNUZ05wbWEyalRsdGdVMGxDSEh3V2lrWUhqZ2t4UjA?oc=5",
       "source": "NVIDIA Developer",
-      "published": "2026-11-11T08:00:00+00:00",
-      "summary": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory | NVIDIA Technical Blog&nbsp;&nbsp;NVIDIA Developer"
+      "published": "2026-10-13T07:00:00+00:00",
+      "summary": "How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents | NVIDIA Technical Blog&nbsp;&nbsp;NVIDIA Developer"
     }
   ]
 }

@@ -1,48 +1,13 @@
 {
-  "generated": "2026-12-16T23:52:01.115802+00:00",
+  "generated": "2026-12-17T05:12:53.846822+00:00",
   "query": "OpenAI",
   "articles": [
     {
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
-      "source": "BBC",
-      "published": "2026-12-16T19:05:16+00:00",
-      "summary": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI&nbsp;&nbsp;BBCAnthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns&nbsp;&nbsp;CNBCStates sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks&nbsp;&nbsp;NPR"
-    },
-    {
-      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal - WIRED",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd1gyMk92R0wzRWoydDFEOUFmaDVKcDJSd0ZMcGwzMGE4dWxRSFB2WHFFaTJFRVkwS1R5NkE1Z2pzNDN5eFJteU1WZW9lU0FnR1YtQ2dRTDF0OEtpS0Z2cWlYNVlXVzZnUGdyUEprdTByaHVIOWJXVEtva1VpX09HU3BTSU84RG1VOWU0TFEtS3RxbG1jQV9VeVVwQQ?oc=5",
-      "source": "WIRED",
-      "published": "2026-12-16T11:00:00+00:00",
-      "summary": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal&nbsp;&nbsp;WIRED"
-    },
-    {
-      "title": "AI cash crunch intensifies as Anthropic, OpenAI seek new funds - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzZ1LUNvalQzcXB4b2lGV1dkNEh3NE10Ul84MXQ2ZWFaWkJrUHhyN3FjeE1JbWQ1UE1lQUFteE84MDVYUlhpc1V0ci1tTGRnaGJzNTFSX2U5dnlCbURZbEh0TUNROTcyYk8wN0x3SHIwNkYweGJGVE5GbnBwX3NjRUtJUHg4N1Z5UTBZRGJpTkt0bE4ydVNNOTVId2ZKSVZjVlE?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T22:23:26+00:00",
-      "summary": "AI cash crunch intensifies as Anthropic, OpenAI seek new funds&nbsp;&nbsp;Yahoo Finance"
-    },
-    {
-      "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-16T08:12:46+00:00",
-      "summary": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?&nbsp;&nbsp;Reuters"
-    },
-    {
-      "title": "OpenAI's Skydive kicks off a new era of self-driving computers - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZmV5YWw2d3JWQUxxcmZTNDFpOTFtNENjZnYyRHJESVZWR0hhT0tiMjFZeEh2eUVURHd5QWJQWW02RW1ibjBqbmREYkF4T2VjY3NMY3BuSGItN2VpYkJTSE9TSlFrR0QxQW9faHZvblczVEQ5WEljelpHdWlCcjc5TWk1cE5DcUNCUEY0Z3BwSk9qY2RZZE9FekQ1Nm1uQVpOU3REc3ZSTWx1UmhQNXZTVjdUREVzd1dlY2VPZnpn?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T11:00:00+00:00",
-      "summary": "OpenAI's Skydive kicks off a new era of self-driving computers&nbsp;&nbsp;Yahoo Finance"
-    },
-    {
-      "title": "OpenAI Skydive further upends digital attention economy - Axios",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZUhPaXo5TkpJSjFmNWNfQlZmWnQzbGRLelF5d1lhVzNuQ3hqSU1pVFpvSktlUDZTalRNQU9pV2ZqVW1wLTFKNDBSMTlQMkd4ZDNOdG9kT2JSbUJvS1BaeHU1cjJaVEZpclVhMFBhRkRERk5CRzZTVXRqTjkxaXRFSmo5SUVWbWRvb1E?oc=5",
-      "source": "Axios",
-      "published": "2026-12-15T22:46:38+00:00",
-      "summary": "OpenAI Skydive further upends digital attention economy&nbsp;&nbsp;Axios"
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-16T12:25:32+00:00",
+      "summary": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns&nbsp;&nbsp;CNBCStates sue OpenAI, Anthropic, other labs to halt frontier AI development&nbsp;&nbsp;AxiosStates sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks&nbsp;&nbsp;NPR"
     },
     {
       "title": "OpenAI says it has solved another million-dollar math problem - Phys.org",
@@ -52,18 +17,18 @@
       "summary": "OpenAI says it has solved another million-dollar math problem&nbsp;&nbsp;Phys.org"
     },
     {
-      "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPalRtbDBLVmVUeFNMRDltT0JXTGFDbjlfZU91WGxqRk9BM25xXzlBZU03dlliTWJNT0N2UGNmUUx6LVhuaWJMMC1GUjAzdEdNQnlqUU1Dd0UtZlY0VjZ1N0ZvOEU3Z3E2WC1CaE5QbjBrZ1Jfc1F2T3c1WXJWeENWWlZKYlk4VDNUNkQ1OFhGMlJrY0puMFA3b0V4cG9pcTc1ZURRZ1J0SmtBYm9YTF9KSVdOU296SE1RWFJNaGdTY052R3MxeXFpMW9XX3gtbldXejJWd2prN0U1VDJoSVBlMGx1cHppbTFaWTZaNU0yOS1aYncyanFyR2ZWV1Azb0pUeHlMcUhnanVjVFJ3eHphMU5mTkQ1R1hJazFiZjB5VFVyY0ZkWkJYdVNFS2dfODRTLW8zaFRvSTZubVMzdmNEa01udWlZOXREWUhJZDBCVHF1Q0tLWFdGR2dR?oc=5",
-      "source": "Tom's Hardware",
-      "published": "2026-12-16T14:15:56+00:00",
-      "summary": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam&nbsp;&nbsp;Tom's Hardware"
+      "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-15T22:46:00+00:00",
+      "summary": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?&nbsp;&nbsp;ReutersOpenAI's Skydive kicks off a new era of self-driving computers&nbsp;&nbsp;Yahoo FinanceMy first day with Skydive — and the future of computing&nbsp;&nbsp;Axios"
     },
     {
-      "title": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1Y5YmNrMTMxOUgzcmlyZ0FDSXpmU1V5VGxvak9YbHNua1J0UHh2djhSdXJPbHdiaC1FdnZ1M183d01qanhZem9nY1B4T3YzOEVhRnFCd2NuUmIzSm9wanhodTJZMFVOVUVPUzRWa2RVdTNaSEdZeGFnbDJNeVY4d0Jpckkxdw?oc=5",
-      "source": "Forbes",
-      "published": "2026-12-15T23:00:34+00:00",
-      "summary": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google&nbsp;&nbsp;Forbes"
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal - WIRED",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd1gyMk92R0wzRWoydDFEOUFmaDVKcDJSd0ZMcGwzMGE4dWxRSFB2WHFFaTJFRVkwS1R5NkE1Z2pzNDN5eFJteU1WZW9lU0FnR1YtQ2dRTDF0OEtpS0Z2cWlYNVlXVzZnUGdyUEprdTByaHVIOWJXVEtva1VpX09HU3BTSU84RG1VOWU0TFEtS3RxbG1jQV9VeVVwQQ?oc=5",
+      "source": "WIRED",
+      "published": "2026-12-16T11:00:00+00:00",
+      "summary": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal&nbsp;&nbsp;WIRED"
     },
     {
       "title": "Can AI cure diseases? OpenAI’s nonprofit is betting on it : Machine Gods - NPR",
@@ -73,95 +38,11 @@
       "summary": "Can AI cure diseases? OpenAI’s nonprofit is betting on it : Machine Gods&nbsp;&nbsp;NPR"
     },
     {
-      "title": "OpenAI Executives Discussed Springtime IPO - The Information",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0gxekF1OXMta3c5Q1lBa2tyQmNEaF95aWQ1ZXowSC1yWHloQW9xSk1UamN2YkxkUUtzQjRRS2RfcEVGWlpwdldlTlhhQXVkaGctUU9OODBQbFNKSm9leXh0VG44Y0NRc3B4TmRKZHQza2F4YUZpQ3VGeVVGMktPSTczaDZZRGxleUE?oc=5",
-      "source": "The Information",
-      "published": "2026-12-16T16:46:00+00:00",
-      "summary": "OpenAI Executives Discussed Springtime IPO&nbsp;&nbsp;The Information"
-    },
-    {
       "title": "EXCLUSIVE: ChatGPT discussed use of chemical weapons with Tumbler Ridge shooter - Mother Jones",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUWNUakVmRDN5RTcxTk9IRW00QjJkbnU5MkNZN25td0otcUdJSWdqelNuazFjak9DLUlXNTMtWjMxSjVIeS0wM3hmN256M2JFZ0lweDdwVkVlSmFLejF2akZJT3lvczRLU1gzZFlnVzVPRTFzTUJ1elZMckZ2VzhmTWV0WGJabmFvS0dOdXdodDBmSk5nN0lIY0lCM2xWNzFIRjdiSQ?oc=5",
       "source": "Mother Jones",
       "published": "2026-12-16T17:02:32+00:00",
       "summary": "EXCLUSIVE: ChatGPT discussed use of chemical weapons with Tumbler Ridge shooter&nbsp;&nbsp;Mother Jones"
-    },
-    {
-      "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-16T19:43:25+00:00",
-      "summary": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say&nbsp;&nbsp;Reuters"
-    },
-    {
-      "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
-      "source": "Axios",
-      "published": "2026-12-16T19:50:54+00:00",
-      "summary": "States sue OpenAI, Anthropic, other labs to halt frontier AI development&nbsp;&nbsp;Axios"
-    },
-    {
-      "title": "Dynamic Weird Machine Programming - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iRnNZV2pNclVIZWdoc2JOSUswZ29FVlY1ckNNNjA4UjU0V3Q2RnEtQTVna015UlppbmZ1Zm1PNEU1UTFWQXE4Y1JLQXNuTlFBaDRYTVRFZWR4MUE0VEVSOVJwd2FNX0JYUUhZ?oc=5",
-      "source": "OpenAI",
-      "published": "2026-12-15T18:13:21+00:00",
-      "summary": "Dynamic Weird Machine Programming&nbsp;&nbsp;OpenAI"
-    },
-    {
-      "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5",
-      "source": "CBS News",
-      "published": "2026-12-16T16:11:00+00:00",
-      "summary": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety&nbsp;&nbsp;CBS News"
-    },
-    {
-      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
-      "source": "The Washington Post",
-      "published": "2026-12-16T23:32:38+00:00",
-      "summary": "States sue OpenAI, other AI firms alleging they launched dangerous technology&nbsp;&nbsp;The Washington Post"
-    },
-    {
-      "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer - Electronic Frontier Foundation",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcXVOenRCWHg5M28zRGRQMFhNZWhPTjc2U0UxNkRYb182RWhWOVF5dGUxVUgzWGZxems1QldMMzgzYXViZUhEZDJfdm56LUU1MUdmRmVkbXF1OGN2V2Fzd1lUMVd3b3IwX1FybFN2SHhtT1hoZTdWNkEzc3Vib29fWEpDWGxFRDlkeTA5WmhEMHgxRS1Xb0x4eUw2MkpvVFR4SDZWU0FKdGc?oc=5",
-      "source": "Electronic Frontier Foundation",
-      "published": "2026-12-16T20:20:49+00:00",
-      "summary": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer&nbsp;&nbsp;Electronic Frontier Foundation"
-    },
-    {
-      "title": "OpenAI thinks AI agents need to get simpler - The Verge",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYW5MU2lsSzVacXV2QU5UX1htWURoSENUX0Vsam9ic0YtSVJYR3psMlluN3Zwb2EtQTBnT1Y0N0FHeTE5LVNXMzBuUHVqUnNOSzB3VUZTUTVxQjItZnBfUGdCZFlMVTEwWEZtcmdnTHd0S2F2TDBMQkIxN2RRV3h3UnpJeTNmNS1WSXRnYkJNOWlXcURTZzdlWGpyRHBtRXhWcDE2V1FkeFFrNDFUZWVWZ2p3?oc=5",
-      "source": "The Verge",
-      "published": "2026-12-16T16:33:19+00:00",
-      "summary": "OpenAI thinks AI agents need to get simpler&nbsp;&nbsp;The Verge"
-    },
-    {
-      "title": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5",
-      "source": "Fortune",
-      "published": "2026-12-16T15:00:00+00:00",
-      "summary": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics&nbsp;&nbsp;Fortune"
-    },
-    {
-      "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5",
-      "source": "Bloomberg",
-      "published": "2026-12-16T19:33:31+00:00",
-      "summary": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents&nbsp;&nbsp;Bloomberg"
-    },
-    {
-      "title": "Judge moves Florida’s lawsuit against OpenAI, ChatGPT out of small, rural county - Miami Herald",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF0eTRqdlVJeExneXRRbVdVVm9GX0NUQTZtaEhRQmtDSlhiY25sd0wyTXJpRjhzNmt2b3FUS2RPdjBaZWN1SGMzZGVVNWdSMktlSFVMYW5uLTlYTHV2NzZNOTNDTmxiY3hpTjgzc2Y5d3J2dkMtdnpzQm16RVVCZ0VudllyOEV3WjBTVDZBREFzTnfSAZMBQVVfeXFMT2d2VjVJNTZ1OGwyUkdmTUloVDZXeW44Nm15dy1ETmFwTmdJY1dTMlBFaFo5dmlueXREM1R5dzYzMkNyd2tkLVA1bGdQN01JcDJpNlJjZmJCWXNFc3RqUHY4WUtja0hGUWg3cTE2eG5pbWI3NmFVRVhmVWl1NUNKSzItV3RZb3lHYlpxUGp3d2pkTDRz?oc=5",
-      "source": "Miami Herald",
-      "published": "2026-12-16T21:04:00+00:00",
-      "summary": "Judge moves Florida’s lawsuit against OpenAI, ChatGPT out of small, rural county&nbsp;&nbsp;Miami Herald"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies. - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5",
-      "source": "OpenAI",
-      "published": "2026-12-15T14:03:53+00:00",
-      "summary": "AI use is accelerating. So is the gap between companies.&nbsp;&nbsp;OpenAI"
     },
     {
       "title": "OpenAI’s latest round remains unfilled as investors see Anthropic as a safer bet - Fortune",
@@ -171,11 +52,130 @@
       "summary": "OpenAI’s latest round remains unfilled as investors see Anthropic as a safer bet&nbsp;&nbsp;Fortune"
     },
     {
+      "title": "OpenAI Executives Discussed Springtime IPO - The Information",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0gxekF1OXMta3c5Q1lBa2tyQmNEaF95aWQ1ZXowSC1yWHloQW9xSk1UamN2YkxkUUtzQjRRS2RfcEVGWlpwdldlTlhhQXVkaGctUU9OODBQbFNKSm9leXh0VG44Y0NRc3B4TmRKZHQza2F4YUZpQ3VGeVVGMktPSTczaDZZRGxleUE?oc=5",
+      "source": "The Information",
+      "published": "2026-12-16T16:46:00+00:00",
+      "summary": "OpenAI Executives Discussed Springtime IPO&nbsp;&nbsp;The Information"
+    },
+    {
+      "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-16T19:33:31+00:00",
+      "summary": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents&nbsp;&nbsp;Bloomberg.com"
+    },
+    {
+      "title": "OpenAI and Microsoft are unleashing a doom-loop for news media - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQenZOMm1VbnlvYTZYZElHby10TG1feTZGdjMtdGtWRHd3clE4MnpEZkc3a2xad1hxLTVnemxxQlRDejRUNWpBczNmem9wbENMVnNkcFRlb1Y0TlhWWkxoZW0zbzgzY09sb1ZWZGRvdlVOU3ZkTjV5VE1mMktPaXBWZXNXb9IBiAFBVV95cUxOdkZIR25GNFROQUw5VzFOV3dSVUhocEp0VjdVTDdzNnRuMDljb2ZpcVpmS0FpTU5qZzY2S3o1Y0pYSXBIMDVnbk1sVHFtUk1xZnNJLW01SHlhMGZ2RlVJaXJKOGxLdWw5OXE0XzQwamNaUUZ6RU5KQmIxbnU0d3NLT0kybUh6UGJJ?oc=5",
+      "source": "The Hill",
+      "published": "2026-12-16T14:30:00+00:00",
+      "summary": "OpenAI and Microsoft are unleashing a doom-loop for news media&nbsp;&nbsp;The Hill"
+    },
+    {
+      "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-16T23:00:45+00:00",
+      "summary": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say&nbsp;&nbsp;Reuters"
+    },
+    {
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+      "source": "BBC",
+      "published": "2026-12-17T01:19:32+00:00",
+      "summary": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI&nbsp;&nbsp;BBC"
+    },
+    {
+      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+      "source": "The Washington Post",
+      "published": "2026-12-17T03:10:51+00:00",
+      "summary": "States sue OpenAI, other AI firms alleging they launched dangerous technology&nbsp;&nbsp;The Washington Post"
+    },
+    {
+      "title": "Meet Skydive - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FUDhpTUxfekhMVVBXLVc4cUVRRUF3TEdMNVZHYmpaWUZIeWp2WGw1YWN1YWhsUi1TWi1uNmpyLXY1MENWOWp5WG5TZXg2SFU?oc=5",
+      "source": "OpenAI",
+      "published": "2026-12-14T16:47:37+00:00",
+      "summary": "Meet Skydive&nbsp;&nbsp;OpenAI"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3BwTW9WMmNRR0d5ZkJyb1o2LTlUTzJTMUlVODdkbnJDRG1VS29FY0RmOFhQZG5rT2FPa2U3YVRWc0NMTGZPWEpBTHUyRDRpSE42NXJKUFJhdUpNeEgxOVU4S2VNcFlMa09URFBsMkRFUnJGZjhXaEo2cG84c2lnOG11cXF1R2ZfamE4SU1zQ0FYLWs2d3FXR25fSVBiZWN6b0x5eUdEdTl3MGx2QWJyTWVFNGdRRlNiUWllMDIzTXAwNUdV?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-17T00:21:58+00:00",
+      "summary": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive&nbsp;&nbsp;TechCrunch"
+    },
+    {
+      "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer - Electronic Frontier Foundation",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcXVOenRCWHg5M28zRGRQMFhNZWhPTjc2U0UxNkRYb182RWhWOVF5dGUxVUgzWGZxems1QldMMzgzYXViZUhEZDJfdm56LUU1MUdmRmVkbXF1OGN2V2Fzd1lUMVd3b3IwX1FybFN2SHhtT1hoZTdWNkEzc3Vib29fWEpDWGxFRDlkeTA5WmhEMHgxRS1Xb0x4eUw2MkpvVFR4SDZWU0FKdGc?oc=5",
+      "source": "Electronic Frontier Foundation",
+      "published": "2026-12-16T20:20:49+00:00",
+      "summary": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer&nbsp;&nbsp;Electronic Frontier Foundation"
+    },
+    {
+      "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5",
+      "source": "CBS News",
+      "published": "2026-12-16T16:11:00+00:00",
+      "summary": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety&nbsp;&nbsp;CBS News"
+    },
+    {
+      "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-16T21:10:09+00:00",
+      "summary": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’&nbsp;&nbsp;The New York Times"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iRnNZV2pNclVIZWdoc2JOSUswZ29FVlY1ckNNNjA4UjU0V3Q2RnEtQTVna015UlppbmZ1Zm1PNEU1UTFWQXE4Y1JLQXNuTlFBaDRYTVRFZWR4MUE0VEVSOVJwd2FNX0JYUUhZ?oc=5",
+      "source": "OpenAI",
+      "published": "2026-12-15T18:13:21+00:00",
+      "summary": "Dynamic Weird Machine Programming&nbsp;&nbsp;OpenAI"
+    },
+    {
+      "title": "OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2F0Z1lKWE5UelpCbXl4eGpMR3VNYTlFVlcxZ0lJenE5c0xIWm9lcGk5U0k5Q3NKaTE3OF9oQ0Q2UW0ydzRpTzFRZXR2UGZXV1pFb2dtcl9IWTdFWWlnSVJTUEdzcWNiQ1k5UEdyNlhlRE1UcmFCcHcwd01qU3BpUVJ1MjdhajRoTXg0Xy1JMDF3dG00VkVSNmt4bmZUZmItOWtiZldlTVNCZlo1cWhGT1ZsTzAzSV9lUXhsTURDdXhzbzgwZmNHamdLUjVJZllHN3JMR0p1cw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-16T16:44:00+00:00",
+      "summary": "OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths&nbsp;&nbsp;Reuters"
+    },
+    {
+      "title": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5",
+      "source": "Fortune",
+      "published": "2026-12-16T15:00:00+00:00",
+      "summary": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics&nbsp;&nbsp;Fortune"
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies. - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5",
+      "source": "OpenAI",
+      "published": "2026-12-15T14:03:53+00:00",
+      "summary": "AI use is accelerating. So is the gap between companies.&nbsp;&nbsp;OpenAI"
+    },
+    {
       "title": "The judgement bubble - OpenAI",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yb3drMjQxcmF1eTZBZG5pc04ySkNhWllJamtnZmJpaWlfcGp4TXNRcDFVNmk2cGY1N2ZUSjBQSmtGamdOWDRhLUxxdXc1OVZZOUVFbi0wa3FiUQ?oc=5",
       "source": "OpenAI",
       "published": "2026-12-15T18:15:25+00:00",
       "summary": "The judgement bubble&nbsp;&nbsp;OpenAI"
+    },
+    {
+      "title": "Is insurance the answer? - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01Y1lGaDJrMmlkVUx4dlBzTFhuNzJyaFJzWndkdVo1a0xzVWkteFNjN0pfQlp2em01RHZRWWloRXctaWhMYl9HMFdESTZJUDBCSExNQlVsRVloN3dNeVE?oc=5",
+      "source": "OpenAI",
+      "published": "2026-12-14T21:32:15+00:00",
+      "summary": "Is insurance the answer?&nbsp;&nbsp;OpenAI"
+    },
+    {
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40S2g1SXdxX0xjalc5bXNNdU84dFVvbnk3WUp2eUlMWlRnMF9jenNURHRJUWxnaDRKYkhQMS1Hb2gxcnlOempKRnhiN204RWh4b2ptbVYwa2tjQU5laHo1MUZ4a044Uy1LVzNsUVFXekpJbW5mSkM5djZGOHFqYWfSAYQBQVVfeXFMUHZLNkxZeERpbHJlYTRrOEdjQ0dIREpQZTNBWGh5cTBIZzdNNjRjVUhjVjRyU0JlYmRVM0hJeGZRWnEwdEVHWi1ZN2ROSnZVVUZZQ1NFaGNWb1g1RlhzWElTVXFuYV9TVkJlNjMwLXdxaDBxVXJVVFZ6bVZRN09WSFh4TXB2?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-15T14:20:04+00:00",
+      "summary": "OpenAI's Altman, Brockman try to shape DC's AI regulation push&nbsp;&nbsp;CNBC"
     }
   ]
 }
