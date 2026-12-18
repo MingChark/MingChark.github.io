@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T21:54:01.184578+00:00",
+  "generated": "2026-12-18T04:40:22.897662+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
@@ -59,13 +59,6 @@
       "summary": "Introducing TabFM: A zero-shot foundation model for tabular data&nbsp;&nbsp;Google Research"
     },
     {
-      "title": "Nvidia releases an open Kumo model for tabular in-context learning - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMnZPU1RNVDNBNUxZNEtnaF9VeEcwOXR1d3RzcDJCbTg5TGJ0V3lVTndWSFZBcXh3Y1dtR3RfYWdmVk5QMHJRNTBicXNjUGFSQ3RldUpENGo0aFNhY0c0cktNS3NOM2lvVDlkY2M2dGNlbEtUN2dvZFhjREFsVDRlQUkzc3hrNllaQXluVW5kbVBJeENYaVVFU1BiNG54MUpZOWZtRw?oc=5",
-      "source": "MLQ.ai",
-      "published": "2026-12-15T20:24:05+00:00",
-      "summary": "Nvidia releases an open Kumo model for tabular in-context learning&nbsp;&nbsp;MLQ.ai"
-    },
-    {
       "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
       "source": "Press Information Bureau",
@@ -115,6 +108,13 @@
       "summary": "An open vision-language model for diverse medical applications&nbsp;&nbsp;Nature"
     },
     {
+      "title": "Mistral AI applies language model architecture to vehicle crash physics - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT05UUlBLZWV3YW81Uk9GNWRPZWZ1VDBzLVRRU2dCcVZ2OTBUa3Y2M2o3R1hVT1ZWdENnWFNjaUtrSEJ0YTd4ZHRadm9SYlNWbkFzUjZVZzlNYXRHZkt3NGd3ZEJEdUlsZ1J2R3AwaklQeVUwM0otcGlKVUFzTFBmRlktQU1yTGh1b2wzbDdiek9lMFBuMS1xamw5RXI?oc=5",
+      "source": "The Decoder",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "Mistral AI applies language model architecture to vehicle crash physics&nbsp;&nbsp;The Decoder"
+    },
+    {
       "title": "End-to-end multimodal pathology foundation model with clinical dialogue - Nature",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4aU5ITnRzejE4YkRfYkFacDNBWTVRM1hMeEVseUR6RG84UHpJbUgwS2hiZ0FWWm5GZzhobVQ4NnpRYmJEZk9lbEVzNkloMzFzaExiSl9ra2ZocUJ1Z0cw?oc=5",
       "source": "Nature",
@@ -157,6 +157,13 @@
       "summary": "Apple’s third-generation Foundation Models explained&nbsp;&nbsp;9to5Mac"
     },
     {
+      "title": "Google AI Introduces TabFM: A Hybrid-Attention Tabular Foundation Model for Zero-Shot Classification and Regression - MarkTechPost",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbnplbWpZMHl1N2NsUkNxY0Zia1o4SThnT25icGo1T0s2Q2ZYLUlzdXg5ODM3YjdVbG90Nzc4Q3dScWQ4SWt1ZnhFWHhKeWJWVnRlVWpXemx6eWZvWWFZeU9JaDZEcEN4d2l0aXZXRlppNERPcUZYUDE2M2tlRzFOdEhPTDhCQ003ZTg4eFZGemVLNmxEYmVYblViV3RnUncxOFlILWtCMURQa0M1Tk9lN0NPbU1zWkZqZlNKaFpRZnM3aVExbjVWZWxXV3RyUlVYU2NTY3ZrZF9ucHM5VkNzQUprcldhMV83bjM00gHrAUFVX3lxTE1uemVtalkweXU3Y2xSQ3FjRmJrWjhJOGdPbmJwajVPSzZDZlgtSXN1eDk4MzdiN1Vsb3Q3NzhDd1JxZDhJa3VmeEVYeEp5YlZWdGVVald6bHp5Zm9ZYVl5T0loNkRwQ3h3aXRpdldGWmk0RE9xRlhQMTYza2VHMU50SE9MOEJDTTdlODh4VkZ6ZUs2bERiZVhuVWJXdGdSdzE4WUgta0IxRFBrQzVOT2U3Q09tTXNaRmpmU0poWlFmczdpUTFuNVZlbFdXdHJSVVhTY1NjdmtkX25wczlWQ3NBSmtyV2ExXzduMzQ?oc=5",
+      "source": "MarkTechPost",
+      "published": "2026-07-01T07:00:00+00:00",
+      "summary": "Google AI Introduces TabFM: A Hybrid-Attention Tabular Foundation Model for Zero-Shot Classification and Regression&nbsp;&nbsp;MarkTechPost"
+    },
+    {
       "title": "HUMAIN M3: Saudi Arabia’s Arabic AI Model, Examined - vision2030.ai",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdHBqS3hSdlNWRWpNMC1SNjM1a0VCNjlqeUFGamxCektMTFU0eENlUC1ndm9QX1dHOThCc0tXZ1RYNFozQ1lKZlNoMjFIUXcwdko4OGhIZnktSjBTSUFLUy1rS2tyVDJpNTlaejRnNEVWclhFRHZDdzE0cVpXNzY0S24teEUwaExhUFVlVjBlRVY3YVk?oc=5",
       "source": "vision2030.ai",
@@ -169,13 +176,6 @@
       "source": "Nature",
       "published": "2026-03-04T08:00:00+00:00",
       "summary": "Genome modelling and design across all domains of life with Evo 2&nbsp;&nbsp;Nature"
-    },
-    {
-      "title": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar - Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3QzRsY1l0S2J4VTMxeGVEZWJtSFVzMEpBcnRxalQ5MUlaNWg3SWJRb0FWbHpuVUFyYndoWExZQU5OSHp0MmhRa0lhWVpGQnAxTTBOdFdTZnhtRDhOTWt4OWdOY2NOV2RuS0dDdENlcmxqdmlfZnF6R2RVUQ?oc=5",
-      "source": "Press Information Bureau",
-      "published": "2026-11-03T08:00:00+00:00",
-      "summary": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar&nbsp;&nbsp;Press Information Bureau"
     }
   ]
 }
