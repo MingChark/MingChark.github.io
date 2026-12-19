@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T11:42:00.438342+00:00",
+  "generated": "2026-12-19T16:45:25.291151+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
@@ -52,13 +52,6 @@
       "summary": "Introducing TabFM: A zero-shot foundation model for tabular data&nbsp;&nbsp;Google Research"
     },
     {
-      "title": "Japan's Noetra releases 110B and 226B models for its sovereign AI push - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOTdlaG5WTGdpV2t4Sko4Q1VTMkhnUUhCRER1V290dkx0VUc1UTdSQ2ZGUEU2Wno0NnpqMWdUY05qU0JMLWt1Z3J6czAwVHYzSG94RHZjcnlvcmVEWGRqeVdYaldYcEpsSWVvN2toZUF0aUxtWEFsX1F6TmRtajFwRy1mYUNvTHdpSXNBcE1rU0huNmFH?oc=5",
-      "source": "MLQ.ai",
-      "published": "2026-12-18T19:01:04+00:00",
-      "summary": "Japan's Noetra releases 110B and 226B models for its sovereign AI push&nbsp;&nbsp;MLQ.ai"
-    },
-    {
       "title": "Introducing Geospatial Foundation Models in ArcGIS - Esri",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczVvSlk4Q1RJZlhEc3R2UnYwMmlod0x0N3d3ZTBxUU5CLUxxMl9oVU1oeWtDc0FyM0x6bktaSTlmM1dKUWR6cy1Ncnlia0o1czBKajRSdlJ2VE9ERDZjZG1PdGtsT2pfRUFLUWZpNWpPSEZYZmtycVlPLU4zZjluNFpjUzNDSkMweHNpT1AyazF0SHIyQVFFRVhQQXBkSW81Rjdqcm5HTEFhTU9JbFE?oc=5",
       "source": "Esri",
@@ -71,6 +64,13 @@
       "source": "MarkTechPost",
       "published": "2026-12-03T16:11:33+00:00",
       "summary": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model&nbsp;&nbsp;MarkTechPost"
+    },
+    {
+      "title": "Japan's Noetra releases 110B and 226B models for its sovereign AI push - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOTdlaG5WTGdpV2t4Sko4Q1VTMkhnUUhCRER1V290dkx0VUc1UTdSQ2ZGUEU2Wno0NnpqMWdUY05qU0JMLWt1Z3J6czAwVHYzSG94RHZjcnlvcmVEWGRqeVdYaldYcEpsSWVvN2toZUF0aUxtWEFsX1F6TmRtajFwRy1mYUNvTHdpSXNBcE1rU0huNmFH?oc=5",
+      "source": "MLQ.ai",
+      "published": "2026-12-18T19:01:04+00:00",
+      "summary": "Japan's Noetra releases 110B and 226B models for its sovereign AI push&nbsp;&nbsp;MLQ.ai"
     },
     {
       "title": "Introducing Antares: Highly Efficient Open Weight AI Models for Vulnerability Localization - Cisco Blogs",
