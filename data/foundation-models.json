@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T16:45:25.291151+00:00",
+  "generated": "2026-12-19T21:00:01.055876+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
@@ -66,6 +66,13 @@
       "summary": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model&nbsp;&nbsp;MarkTechPost"
     },
     {
+      "title": "Introducing Antares: Highly Efficient Open Weight AI Models for Vulnerability Localization - Cisco Blogs",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdEZfMDBtQWp3M1lIcDZNazhRaXZ3al9UMXlYaW9ueVgyRm9BVjc3bkRrdXpSQ0l5TkJMYmpjWGVLQkloTWJPS3lwYWQ2cC05YWQwQ294S1FfcWdrMmk1Nk53Ym5EZWlCMW1aajY0RG85cDUtcW5ZcGZGRjFjakxFdm9JYUNrZ2ZhN25qNGh0QkF1azRSZFppRzZtQWJZMEVGa2M1VmIzQVpteWtFNUNaX0liTFgzSFBaTkE?oc=5",
+      "source": "Cisco Blogs",
+      "published": "2026-07-21T07:00:00+00:00",
+      "summary": "Introducing Antares: Highly Efficient Open Weight AI Models for Vulnerability Localization&nbsp;&nbsp;Cisco Blogs"
+    },
+    {
       "title": "Japan's Noetra releases 110B and 226B models for its sovereign AI push - MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOTdlaG5WTGdpV2t4Sko4Q1VTMkhnUUhCRER1V290dkx0VUc1UTdSQ2ZGUEU2Wno0NnpqMWdUY05qU0JMLWt1Z3J6czAwVHYzSG94RHZjcnlvcmVEWGRqeVdYaldYcEpsSWVvN2toZUF0aUxtWEFsX1F6TmRtajFwRy1mYUNvTHdpSXNBcE1rU0huNmFH?oc=5",
       "source": "MLQ.ai",
@@ -73,11 +80,11 @@
       "summary": "Japan's Noetra releases 110B and 226B models for its sovereign AI push&nbsp;&nbsp;MLQ.ai"
     },
     {
-      "title": "Introducing Antares: Highly Efficient Open Weight AI Models for Vulnerability Localization - Cisco Blogs",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdEZfMDBtQWp3M1lIcDZNazhRaXZ3al9UMXlYaW9ueVgyRm9BVjc3bkRrdXpSQ0l5TkJMYmpjWGVLQkloTWJPS3lwYWQ2cC05YWQwQ294S1FfcWdrMmk1Nk53Ym5EZWlCMW1aajY0RG85cDUtcW5ZcGZGRjFjakxFdm9JYUNrZ2ZhN25qNGh0QkF1azRSZFppRzZtQWJZMEVGa2M1VmIzQVpteWtFNUNaX0liTFgzSFBaTkE?oc=5",
-      "source": "Cisco Blogs",
-      "published": "2026-07-21T07:00:00+00:00",
-      "summary": "Introducing Antares: Highly Efficient Open Weight AI Models for Vulnerability Localization&nbsp;&nbsp;Cisco Blogs"
+      "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
+      "source": "Press Information Bureau",
+      "published": "2026-11-26T08:00:00+00:00",
+      "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
     },
     {
       "title": "Jais 3 Launches: 6 Arabic AI Models Span 375B Params [2026] - shattered.io",
@@ -92,13 +99,6 @@
       "source": "Diagnostic and Interventional Cardiology",
       "published": "2026-07-23T07:00:00+00:00",
       "summary": "HOPPR Introduces New AI Model for Chest CT Exams&nbsp;&nbsp;Diagnostic and Interventional Cardiology"
-    },
-    {
-      "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
-      "source": "Press Information Bureau",
-      "published": "2026-11-26T08:00:00+00:00",
-      "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
     },
     {
       "title": "An open vision-language model for diverse medical applications - Nature",
