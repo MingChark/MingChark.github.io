@@ -1,13 +1,34 @@
 {
-  "generated": "2026-12-20T17:01:42.036426+00:00",
+  "generated": "2026-12-20T21:16:31.203856+00:00",
   "query": "AI hardware OR AI chips OR GPU accelerator (Nvidia OR AMD OR TPU)",
   "articles": [
+    {
+      "title": "Nvidia wants to rent out AI GPUs for $5 per hour to curb chip smuggling to China - TechSpot",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd0NPTGY4WmVzMjFhWmxTU1hMR0IyUGpLVlZMUXdqNldsM2JvM191V2o3TnlwcTdJOUFTSzM3RWZ6LWNDanZvSDdzNXEzSkJXVGlLWXZoVGJ5NmR0bktZbG55ZmhmYUp5aEEyNmt2SXVYYXk4dFZ1SmkzSkpfN01WRUVKazY?oc=5",
+      "source": "TechSpot",
+      "published": "2026-12-20T19:12:00+00:00",
+      "summary": "Nvidia wants to rent out AI GPUs for $5 per hour to curb chip smuggling to China&nbsp;&nbsp;TechSpot"
+    },
     {
       "title": "Nvidia GPUs vs. Server CPUs: The AI Chip Story of 2027 - I/O Fund",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HTXRFNm1xbTJROUdmTDk3NzY2OUhFSGNEaTdKYjE1bWZhVEQtNno2SHpqc0t2UGItTmFQdEkyV2k5Y19NT0VTMS1iWkZVS0g3dVJ6b1NMMFdNdUEyOVpvY3R5bVpfVHNFTG9tRXFR?oc=5",
       "source": "I/O Fund",
       "published": "2026-12-18T14:09:06+00:00",
       "summary": "Nvidia GPUs vs. Server CPUs: The AI Chip Story of 2027&nbsp;&nbsp;I/O Fund"
+    },
+    {
+      "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "2026-12-19T14:52:00+00:00",
+      "summary": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments&nbsp;&nbsp;24/7 Wall St."
+    },
+    {
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators - Google for Developers Blog",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXRvelhhaUhrZkVweUI0VDdIZHZOMXk4SVdwaXp6Z21TZXIxU3B2TVNIb1VybXNpaGdoQm1qTVhqU2pablJ1Zm00eDhZeVcySmhpNHFnbW53R25jMkN1WFJ5OXJ3R3JuN3JMdTRWY1NiZ0tTU0d1WEhicEtzbDZQRmI3MEZ1SmVWbUx0TUhtQVVUTG9HY2lSOA?oc=5",
+      "source": "Google for Developers Blog",
+      "published": "2026-12-17T18:06:51+00:00",
+      "summary": "Run Gemma 4 faster on desktop with new LiteRT accelerators&nbsp;&nbsp;Google for Developers Blog"
     },
     {
       "title": "Nvidia Rallies 12%, but Huawei Targets 2M China AI Chips - Benzinga",
@@ -17,11 +38,11 @@
       "summary": "Nvidia Rallies 12%, but Huawei Targets 2M China AI Chips&nbsp;&nbsp;Benzinga"
     },
     {
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators - Google for Developers Blog",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXRvelhhaUhrZkVweUI0VDdIZHZOMXk4SVdwaXp6Z21TZXIxU3B2TVNIb1VybXNpaGdoQm1qTVhqU2pablJ1Zm00eDhZeVcySmhpNHFnbW53R25jMkN1WFJ5OXJ3R3JuN3JMdTRWY1NiZ0tTU0d1WEhicEtzbDZQRmI3MEZ1SmVWbUx0TUhtQVVUTG9HY2lSOA?oc=5",
-      "source": "Google for Developers Blog",
-      "published": "2026-12-17T18:06:51+00:00",
-      "summary": "Run Gemma 4 faster on desktop with new LiteRT accelerators&nbsp;&nbsp;Google for Developers Blog"
+      "title": "Senate Passes Chip Export Bills Amid Nvidia China Scandal - The Tech Buzz",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkJoSnpKVGgyQWZWLURRV2xCVXd6RzhwS2hUQnd6WmRRRmdVSzc1VGs5czRjYXJXNUttS2FqdTFqUDV0dWNhWEpfZzhoSjl5RE5jRkptcy1TclFucG5ybi1zUUQyMDJaVVEwVW1TeGhFZ3AxblhTVExwOGRtbTdaakRweE5fQUxOS0JEaHY4WXRSSkFX?oc=5",
+      "source": "The Tech Buzz",
+      "published": "2026-12-20T18:31:12+00:00",
+      "summary": "Senate Passes Chip Export Bills Amid Nvidia China Scandal&nbsp;&nbsp;The Tech Buzz"
     },
     {
       "title": "AMD: A $300 Billion AI Reckoning Is Coming (NASDAQ:AMD) - Seeking Alpha",
@@ -52,13 +73,6 @@
       "summary": "NVIDIA vs. Broadcom: Which AI Semiconductor Powerhouse Has the Edge?&nbsp;&nbsp;The Globe and Mail"
     },
     {
-      "title": "Anthropic looking to borrow $17B for Nvidia chips a sign AI spending continues: Wedbush - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQzVsOVJoelE2WjB0RVptenVSZDNXZ09NS0hTMnNHaVpINmxmSmVuY09JTmtNT1lVR3o1VEZNVWYxV1hJbDl5WXFmQ1F4Y1h6VlVIZFJsMnJUeHNPVHFFd0U2TGFpb2xmQUhoem9FTC1CQnlMQ2RPM05NNWhDZzdsM0RrX1o3bkcySHQyeWc3OTFyUDM2di1Ecm5UejdQdVh6WFY2cVBFdVNnUmlQYk5QMFIwbjZRUGFUcXl1UVYyRWgzZGkxQjVyWWdEOVlXR0hwTUQzMmJzNHZEcHRfckxkcWZB?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-18T13:35:43+00:00",
-      "summary": "Anthropic looking to borrow $17B for Nvidia chips a sign AI spending continues: Wedbush&nbsp;&nbsp;TradingView"
-    },
-    {
       "title": "How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents | NVIDIA Technical Blog - NVIDIA Developer",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMEtVcFg0YVl6eTVJandzYnUzeW9lM1dEMGRMSW9sRlBTazVaZXp1TS02OTliSFI0N1ROOHhXUW9RNG9SWnQxYlNDWS1KY09aWGRkZkxjd01LNU95U3M0TkVCTEJVcVU4dVItd1VycE5zSFNUZ05wbWEyalRsdGdVMGxDSEh3V2lrWUhqZ2t4UjA?oc=5",
       "source": "NVIDIA Developer",
@@ -66,11 +80,11 @@
       "summary": "How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents | NVIDIA Technical Blog&nbsp;&nbsp;NVIDIA Developer"
     },
     {
-      "title": "GPU vs TPU vs NPU: 4 AI Chip Camps Compared [2026] - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWbTc2bzFtMG5pelZtOUdyVUJDM01kNm9naG1VdjlwSW1FNl9KYTNUcHpuRGZ0QTF0NzdieU1Hc25nM0w1YThIdVVZQmszTGwtLU5ZbFJkOWdrTGg5ckpyaVc2T3A2LUt1ajVMalQ2Ni1FaDhvZmc?oc=5",
-      "source": "shattered.io",
-      "published": "2026-11-22T08:00:00+00:00",
-      "summary": "GPU vs TPU vs NPU: 4 AI Chip Camps Compared [2026]&nbsp;&nbsp;shattered.io"
+      "title": "Anthropic looking to borrow $17B for Nvidia chips a sign AI spending continues: Wedbush - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQzVsOVJoelE2WjB0RVptenVSZDNXZ09NS0hTMnNHaVpINmxmSmVuY09JTmtNT1lVR3o1VEZNVWYxV1hJbDl5WXFmQ1F4Y1h6VlVIZFJsMnJUeHNPVHFFd0U2TGFpb2xmQUhoem9FTC1CQnlMQ2RPM05NNWhDZzdsM0RrX1o3bkcySHQyeWc3OTFyUDM2di1Ecm5UejdQdVh6WFY2cVBFdVNnUmlQYk5QMFIwbjZRUGFUcXl1UVYyRWgzZGkxQjVyWWdEOVlXR0hwTUQzMmJzNHZEcHRfckxkcWZB?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-18T13:35:43+00:00",
+      "summary": "Anthropic looking to borrow $17B for Nvidia chips a sign AI spending continues: Wedbush&nbsp;&nbsp;TradingView"
     },
     {
       "title": "Microsoft challenges Nvidia with new Maia 300 AI chip promising 40% greater efficiency - Ynetnews",
@@ -80,25 +94,11 @@
       "summary": "Microsoft challenges Nvidia with new Maia 300 AI chip promising 40% greater efficiency&nbsp;&nbsp;Ynetnews"
     },
     {
-      "title": "SpaceX’s Broadcom chip plan tests Nvidia’s place in Musk’s AI buildout - Cryptopolitan",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaUQxWUtRaFZGVjY0a1JhemFxT2JNMzNfYjc1ckEtRHgxNHRUZmYzZmpjSF9zai13UWgzMGRacFk3R0ZPU0Y1WGlQTDBXT1JLbUpCd0pKWkRkN1QtTUJCRGlWRTRVTUViM1Jodm1WQlVGMXYzajBnWGRWcm05bHJZaVRiWjlYcGw2UjRxUFNIU1Z2TEJMdVVJUFRST2oyams?oc=5",
-      "source": "Cryptopolitan",
-      "published": "2026-12-17T04:57:47+00:00",
-      "summary": "SpaceX’s Broadcom chip plan tests Nvidia’s place in Musk’s AI buildout&nbsp;&nbsp;Cryptopolitan"
-    },
-    {
-      "title": "Developer Fixes NVIDIA PhysX’s Longstanding Single-Core CPU Bottleneck, Delivering Performance That Can Even Surpass GPU-Accelerated PhysX - Wccftech",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOTFha1J2ZXFlSHhEdy1TczY2TmltZGZkUzZzQ0J2c2MxVl9FSVJkWEN1N1NnNmRiV2dWUHl3UzdrY0NmcF9QV0hpTGhMWTRfRk1qaHAyTWRpOEhJVWljclA5eGxkOThtWjRER1NIMXduQ0ZqVWNlQlhsdTRkLWljaktEeDAxbUZuazJRSXNIcFRPeS1ud0VQa0tKcUtkUno0NW12VDFGeXM3TFlmY25jMmxHV3lKMk1NUDNWQjVYN0FNS1NLSzZENDBncVVzZW9IWDJnYzNzWk5TeEJUVEpPNnh5STNSaDdjVmhjSFhLTdIB9AFBVV95cUxNbTl2ZDRkQjd4blgwa2FBa2xRNWNYSkk5RzNBX0otOUJMT0dJaVJMakJpajZ3TDhsUGU3N2lISnJwWk9CUG8wMDVJSGgzTHk0WnhCZHROOW41dDdNWVBXS3pOODNkREJjeTBmU295ZC1mdGRra29YU0Y5azZUQlhHZl9JRmJueHpGVlVWWE5GSXo0WkdWSnhBVTlfZkdUWmNOSnVQZjdTQzcyc1dvQzZhVkptb3BHdmp3NFI1bVdEN2RuV1R6cS13SGJQMlV3ZE9SS080QU9BT2hhVk9GTXJCLWZqdXVMM3JyQlZuRDRGbTVxUG9w?oc=5",
-      "source": "Wccftech",
-      "published": "2026-12-17T19:33:52+00:00",
-      "summary": "Developer Fixes NVIDIA PhysX’s Longstanding Single-Core CPU Bottleneck, Delivering Performance That Can Even Surpass GPU-Accelerated PhysX&nbsp;&nbsp;Wccftech"
-    },
-    {
-      "title": "Jensen Huang Admits NVIDIA AI Chips Were Shipped To China - Engadget",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk5yN1VOOU1mREV1bF94czRGS29saUpLUjVmOWZmU0tsMU0yWjVxZVRwM3c2VmJKTkhsTUVuemV3ZWdjTnpLNWJVR0lZckpTVjhzY0VhQ0hNMHFYZnBUbG1hUHJlblJRdzhLYzNTeEFYM3R6QU5vbE5BZXk4X0lrYzI3Qi1LYXhVblQzR1NCYmlGeE5ubnc?oc=5",
-      "source": "Engadget",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Jensen Huang Admits NVIDIA AI Chips Were Shipped To China&nbsp;&nbsp;Engadget"
+      "title": "GPU vs TPU vs NPU: 4 AI Chip Camps Compared [2026] - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWbTc2bzFtMG5pelZtOUdyVUJDM01kNm9naG1VdjlwSW1FNl9KYTNUcHpuRGZ0QTF0NzdieU1Hc25nM0w1YThIdVVZQmszTGwtLU5ZbFJkOWdrTGg5ckpyaVc2T3A2LUt1ajVMalQ2Ni1FaDhvZmc?oc=5",
+      "source": "shattered.io",
+      "published": "2026-11-22T08:00:00+00:00",
+      "summary": "GPU vs TPU vs NPU: 4 AI Chip Camps Compared [2026]&nbsp;&nbsp;shattered.io"
     },
     {
       "title": "Can Washington Stop China From Accessing Nvidia Chips Through Overseas Data Centres? - Outlook India",
@@ -108,18 +108,11 @@
       "summary": "Can Washington Stop China From Accessing Nvidia Chips Through Overseas Data Centres?&nbsp;&nbsp;Outlook India"
     },
     {
-      "title": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory | NVIDIA Technical Blog - NVIDIA Developer",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWNVcnZJbFJvVWlUZjFEOUladm5ad0lmZTZnSmE0TjFSRGFiQzB5XzBVRUpTNVdTMzk2ZUlsOXFyWHRIaTFMX09rdTNyZFRuNm1nbkowQ2RLTDlxdUhxZXd1clRxT3RQV0ZLUmxBWjJTenV0N1FZaXZwRTZfaDI4dzJ0MmxlN3RoUzJ1ZHpfNnRZQTRFa00zQUhuODhjT2JpV0pCLUw2VThCUzJ5RUNYa1g5bnNqUQ?oc=5",
-      "source": "NVIDIA Developer",
-      "published": "2026-11-11T08:00:00+00:00",
-      "summary": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory | NVIDIA Technical Blog&nbsp;&nbsp;NVIDIA Developer"
-    },
-    {
-      "title": "Nvidia Stock: $10,000 Invested Today Will Be Worth This Much by Year-End 2027, According to Wall Street - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNU1pUmRVazF5bndFYUxVVlZVcERXNG1hdzZBbU9FeEs0MmdxbnpDUjRSLXo3TjJFRDNOYVJXTVZIVmJWMjJoUmR4MWxLd3J6NWxJaG8yaXNUTGRoUUhfeldKSnFRWTgyaEhvOXZjQmZnZVJhWDhpS0pndndWTkNFeUk3ZHpQTUlzM2Zsc1gtWlJOdU1OYmt0WWMzUUluS0R2RUZPSmttMC1MWmNLS0NUajlMNkU3NDZaV3RfU0tSUXVMN3VvUktFNHFFY3NfWWtKdUlqZGItRkxwSjE2dmlQNmdVZ1B1cHNsa3MySkR1WTJsNFRRVFBtbGllSXVOcU5qVjFlN3FfVEZSLU9vQnJkZzd3?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-12-19T10:34:03+00:00",
-      "summary": "Nvidia Stock: $10,000 Invested Today Will Be Worth This Much by Year-End 2027, According to Wall Street&nbsp;&nbsp;The Globe and Mail"
+      "title": "Developer Fixes NVIDIA PhysX’s Longstanding Single-Core CPU Bottleneck, Delivering Performance That Can Even Surpass GPU-Accelerated PhysX - Wccftech",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOTFha1J2ZXFlSHhEdy1TczY2TmltZGZkUzZzQ0J2c2MxVl9FSVJkWEN1N1NnNmRiV2dWUHl3UzdrY0NmcF9QV0hpTGhMWTRfRk1qaHAyTWRpOEhJVWljclA5eGxkOThtWjRER1NIMXduQ0ZqVWNlQlhsdTRkLWljaktEeDAxbUZuazJRSXNIcFRPeS1ud0VQa0tKcUtkUno0NW12VDFGeXM3TFlmY25jMmxHV3lKMk1NUDNWQjVYN0FNS1NLSzZENDBncVVzZW9IWDJnYzNzWk5TeEJUVEpPNnh5STNSaDdjVmhjSFhLTdIB9AFBVV95cUxNbTl2ZDRkQjd4blgwa2FBa2xRNWNYSkk5RzNBX0otOUJMT0dJaVJMakJpajZ3TDhsUGU3N2lISnJwWk9CUG8wMDVJSGgzTHk0WnhCZHROOW41dDdNWVBXS3pOODNkREJjeTBmU295ZC1mdGRra29YU0Y5azZUQlhHZl9JRmJueHpGVlVWWE5GSXo0WkdWSnhBVTlfZkdUWmNOSnVQZjdTQzcyc1dvQzZhVkptb3BHdmp3NFI1bVdEN2RuV1R6cS13SGJQMlV3ZE9SS080QU9BT2hhVk9GTXJCLWZqdXVMM3JyQlZuRDRGbTVxUG9w?oc=5",
+      "source": "Wccftech",
+      "published": "2026-12-17T19:33:52+00:00",
+      "summary": "Developer Fixes NVIDIA PhysX’s Longstanding Single-Core CPU Bottleneck, Delivering Performance That Can Even Surpass GPU-Accelerated PhysX&nbsp;&nbsp;Wccftech"
     },
     {
       "title": "Gemma 4 on LiteRT: 1.6x Faster on RTX, Apple, Intel - shattered.io",
@@ -129,11 +122,18 @@
       "summary": "Gemma 4 on LiteRT: 1.6x Faster on RTX, Apple, Intel&nbsp;&nbsp;shattered.io"
     },
     {
-      "title": "AMD’s Latest Adrenalin 26.12.1 Driver Reportedly Breaks Hardware-Accelerated Video Playback, Causing Stuttering And Endless Frame Loops - Wccftech",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSHhaT1ItVDlWR25ZLWRFTmVnZkRNRzNualNKdVlyTW4zQlZDZkc2RS0tSzlSQ3NHUE9faFlPaWZyYldpYjZCVTFCdmZLb29UcE5ZTWt6bWpQRDhZc0Y4TjBUUi1UNVhKQUpva21zeVV2Sk1rcjJZOGhQQUp6SXV2QjcwTXdzbEJVckxnaDduTDBVclppUG9VWnZ6bVhWWE1jSUJxeEh0dUlNZjdFalFkdFpIVmZwZWllZTFnYS1QaGN0YzNRb1dLWU1fUGkxWGZkUmoyZTI4OVFDMWtHTlpqQ3hlR3VKdnRQUWVV0gHwAUFVX3lxTFB4cDNXeXlHcXkxMEZud3NLUGgxTDMtZU15dmhTZjhNVHVkNlBodDlKdThyS2VFX2JfT2w0SWVHd0xuTnk3NkU4QnZMWEpuNlZxYnRiX2dJZkMzM3VOaXl2VlpWaUxPM04tLUptaGl2Z3NuZXFUbUg1bzFSbDItSzN3QVBHUjIwNzNsdXRUZDRkRGFqM0lYLUdrQndNSnJWcHZ6RlRUTmY5bEh4WHlnU0xVeS04bzNHS0o2RVA5blIxMWlQVWxWUmdiSG1GVXhYTjVBTGZPeUttLTVGZ0xBbHJSQnRySDUtcjZHeFppaTlrUg?oc=5",
-      "source": "Wccftech",
-      "published": "2026-12-18T14:37:19+00:00",
-      "summary": "AMD’s Latest Adrenalin 26.12.1 Driver Reportedly Breaks Hardware-Accelerated Video Playback, Causing Stuttering And Endless Frame Loops&nbsp;&nbsp;Wccftech"
+      "title": "Nvidia Stock: $10,000 Invested Today Will Be Worth This Much by Year-End 2027, According to Wall Street - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNU1pUmRVazF5bndFYUxVVlZVcERXNG1hdzZBbU9FeEs0MmdxbnpDUjRSLXo3TjJFRDNOYVJXTVZIVmJWMjJoUmR4MWxLd3J6NWxJaG8yaXNUTGRoUUhfeldKSnFRWTgyaEhvOXZjQmZnZVJhWDhpS0pndndWTkNFeUk3ZHpQTUlzM2Zsc1gtWlJOdU1OYmt0WWMzUUluS0R2RUZPSmttMC1MWmNLS0NUajlMNkU3NDZaV3RfU0tSUXVMN3VvUktFNHFFY3NfWWtKdUlqZGItRkxwSjE2dmlQNmdVZ1B1cHNsa3MySkR1WTJsNFRRVFBtbGllSXVOcU5qVjFlN3FfVEZSLU9vQnJkZzd3?oc=5",
+      "source": "The Globe and Mail",
+      "published": "2026-12-19T10:34:03+00:00",
+      "summary": "Nvidia Stock: $10,000 Invested Today Will Be Worth This Much by Year-End 2027, According to Wall Street&nbsp;&nbsp;The Globe and Mail"
+    },
+    {
+      "title": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory | NVIDIA Technical Blog - NVIDIA Developer",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWNVcnZJbFJvVWlUZjFEOUladm5ad0lmZTZnSmE0TjFSRGFiQzB5XzBVRUpTNVdTMzk2ZUlsOXFyWHRIaTFMX09rdTNyZFRuNm1nbkowQ2RLTDlxdUhxZXd1clRxT3RQV0ZLUmxBWjJTenV0N1FZaXZwRTZfaDI4dzJ0MmxlN3RoUzJ1ZHpfNnRZQTRFa00zQUhuODhjT2JpV0pCLUw2VThCUzJ5RUNYa1g5bnNqUQ?oc=5",
+      "source": "NVIDIA Developer",
+      "published": "2026-11-11T08:00:00+00:00",
+      "summary": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory | NVIDIA Technical Blog&nbsp;&nbsp;NVIDIA Developer"
     },
     {
       "title": "TPU vs GPU in 2026: 288 GB, 432 GB, 0 Official Prices - shattered.io",
@@ -141,6 +141,20 @@
       "source": "shattered.io",
       "published": "2026-11-29T08:00:00+00:00",
       "summary": "TPU vs GPU in 2026: 288 GB, 432 GB, 0 Official Prices&nbsp;&nbsp;shattered.io"
+    },
+    {
+      "title": "AMD’s Latest Adrenalin 26.12.1 Driver Reportedly Breaks Hardware-Accelerated Video Playback, Causing Stuttering And Endless Frame Loops - Wccftech",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSHhaT1ItVDlWR25ZLWRFTmVnZkRNRzNualNKdVlyTW4zQlZDZkc2RS0tSzlSQ3NHUE9faFlPaWZyYldpYjZCVTFCdmZLb29UcE5ZTWt6bWpQRDhZc0Y4TjBUUi1UNVhKQUpva21zeVV2Sk1rcjJZOGhQQUp6SXV2QjcwTXdzbEJVckxnaDduTDBVclppUG9VWnZ6bVhWWE1jSUJxeEh0dUlNZjdFalFkdFpIVmZwZWllZTFnYS1QaGN0YzNRb1dLWU1fUGkxWGZkUmoyZTI4OVFDMWtHTlpqQ3hlR3VKdnRQUWVV0gHwAUFVX3lxTFB4cDNXeXlHcXkxMEZud3NLUGgxTDMtZU15dmhTZjhNVHVkNlBodDlKdThyS2VFX2JfT2w0SWVHd0xuTnk3NkU4QnZMWEpuNlZxYnRiX2dJZkMzM3VOaXl2VlpWaUxPM04tLUptaGl2Z3NuZXFUbUg1bzFSbDItSzN3QVBHUjIwNzNsdXRUZDRkRGFqM0lYLUdrQndNSnJWcHZ6RlRUTmY5bEh4WHlnU0xVeS04bzNHS0o2RVA5blIxMWlQVWxWUmdiSG1GVXhYTjVBTGZPeUttLTVGZ0xBbHJSQnRySDUtcjZHeFppaTlrUg?oc=5",
+      "source": "Wccftech",
+      "published": "2026-12-18T14:37:19+00:00",
+      "summary": "AMD’s Latest Adrenalin 26.12.1 Driver Reportedly Breaks Hardware-Accelerated Video Playback, Causing Stuttering And Endless Frame Loops&nbsp;&nbsp;Wccftech"
+    },
+    {
+      "title": "China's domestic AI chips take over large-model training: shipment share rises to 34%, supply gap becomes biggest constraint - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42aE53RFpuUmE2NkdhRVc0VEFQdlJ3bXNDenlDcE01azZ5Vl9YX1RZUGpIWUVDSnlwQTlzc3FZSDU1OHhVV3plTGNoLTJKanJzVkVhVXUza2l4ZG9DV2RyN1lWSmtwZHNHbVFGWGVfcnpwUkU0Unc?oc=5",
+      "source": "BigGo Finance",
+      "published": "2026-12-19T09:25:00+00:00",
+      "summary": "China's domestic AI chips take over large-model training: shipment share rises to 34%, supply gap becomes biggest constraint&nbsp;&nbsp;BigGo Finance"
     },
     {
       "title": "Dell boosts AI Data Platform with Nvidia GPU acceleration - IT Pro",
@@ -157,25 +171,11 @@
       "summary": "NVIDIA Plans To Supply AI and Accelerated Computing Technologies to Chinese-Owned Volvo&nbsp;&nbsp;Torque News"
     },
     {
-      "title": "China's domestic AI chips take over large-model training: shipment share rises to 34%, supply gap becomes biggest constraint - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42aE53RFpuUmE2NkdhRVc0VEFQdlJ3bXNDenlDcE01azZ5Vl9YX1RZUGpIWUVDSnlwQTlzc3FZSDU1OHhVV3plTGNoLTJKanJzVkVhVXUza2l4ZG9DV2RyN1lWSmtwZHNHbVFGWGVfcnpwUkU0Unc?oc=5",
-      "source": "BigGo Finance",
-      "published": "2026-12-19T09:25:00+00:00",
-      "summary": "China's domestic AI chips take over large-model training: shipment share rises to 34%, supply gap becomes biggest constraint&nbsp;&nbsp;BigGo Finance"
-    },
-    {
-      "title": "Broadcom built its AI chip business through big deals and custom chips - qz.com",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOazNvUUMtY2RueWxEVGlKMDlUTVJHQkd3Y2FWWUdFdnk1NTVUYW5vbUhKcFBOM1p3cm4xVDJMT045dWROcU9qaHg2bXNPRDVSX2NSTFowaDFoMEdGRW9iSjFyMXdxVUZqSWFPQ2pqR3M5aElqOWtPLS1lUGF5M0VYZmcyb2w0MFJMeGtyV013NFVwdGtMc3JoeWx6QQ?oc=5",
-      "source": "qz.com",
-      "published": "2026-12-10T08:00:00+00:00",
-      "summary": "Broadcom built its AI chip business through big deals and custom chips&nbsp;&nbsp;qz.com"
-    },
-    {
-      "title": "Nvidia history: 10 milestones from GPUs to the AI boom - qz.com",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZSEdQOWxQMkloRlZjajhIcUR0dXAxNEtqU3pad1dYMnNNREdIRktieVo3TEFmbi1waG9INy0tNFVxMzlVX0d5T3V1M2Rjb3hrVFVMMzl5dEVCdUZZcGN6UHVB?oc=5",
-      "source": "qz.com",
-      "published": "2026-11-09T08:00:00+00:00",
-      "summary": "Nvidia history: 10 milestones from GPUs to the AI boom&nbsp;&nbsp;qz.com"
+      "title": "Jensen Huang Admits NVIDIA AI Chips Were Shipped To China - Engadget",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk5yN1VOOU1mREV1bF94czRGS29saUpLUjVmOWZmU0tsMU0yWjVxZVRwM3c2VmJKTkhsTUVuemV3ZWdjTnpLNWJVR0lZckpTVjhzY0VhQ0hNMHFYZnBUbG1hUHJlblJRdzhLYzNTeEFYM3R6QU5vbE5BZXk4X0lrYzI3Qi1LYXhVblQzR1NCYmlGeE5ubnc?oc=5",
+      "source": "Engadget",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "Jensen Huang Admits NVIDIA AI Chips Were Shipped To China&nbsp;&nbsp;Engadget"
     }
   ]
 }
