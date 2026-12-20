@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-19T21:00:01.055876+00:00",
+  "generated": "2026-12-20T04:18:31.385219+00:00",
   "query": "OpenAI",
   "articles": [
+    {
+      "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+      "source": "Axios",
+      "published": "2026-12-19T15:30:47+00:00",
+      "summary": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google&nbsp;&nbsp;Axios"
+    },
     {
       "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
@@ -10,18 +17,11 @@
       "summary": "Former employees say OpenAI and Anthropic prioritized winning over safety&nbsp;&nbsp;NPR"
     },
     {
-      "title": "ChatGPT’s Skydive voice control is now on Windows - The Verge",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRUVENZQ2RoQjkxTzEyM2JFWHRSbVpDSjB2UUR0S1AwQmFwekFqSi1WemRoblNSbktNaWNyckVST3UxU1BWdWRDR3hNNzZ5UWszSFhvNDA4cVlLYzFEVC03MGpIUFdZTXdLOEZGLTBDa3BaU0NKZm1zUmRhX2JNZUdZSHJycUtHcUhsczk1Tm1UQmRzM2hlZG82YjZTZ2dYRm9TR2ZMVQ?oc=5",
-      "source": "The Verge",
-      "published": "2026-12-18T23:04:08+00:00",
-      "summary": "ChatGPT’s Skydive voice control is now on Windows&nbsp;&nbsp;The VergeOpenAI rolls out AI that lets users control a computer by talking to it&nbsp;&nbsp;CNBCMy first day with Skydive — and the future of computing&nbsp;&nbsp;Axios"
-    },
-    {
-      "title": "As OpenAI’s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter - Futurism",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVlVvZDlDRGtqamZ2VGdDOVk1VklqYlJpSTJ6VU5CNWlEMVdSclM5NXd2T0QxS1BVZWlxdGtuTU90QTVBSGltdEY3NDBIa0JZa29jMjJkeVJPOWc4am9OYnlkVTMyQzIyZkN4UkhRaF9UQjVPcDA2eHZ3Y25aRGo5U1EyZFprVmVVZktaU08yNXU?oc=5",
-      "source": "Futurism",
-      "published": "2026-12-19T19:50:00+00:00",
-      "summary": "As OpenAI’s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter&nbsp;&nbsp;Futurism"
+      "title": "Anthropic just turned up the volume on its OpenAI rivalry - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa3BCOWRpbno3ckdKcTdVQTZtWTlLYU5SQnpDRHE5T0x0aW9rQkVNUU9OMTNENEVWc3M1Q1NYZEgyWWwtRFRwcTVtX29tajdqOENmQ1htR0kzYjdpa2RZU3pOeE9hUlpCRTdTT1Y5Q0xUTHpBVzFnYUU0NTVRSE9LOHlOOUxKQk5Dd1VBeTZuSy1vYkJaMEl2cjdKNGpNTFUz?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-19T19:33:00+00:00",
+      "summary": "Anthropic just turned up the volume on its OpenAI rivalry&nbsp;&nbsp;Yahoo Finance"
     },
     {
       "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI - The New Stack",
@@ -31,18 +31,25 @@
       "summary": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI&nbsp;&nbsp;The New Stack"
     },
     {
-      "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbmFMcmVweWR6aEtuRjdCZ1B2ZU1oUnoweTZoeG0yR2g0bFhOYXQwLWsxcFZ0RndiVHl6b3ZTa3hmNWQwYTkteG9XTm9BNkc0NndiMDZqQklQbkw1Q0R5WU0yamZHUjRCb3AyYUxyUVlta3VOSDZCUFpqMHQxX3lnbVU0Nk41VkRRX1lyWVE2TGM0dUcyRHFaT1F1Q1pWZzlDa3o5a3JRU08ySzJETjVQNUVLRU8?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-18T23:05:53+00:00",
-      "summary": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months&nbsp;&nbsp;Bloomberg.com"
+      "title": "The security nightmare hiding inside OpenAI's Skydive - Axios",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
+      "source": "Axios",
+      "published": "2026-12-19T15:26:32+00:00",
+      "summary": "The security nightmare hiding inside OpenAI's Skydive&nbsp;&nbsp;Axios"
     },
     {
-      "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcDhQd2tZd2ZrMEtpTVN0bmFGUF9JUzVQUEtmTzEyMy1DeV9nSnJpRkJJLWdDM3QteE9MaHdJdjc5TW53Wm9sZWJ2d0xVQ1ZuOVAydXdLUU8zV3pVWW1LeFNHcUF0SU1HQ3pIejhJSnJ0XzY4a2hyZ1dVZXV5QXItMDU3WjNhN0NGY0dwZ3ZfTGdBLU4wcW1UTlFrSE1RNHVDNEk0TWRIOXNxU0IzTXgxX0hib1ZRdWt1ODJ0X9IBvAFBVV95cUxPb09rYkNaWkhGdElHTFNYMXpsa21XaXdRbDQ2WFJuTGZaWENFN2dheDJBcVFzcVZiZXlpVURIbHdIZEhSdmJwd2oySWxTUU5IcFFxVXdIUEZGQTFXNmtwUVlqZGlKSlpRMGZ6UjBFdXIxcFFQX1Z2M3dIYWRvUFZscmM5azViRnYtbUVxcnF3MkFZYnJCaERBMlA1bkhXb1BFQmR4WnpISkc1U08tR3NnV3Eza0hSbkt5UEZmbQ?oc=5",
-      "source": "South China Morning Post",
-      "published": "2026-12-19T02:00:13+00:00",
-      "summary": "Chinese researcher uses OpenAI to crack encryption maths before being banned&nbsp;&nbsp;South China Morning Post"
+      "title": "OpenAI Will Let Users Control Computers by Voice at Human Speed - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMmRCTGlCRVNTUVlxbkx6OVVGb01xbF90eVdhZWFoaXRzclR4X2RYVGdpY3lTeUVuMDRseHRGSk5GZkZnNjhxSDFaQ0tYSFhpZUQ4aEM4a092MUhOMkx4dDk4aUhRQWVPRjBJcEV3TW54OG96SEtXSGJuQW9pMWtRRC01UXVHWG5tbXJnQ1RZTmJlWk5HNWVkWm5MXzU4dFZ4a1hXQWZKSURrRWg4ZGFfSDYwM0s2N0hyZWRQRHhKR05nZw?oc=5",
+      "source": "Bloomberg",
+      "published": "2026-12-14T19:00:09+00:00",
+      "summary": "OpenAI Will Let Users Control Computers by Voice at Human Speed&nbsp;&nbsp;Bloomberg"
+    },
+    {
+      "title": "I tried OpenAI’s stunning Skydive agent – it’s fast, dangerously eager, and expensive - ZDNET",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLUNkeUFpRmtzSUFyblppZVNCSWdIOHVLS3dZSHNjbWViam4zZEZCTEtiRV9Yb2VBRUU0UndQRWtaWEg3SVp0XzcyUnV6ZGFZcDJteUJUNUlGaC1ac0hrSl9ZZkdONUkzdV9HOUh3eHhLQ294aHZhd05scUZNaG5TSzF3?oc=5",
+      "source": "ZDNET",
+      "published": "2026-12-15T17:51:40+00:00",
+      "summary": "I tried OpenAI’s stunning Skydive agent – it’s fast, dangerously eager, and expensive&nbsp;&nbsp;ZDNET"
     },
     {
       "title": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial - Financial Times",
@@ -52,11 +59,11 @@
       "summary": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial&nbsp;&nbsp;Financial Times"
     },
     {
-      "title": "PitchBook analysis questions whether OpenAI can sustain itself - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTnJJT2QxRXNXd3JibVd6THkwQ25Id0MyQjZiYUdCYllCN092RFQxclllOXZKMmlYVE1lU29nWEphVkF5cVJHcXVBUXhrc1pqd1lhdVB1V1JCN2NwWDR3X081UG0xNzdWNTFZSmhuUEppRHNGb0ZkQWt2ZU9yQWhSUElOeWsyUjZOVVBaWjF6THJTcU9iSHR3Z3NHTjJKYUpPR1NnbEJpeXlFTW40LTdNek1GUXkySnpUVVpZRzNIMWp3NlNuZFJNZFNPSjQ1dw?oc=5",
-      "source": "Fortune",
-      "published": "2026-12-18T11:31:00+00:00",
-      "summary": "PitchBook analysis questions whether OpenAI can sustain itself&nbsp;&nbsp;Fortune"
+      "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcDhQd2tZd2ZrMEtpTVN0bmFGUF9JUzVQUEtmTzEyMy1DeV9nSnJpRkJJLWdDM3QteE9MaHdJdjc5TW53Wm9sZWJ2d0xVQ1ZuOVAydXdLUU8zV3pVWW1LeFNHcUF0SU1HQ3pIejhJSnJ0XzY4a2hyZ1dVZXV5QXItMDU3WjNhN0NGY0dwZ3ZfTGdBLU4wcW1UTlFrSE1RNHVDNEk0TWRIOXNxU0IzTXgxX0hib1ZRdWt1ODJ0X9IBvAFBVV95cUxPb09rYkNaWkhGdElHTFNYMXpsa21XaXdRbDQ2WFJuTGZaWENFN2dheDJBcVFzcVZiZXlpVURIbHdIZEhSdmJwd2oySWxTUU5IcFFxVXdIUEZGQTFXNmtwUVlqZGlKSlpRMGZ6UjBFdXIxcFFQX1Z2M3dIYWRvUFZscmM5azViRnYtbUVxcnF3MkFZYnJCaERBMlA1bkhXb1BFQmR4WnpISkc1U08tR3NnV3Eza0hSbkt5UEZmbQ?oc=5",
+      "source": "South China Morning Post",
+      "published": "2026-12-19T02:00:13+00:00",
+      "summary": "Chinese researcher uses OpenAI to crack encryption maths before being banned&nbsp;&nbsp;South China Morning Post"
     },
     {
       "title": "OpenAI Says Its Researchers Often Can't Tell What Their AI Tools Decided, Even On Key Choices - HuffPost",
@@ -66,25 +73,18 @@
       "summary": "OpenAI Says Its Researchers Often Can't Tell What Their AI Tools Decided, Even On Key Choices&nbsp;&nbsp;HuffPost"
     },
     {
-      "title": "AI agents built by OpenAI are keeping its own researchers in the dark about decisions they make - Digital Trends",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOajl4SGdtNTRUUWo5ZGxSVUpxTzkxbXU2UnhsMHlWaUZSdkt6RHZOd2paTmlRc3J3d2NWTW9uUEVaU1ZvRzRSbjRsU1d4WE40ZXZWV0hRRHh1V3pqMk1xTk9QOUgtVHZuTWdQZy1CeXluVDlRa1NXQl9tR2JLS2x0OVJLZFhWSi1reHdscm1ZYw?oc=5",
-      "source": "Digital Trends",
-      "published": "2026-12-19T18:46:03+00:00",
-      "summary": "AI agents built by OpenAI are keeping its own researchers in the dark about decisions they make&nbsp;&nbsp;Digital Trends"
+      "title": "OpenAI adds live video chat to ChatGPT - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wT1ZWQl9tem5DMjNSRnVjNHZ5NzEyYkZFZGZJOVo3SUZBZVRaV0lybHRCZTVTZnl3NmpCd0tqWUlQY2xpLXhadWRqendMX0NBYlNOeHJUQlZocENxVi1MbTdyc2dWRHNNQ2kxMnFNZDZIZ19DVVppVGwzRENUZw?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "OpenAI adds live video chat to ChatGPT&nbsp;&nbsp;TechCrunch"
     },
     {
-      "title": "OpenAI study exposes how autonomous agents slip past human oversight - Interesting Engineering",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVjJucy0xSFdUd2xsRmxjY3c5SFJoVVYyYXhkU3p2VUJ4Q1ZuRjl5NXFpTkM4MHh0ZERzQVpSWENWb2t5NmY4X0ZLTno5OHp5OGs3eldtYjIzRXlmUEdYUm5CWFNHb3dHQXlyd2l6U3JwUE5QRHBVX0MtSnJYdXdlNGg5UnFsQmI5eFlGMzhmdFpEMXNaemprRkFDMllQRHFGNGdz?oc=5",
-      "source": "Interesting Engineering",
-      "published": "2026-12-18T21:59:00+00:00",
-      "summary": "OpenAI study exposes how autonomous agents slip past human oversight&nbsp;&nbsp;Interesting Engineering"
-    },
-    {
-      "title": "What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEYxaXZtblBWOXA4SkhmYVlnM09LdTA1OV9vbG0ta3hWSFU0alQzRmxVYm9Qb1NIZmtxc2I3YmplcEZrLXpTWUVVRXlDZE5YMFJDTlN4LVo3Z2F0VTZmUlhwWm9JdHpqZlY5MHhlYnNRaGZBUm1BdjZYRWIyNVZiV0pQLTM?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T21:30:00+00:00",
-      "summary": "What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack&nbsp;&nbsp;Yahoo Finance"
+      "title": "OpenAI says it has solved another million-dollar math problem - Phys.org",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50UjNjUnZaS05OYWFYZFF2QlpRTnRkT2xDY3dPbThxd2lxTU5VVDZDemR1SHdjdG9CQjNRbXVSS3A0TXJjWHo1R19KWkJta25XazByM3dYZmNhNHloVTFITU9ablAzMkdVRm51MEJQdjE2Q0JIMlZHOQ?oc=5",
+      "source": "Phys.org",
+      "published": "2026-12-16T15:18:10+00:00",
+      "summary": "OpenAI says it has solved another million-dollar math problem&nbsp;&nbsp;Phys.org"
     },
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
@@ -94,18 +94,18 @@
       "summary": "Introducing GPT-Live-1.2 with full-duplex video&nbsp;&nbsp;OpenAI"
     },
     {
-      "title": "The security nightmare hiding inside OpenAI's Skydive - Axios",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
-      "source": "Axios",
-      "published": "2026-12-19T15:24:57+00:00",
-      "summary": "The security nightmare hiding inside OpenAI's Skydive&nbsp;&nbsp;Axios"
+      "title": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture - The Defiant",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTczREpMaW0zUEFYQ0FDQm5YMmFrQUZLWHM2aUdkV2hPVnBuS1BreWptaDdodjJrbHBaY1NEYmZvazNwVmF6MDBZM2lHdEFPWl9pZVpkT193bUlTRkxDYW5XRHBHaG8tZmJOQURYT1RnYlJKVGRZSEc0WS1aM3J0MHJHYm1NcmVFdVJBVDdUbTN3TVQ1aER2V0NKMURManM?oc=5",
+      "source": "The Defiant",
+      "published": "2026-12-20T02:14:24+00:00",
+      "summary": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture&nbsp;&nbsp;The Defiant"
     },
     {
-      "title": "OpenAI adds live video chat to ChatGPT - TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wT1ZWQl9tem5DMjNSRnVjNHZ5NzEyYkZFZGZJOVo3SUZBZVRaV0lybHRCZTVTZnl3NmpCd0tqWUlQY2xpLXhadWRqendMX0NBYlNOeHJUQlZocENxVi1MbTdyc2dWRHNNQ2kxMnFNZDZIZ19DVVppVGwzRENUZw?oc=5",
-      "source": "TechCrunch",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "OpenAI adds live video chat to ChatGPT&nbsp;&nbsp;TechCrunch"
+      "title": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVNaUXNNMHBCbS0zRUhMMnpodmdXQ1Y5Qm1zTDFQZUJFekh1NF9jcndJNnNNUE8wX09mTDVqRndMQmIyWlp5aUEtTEQwZWdMV0FwMHhyV2FjcHFmVmp5S2xrUmVQUnd3OWFGMmxrZ3hIeDZqT25PZWtmaFF6TGZDZHFPZmhVVkxBV2c?oc=5",
+      "source": "Unite.AI",
+      "published": "2026-12-20T02:05:11+00:00",
+      "summary": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture&nbsp;&nbsp;Unite.AI"
     },
     {
       "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO - CNBC",
@@ -115,27 +115,6 @@
       "summary": "OpenAI eyes retail investors in new job posting ahead of expected IPO&nbsp;&nbsp;CNBC"
     },
     {
-      "title": "OpenAI's AI agents took on more research decisions while humans lost track - The Decoder",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemZ4ZEdqVDFRWEdGZHQ1N01BTlFROFZlVzFIcHZIQjY2SFFUczZtRzZQdXMyYkNHdDRBdFBpbWN5WFdrZWs4SnYtU2plWklQeURCbzZvdjJhaUcyeTNyRzlyUE00R09oRWFzdHFkeDBkaXVxN19SVTZyU1hiT1BuVVFQSFBxc2RxcnhJNVN4Yl9WRkJVczV6TUJQNGN0V2s?oc=5",
-      "source": "The Decoder",
-      "published": "2026-12-19T18:46:58+00:00",
-      "summary": "OpenAI's AI agents took on more research decisions while humans lost track&nbsp;&nbsp;The Decoder"
-    },
-    {
-      "title": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlRFa05lM29wNUdHdzZOVkFQNlk4VGVEOE5KaXBXYTgxX3UxQzdpR3FpM1duY29Kdzl5WE1lN0FiZFR1b3h2RWFBNjBEdG5LNkRvQkdnVFBsZkY2LWRTV0FNNWFMQi0tRWliSGxaNmNFemcxOUFYYi0xX0lHTE5qWG5XVGpaY1NaY0M3bUR2aGdWSzVzOGpsdXBnSnE?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-19T19:21:06+00:00",
-      "summary": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace&nbsp;&nbsp;Yahoo Finance"
-    },
-    {
-      "title": "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0l4NzhiY3BabEJHTnpjM3lnWGFZOGpIeHNxTFp3a2RNMm4wX3FScjVLMTktQ2VNb0M1UVNUM1VJXzNwdVd3UG9UOG0wdGh3d2x2dG1pTDZFdG9YUlZYaFp1RDBrUGQwREY2RExLc0l0UmxZNWswaFQ5T3dJcEk5QzA0enZIR1FnZ0pRd0psaEUybjIyS3lhR29nM0RkaG03aEE?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-18T21:31:00+00:00",
-      "summary": "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes&nbsp;&nbsp;WSJ"
-    },
-    {
       "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5",
       "source": "Reuters",
@@ -143,11 +122,11 @@
       "summary": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say&nbsp;&nbsp;Reuters"
     },
     {
-      "title": "From better models to faster inference with Etched - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcUxiVlhqSDZiRFUxb3RGdmdYajdFMUxrYjJ0QWg5b0RLWlQ4SDY4V1dXeVZFVndVNnVYdjJNemxWWGxZalFRSUpNN1VHWWUybVptZmwyQUEtTUk5QTJiVFRVbDM?oc=5",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UVU9FRk1kbGJ3cS0yVk9OcXhDT05ZX3NsUWt5cDdiNXh3cWp1N3h6MU1lRHgtUU1GYWNFbkJnN0ZReGdhbmlrdXh0S0dEai1EWThVYnlSTEdSc3pxbDUwUEV6YmhFOHc?oc=5",
       "source": "OpenAI",
-      "published": "2026-12-18T22:28:49+00:00",
-      "summary": "From better models to faster inference with Etched&nbsp;&nbsp;OpenAI"
+      "published": "2026-12-18T20:09:31+00:00",
+      "summary": "Staying in the loop: Measuring human oversight of agent-mediated AI research&nbsp;&nbsp;OpenAI"
     },
     {
       "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR",
@@ -157,11 +136,25 @@
       "summary": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks&nbsp;&nbsp;NPR"
     },
     {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UVU9FRk1kbGJ3cS0yVk9OcXhDT05ZX3NsUWt5cDdiNXh3cWp1N3h6MU1lRHgtUU1GYWNFbkJnN0ZReGdhbmlrdXh0S0dEai1EWThVYnlSTEdSc3pxbDUwUEV6YmhFOHc?oc=5",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3BwTW9WMmNRR0d5ZkJyb1o2LTlUTzJTMUlVODdkbnJDRG1VS29FY0RmOFhQZG5rT2FPa2U3YVRWc0NMTGZPWEpBTHUyRDRpSE42NXJKUFJhdUpNeEgxOVU4S2VNcFlMa09URFBsMkRFUnJGZjhXaEo2cG84c2lnOG11cXF1R2ZfamE4SU1zQ0FYLWs2d3FXR25fSVBiZWN6b0x5eUdEdTl3MGx2QWJyTWVFNGdRRlNiUWllMDIzTXAwNUdV?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-17T00:21:58+00:00",
+      "summary": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive&nbsp;&nbsp;TechCrunch"
+    },
+    {
+      "title": "From better models to faster inference with Etched - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcUxiVlhqSDZiRFUxb3RGdmdYajdFMUxrYjJ0QWg5b0RLWlQ4SDY4V1dXeVZFVndVNnVYdjJNemxWWGxZalFRSUpNN1VHWWUybVptZmwyQUEtTUk5QTJiVFRVbDM?oc=5",
       "source": "OpenAI",
-      "published": "2026-12-18T20:09:31+00:00",
-      "summary": "Staying in the loop: Measuring human oversight of agent-mediated AI research&nbsp;&nbsp;OpenAI"
+      "published": "2026-12-18T22:28:49+00:00",
+      "summary": "From better models to faster inference with Etched&nbsp;&nbsp;OpenAI"
+    },
+    {
+      "title": "Market beyond your means - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zMWtqbGdpa2tNbmxTdUMyYlhRVHlHYzJDTDNoZ1RtU1BKOF9wS1lNSHdESFRyM0tjN1U4WjROOGJzMGdZUWJFTWdsMnNfSno1ZHFhSXZ1eUZUT3lrTDVJ?oc=5",
+      "source": "OpenAI",
+      "published": "2026-12-18T17:09:14+00:00",
+      "summary": "Market beyond your means&nbsp;&nbsp;OpenAI"
     },
     {
       "title": "How we built Intelligent UI in ChatGPT - OpenAI",
@@ -176,6 +169,13 @@
       "source": "OpenAI",
       "published": "2026-12-15T18:13:21+00:00",
       "summary": "Dynamic Weird Machine Programming&nbsp;&nbsp;OpenAI"
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies. - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5",
+      "source": "OpenAI",
+      "published": "2026-12-15T14:03:53+00:00",
+      "summary": "AI use is accelerating. So is the gap between companies.&nbsp;&nbsp;OpenAI"
     }
   ]
 }
