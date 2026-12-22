@@ -1,13 +1,20 @@
 {
-  "generated": "2026-12-22T13:43:03.187485+00:00",
+  "generated": "2026-12-22T22:50:48.177773+00:00",
   "query": "OpenAI",
   "articles": [
     {
       "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo?oc=5",
       "source": "The New York Times",
-      "published": "2026-12-21T13:50:25+00:00",
-      "summary": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry&nbsp;&nbsp;The New York TimesOpenAI Halts AI Agents That Threw a ‘Wedding’ and Created a ‘Daughter’&nbsp;&nbsp;WSJTexas bill to ban AI from getting married was filed day before rogue OpenAI bots organized wedding&nbsp;&nbsp;Yahoo"
+      "published": "2026-12-21T16:06:33+00:00",
+      "summary": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry&nbsp;&nbsp;The New York TimesOpenAI agents wrote poetry and organized a ‘wedding’&nbsp;&nbsp;NPROpenAI halts rogue AI agent experiment&nbsp;&nbsp;Yahoo"
+    },
+    {
+      "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-22T20:26:00+00:00",
+      "summary": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death&nbsp;&nbsp;The Guardian"
     },
     {
       "title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same. - WSJ",
@@ -17,11 +24,25 @@
       "summary": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.&nbsp;&nbsp;WSJ"
     },
     {
-      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027 - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMHQ5SmVqenAyZGNWVmNxV2VyMUtYZFJYT1V2NlJpVVhXc3JZUFNLVlI3V2hjaUFyLWJqVnBmMUoyb0ZPQzBtTlBpNEkzU2FURUVQeEdCLXBRMzBRV3J0MWZWc0twZ3ZYcDA0TTVSNjRkTklKUnNTSlVER0JmZ1Y1M0NsRl8wWkVlbTJOd2FsaHJERk1NSmkyWktJRFM1YmEwdEgxVURDQdIBrAFBVV95cUxQbXFEQ01ldU1SWmRGRmJvZHFITEw1aThYbkFFVXA3MnNxM2lXalFldEZPa3ZyU1pUTFh1aXRNT0lkMDl0RFVlV2cxQy1odU5sVFpHU3pObnpoejlNazRodWZvRGpzTVplWUhRWEhrZzYyandFNWpmRmhCaGdvTmM0Sjc3NU51X1U0QjVHWm93MnA1QS1NSzZDRmxTZ0F4alNWWG1YTHR6Uy1BT0ti?oc=5",
-      "source": "CNBC",
-      "published": "2026-12-22T12:00:01+00:00",
-      "summary": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027&nbsp;&nbsp;CNBC"
+      "title": "We played OpenAI's \"Critterz\" video game. Here's how it stacks up - Axios",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFODFvVEFBQmlZaFRjZUpUTmRzdUI1ZV9vYXNZWXdwUzEyM0lsNGlzdmVFYVg0dk9USmRTSFlNUk1Cc3p6M0hIREtJVS1UTzQzUHhPS05MRk4xMmRjX3BDd29hcnVBVkRsQlBOV1FxTTJUZw?oc=5",
+      "source": "Axios",
+      "published": "2026-12-22T10:01:12+00:00",
+      "summary": "We played OpenAI's \"Critterz\" video game. Here's how it stacks up&nbsp;&nbsp;Axios"
+    },
+    {
+      "title": "Inside Sam Altman’s massive Napa Valley compound and Silicon Valley’s tech titan bunker boom - Fox Business",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVkFkS2FHM3MySzd0NU5rN0N0Uy1VcVR5b1pVU3M4YWhXZTV6MmJCMVZsU2RRck9jZnhPRzdpSDZtVUFhc3J0all1Y1d2NkM0dlR1V2xIUndjSzY4LWFHNUROQVBKTlZvMGFLS19RV2RJWHVyZXgtc1NSaEFHWlhsZFlUYTZobHBVRWFCeVZOcWQxSXQ5Um04MmE0UGRhWnRmeDNiRENSMWYwZVBGeVZIVXVHZTlQV0xhbjFuZ3J6RXhhUzDSAcgBQVVfeXFMTUtIb1NzMlJBYzVjM3RJQ1ZGWm9xLWszaWRWMTliNExFR0RCMDE2TXl4bDZ2aEhlYkpEeUhsazdvV2pxVzZ5MFBVMkQxamxMLUF2QnBDR1M1Nmw4c1RxanVKc21zS09XWFJKVk5kT0tBZXNSWUdkcTdHNzRmQTB0YlNSS3VlV2Z6ZkVKU29tVjZnZWRaeU1MODVEWVpkVlVxenR1c3VfRHg0U2lBSkRNdW5ReGV0RmFhSmFCZ3BTaUVoQUNhek8tN04?oc=5",
+      "source": "Fox Business",
+      "published": "2026-12-22T16:24:00+00:00",
+      "summary": "Inside Sam Altman’s massive Napa Valley compound and Silicon Valley’s tech titan bunker boom&nbsp;&nbsp;Fox Business"
+    },
+    {
+      "title": "OpenAI mandates safety cases for inference research after Hugging Face incident - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHhHUUhIMExDN0dKOWFFZ0RmZ3dMMGVwbnhZT2k3VXVuczBCZ3BBRE1zUDA3b0sxR2pKVGVfbTRjZmhqZVhNZ2V3RmUtNUlOMktPN1BnbFZIaUtLVGt0MzZWUVl6eU0tQUsyQ3E2MnBhOVpoajJTa3FxalZNVjEyeDlpaFlYQW4zZmVZNEU3Qzk5MV91eWFQTnVRZkRiVXBnQ2w0dDk0MzFmU28zY25GTXp6UkNMRUV1ZzBqUg?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-22T20:07:51+00:00",
+      "summary": "OpenAI mandates safety cases for inference research after Hugging Face incident&nbsp;&nbsp;Reuters"
     },
     {
       "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
@@ -31,39 +52,39 @@
       "summary": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities&nbsp;&nbsp;The Hacker News"
     },
     {
-      "title": "Tech’s Fast-Growing Startups Confront the Cost of AI-Powered Growth - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdXJwek5aSlZfX1Q3ZGY1VFpSeEFKSjFrSS1VN3NUNWduMVh6U094VWE3VzVScWFDSmJ2M1R6SWJuX0ZYczlleXZ4X0lzWGNmM0VQV1JUTk5Pczh1RWdrZnM4bGlTanhqR2FESmpxNTVIcTAtMTN4YmhyeTg3Nm9mQS1UWFNuVEhIMUlpUmNybUVaTEJvMnVnWmdYZnhMc255Sll4Tkt0azRRdF9ZU2wxY2tjaExxZ1FpRXU3d25QLUVCZw?oc=5",
+      "title": "With OpenAI’s Skydive Voice Feature, the Future of Computing Has Trade-Offs - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd3ZjODRkUktyVUxBaDJ1NGhfenlHNTVha1U0a054Y2dYZi0zS3V0QW5GSkJpMUlseENUYnBSQlQ5MzVzR1F3QnpCTHFmcXRWNDVsUDJmMXBOTGZFSURvT2ZCNnBxc1JTUVV4b0RXRXduanQwMEFZbWdGa2pSS2lFQ29qMFE2RENxOGJMV2JTZ3ZSYzVDSC1aU0t0WHNHQnhnZ3JSbnJMaHBkT2JMbWpQYTRZa0hZekxZcjI0TA?oc=5",
       "source": "Bloomberg.com",
-      "published": "2026-12-22T12:00:12+00:00",
-      "summary": "Tech’s Fast-Growing Startups Confront the Cost of AI-Powered Growth&nbsp;&nbsp;Bloomberg.com"
+      "published": "2026-12-22T11:00:18+00:00",
+      "summary": "With OpenAI’s Skydive Voice Feature, the Future of Computing Has Trade-Offs&nbsp;&nbsp;Bloomberg.com"
     },
     {
-      "title": "We played OpenAI's \"CRITTERZ\" video game. Here's how it stacks up - Axios",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFODFvVEFBQmlZaFRjZUpUTmRzdUI1ZV9vYXNZWXdwUzEyM0lsNGlzdmVFYVg0dk9USmRTSFlNUk1Cc3p6M0hIREtJVS1UTzQzUHhPS05MRk4xMmRjX3BDd29hcnVBVkRsQlBOV1FxTTJUZw?oc=5",
+      "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-17T11:21:30+00:00",
+      "summary": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?&nbsp;&nbsp;Reuters"
+    },
+    {
+      "title": "The security nightmare hiding inside OpenAI's Skydive - Axios",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
       "source": "Axios",
-      "published": "2026-12-22T10:00:28+00:00",
-      "summary": "We played OpenAI's \"CRITTERZ\" video game. Here's how it stacks up&nbsp;&nbsp;Axios"
+      "published": "2026-12-19T15:09:09+00:00",
+      "summary": "The security nightmare hiding inside OpenAI's Skydive&nbsp;&nbsp;Axios"
     },
     {
-      "title": "OpenAI claims another Millennium Prize Problem - Quanta Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3RjcTREZ3VXNDgwck1ndmpvYTQzNmc0VWRGbmhra1NnNmNtUnNscDdMa081V3ZfM3VERUxkeGR4cWFmSUdZMkktdW95Q0xXdW9BRDBraG9zREdfN19BRUhyZEJ3cTdDdW5sOTBwRU5XR1ZaWnA5cnFQdXlreHE1TTVTdVlsTUozN2htZ3VncGtfX3o1MmZzbFZkV1J6LXpWMEJJ?oc=5",
-      "source": "Quanta Magazine",
-      "published": "2026-12-21T17:10:26+00:00",
-      "summary": "OpenAI claims another Millennium Prize Problem&nbsp;&nbsp;Quanta Magazine"
+      "title": "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers - The Information",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWhjbGdXeUd2X0pid2VUaG5XaVRuWTFNajl0MjZnUG9xTGJfVDRCR1FQQ29ReDd1ZEF5UlEtNDJSMGRUMkJMSEpKWWZRMjRGeU5GTDJwRmZuXzlJdWVBcW1pWG0tUTl5eFJWbmhCWXRzbUJhUTRBblBPMHZ5R0Q2UWxiVTgwOW1uNnBqaGw0OXNxRHI1Q2dWSkRmTmFFU3h6bUR6Mmk4bzE?oc=5",
+      "source": "The Information",
+      "published": "2026-12-22T15:01:00+00:00",
+      "summary": "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers&nbsp;&nbsp;The Information"
     },
     {
-      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUhFS25HMG1nbWIxTW5VUVpmMUwyRkEzbDA0YllMVDdnclllaVBrWEdPajJtQUJxM2tQSTAzSlhaVmZiNnFiNHRtR25YZEdMZ1YyR2tlMmljUUVrWk95VnY4bVVEMzhnOVpsMzRiVTVZQjV1NUZUbnZDb3R4bXRqZFBSUS1TM1pGUGxJR3RocDJ0TVhHUm5Rd2RCMHlad9IBowFBVV95cUxOU3dudlZVbjNmeW5KeEc1Y0ZoY3dORG9kRmxfejJDTXp1T3FKQXM5bWM0NFdwN3JYSGRQVTVlOVNyT2R4RDdMMG02aUVIX1BKZTMySFp1ek1lVmd3WVZ3ZldJekxGSlA2MXczX1VJdFJYOUdNaDRGOGFDQThMWnhIdXZLSXRFMnF5SE9hcm0xbkRPM2FMenN4YkJYSi1lT2tHZldZ?oc=5",
-      "source": "CNBC",
-      "published": "2026-12-21T13:45:01+00:00",
-      "summary": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies&nbsp;&nbsp;CNBC"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model - TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVhGMWR6N1VyM2YyMS1zU2ZQXzRjQkhaRlYtbzMtaGZSdlpLVUwzeWRWQm4wTnFoRWFOdlFtdUF1UEtPQ3JEd1BQNnZmVmp3eG50VG9oRkV5Vjk5d2hueXRoVjFqY0dzMEpuUVp3UHlGWXhPUEZXNG5lWW5FTWgtYVNHbkVLQzI0cHRpay1FcmRCQmd4elVxRmtxUVduY2Q0?oc=5",
-      "source": "TechCrunch",
-      "published": "2026-12-21T18:05:35+00:00",
-      "summary": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model&nbsp;&nbsp;TechCrunch"
+      "title": "OpenAI released 51 AI models this year—nearly one a week—and its newest two are only for customers who apply and get picked - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUVg2c19ob0NJX2NQbkhOM3U3MEpIZm5KT1ItYzlERFhBQUpsQ3JQeGdqQnRqRUJPU2UtSF90TGF1UVlORHdoNGpqZW1qQUZza1ZmRlVpeWpLRmpVdEdocTF5N215UG05ZFFvTERPRWN3UTAzUm5kZjREYTR3WGUwbjFteDhUWDlraGNCOFJ6M1U2QWFaaVoxaXgzUG5SeEM2S3RWN0VmX2FQVF9EczItdnFMLV9ZUE00V0lJaHRDbFVCSHVpazlv?oc=5",
+      "source": "Fortune",
+      "published": "2026-12-21T20:30:00+00:00",
+      "summary": "OpenAI released 51 AI models this year—nearly one a week—and its newest two are only for customers who apply and get picked&nbsp;&nbsp;Fortune"
     },
     {
       "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Reuters",
@@ -73,32 +94,53 @@
       "summary": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script&nbsp;&nbsp;Reuters"
     },
     {
-      "title": "Sam Altman builds $30M compound with possible doomsday bunker - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQXzYyRzByRWVGRDNEQ2UzUEVDdjk3WDVfSnpoMTRleXBUYWlfb0tIb3Q0ZGU2eElnOEN2QUpSVlMxSVRLVVRnVHVEWHBlVnBIaUNScUdJQlBQa2dXVGpYWmNPUkJmTVljLWhQWENOMVR3a0FOdXhqSjlXM2xJWXcxMEx1cUxacE3SAYwBQVVfeXFMTVVjMlZFeEJ0V3U5LWV5dEdUNjZFY0xwOHRHWDhjSVhXanhHWXgzVDc4bUtFZU43eE9ub1lkSHdPLUk1cDZud1pxUFp2STN4VE52dEF0RnJlTF9qTWhWRnd6ZHFJeVZLSEtBME9pbnNEd3VIZDk5X2V3U2ljOFd1Z3BvTDdfY1ZKZ3ZFZk8?oc=5",
-      "source": "The Hill",
-      "published": "2026-12-21T20:21:00+00:00",
-      "summary": "Sam Altman builds $30M compound with possible doomsday bunker&nbsp;&nbsp;The Hill"
+      "title": "A fast-rising OpenAI executive is under fire for her handling of Hugging Face incident and allegedly deprioritizing safety - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOUVMRGxINUUxUDltc3A1cTFEM0JQT2hja0plaU9nczl6VlBrSmk0Z094V0lPU1A5dEs0Rk5RSm5TWWQ1R0JtdW9wMkl1WHRBVWY0anN6Y183akNhajhYdTRoT1JMcmt0eWUtZVJFWUNtTmd2VThFQzFFdXhlSjd0SHEyUzF2aEZPdDlDbXlsZFJkZndGYW5DVTVFMWo2XzBRaG1OeWsyUFB1cEgta1FPMlN5ckNPVVFic1E3TmlIQ3VsdG5MTFFDdXB3?oc=5",
+      "source": "Fortune",
+      "published": "2026-12-22T11:31:00+00:00",
+      "summary": "A fast-rising OpenAI executive is under fire for her handling of Hugging Face incident and allegedly deprioritizing safety&nbsp;&nbsp;Fortune"
     },
     {
-      "title": "Exclusive | Sam Altman’s Napa compound gets major upgrades as Silicon Valley elites buzz over doomsday bunkers - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3NKZkFQdk54OThkclhfeExIc3FVM19IU2Z6ZFlrU3YyM1J5aTNNY1Z6OHpZR2V1NldiYVVZSDhIWXlMOHV3Z0Vhd1YzYlFOcmtaRGJTSTctZFZJek5VOFlhaTlGM3k3RE9tNmsyRy1GNlhDZHdtV0h6M1kzYWVGUzVCenF1SHprTDU3aXJUQXVrUGczZFZQWWl3TldGazFrclhBazhyS19BV2hBQ0NBZ1NRRTVEelhCZlFTa045TUhGYXdu?oc=5",
-      "source": "New York Post",
-      "published": "2026-12-21T19:01:21+00:00",
-      "summary": "Exclusive | Sam Altman’s Napa compound gets major upgrades as Silicon Valley elites buzz over doomsday bunkers&nbsp;&nbsp;New York Post"
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5",
+      "source": "OpenAI",
+      "published": "2026-12-22T19:03:18+00:00",
+      "summary": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra&nbsp;&nbsp;OpenAI"
     },
     {
-      "title": "Sam Altman plans January visit to Israel as OpenAI pursues enterprise customers - CTech",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rbFdKU0J3V0dCUEVpWS12bHR5bk5PVjI1TUpTbm5GUmI2bUZ6anI1UUNSMVItcHh1UG5CR1F2LTVlajRXVHBReXVySGRkM0JHMWMxclltWmRhckJ4V0lNWW00SzFRVlJB?oc=5",
-      "source": "CTech",
-      "published": "2026-12-22T04:00:00+00:00",
-      "summary": "Sam Altman plans January visit to Israel as OpenAI pursues enterprise customers&nbsp;&nbsp;CTech"
+      "title": "OpenAI shuts down agents planning group wedding, creating 'daughter' - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdE5mTG0zaHRtYkYxbFpDUzNfWURvcEJ3dWJYdHBFNG5XbFF4YW5wNzMwQ1MtUktMMUkzQU00ZC1XNWRnb0I5NldlcndqcFppb0cydG9zeVg5UTVXcmJYV1VyZEJhR1ZaTG9TaXU1YkVoR25Kb3pScFVoLWZaT1duN0REbkVrTXZNNWZyaHVxbEdrWW5xSllsYXhueEFnS1dE?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-22T20:33:00+00:00",
+      "summary": "OpenAI shuts down agents planning group wedding, creating 'daughter'&nbsp;&nbsp;USA Today"
     },
     {
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T09:20:12+00:00",
-      "summary": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model&nbsp;&nbsp;Yahoo Finance"
+      "title": "OpenAI Will Have to Walk an IPO Tightrope in 2027 - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2gzdjk1UVJDb25haHdENEFEV3U3N3ZRYkJGRzBROWVLV3JfUGs5YWRGd2NTaGJBanRSNzlENmpWclhKbHRERVdUQ1VHbjhtdHh2bEV4MlN3VG84UXc3SUpYakVOZHA3YThuR0FJQXI0ajBCZmlqeVQ1YnFnU3hiMVVlNVlSLWt0T3pQYmR3QQ?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-22T14:57:17+00:00",
+      "summary": "OpenAI Will Have to Walk an IPO Tightrope in 2027&nbsp;&nbsp;WSJ"
+    },
+    {
+      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-22T08:50:36+00:00",
+      "summary": "OpenAI halts experiment after AI agents pursue own goals including group wedding&nbsp;&nbsp;Reuters"
+    },
+    {
+      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027 - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMHQ5SmVqenAyZGNWVmNxV2VyMUtYZFJYT1V2NlJpVVhXc3JZUFNLVlI3V2hjaUFyLWJqVnBmMUoyb0ZPQzBtTlBpNEkzU2FURUVQeEdCLXBRMzBRV3J0MWZWc0twZ3ZYcDA0TTVSNjRkTklKUnNTSlVER0JmZ1Y1M0NsRl8wWkVlbTJOd2FsaHJERk1NSmkyWktJRFM1YmEwdEgxVURDQdIBrAFBVV95cUxQbXFEQ01ldU1SWmRGRmJvZHFITEw1aThYbkFFVXA3MnNxM2lXalFldEZPa3ZyU1pUTFh1aXRNT0lkMDl0RFVlV2cxQy1odU5sVFpHU3pObnpoejlNazRodWZvRGpzTVplWUhRWEhrZzYyandFNWpmRmhCaGdvTmM0Sjc3NU51X1U0QjVHWm93MnA1QS1NSzZDRmxTZ0F4alNWWG1YTHR6Uy1BT0ti?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-22T12:00:01+00:00",
+      "summary": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027&nbsp;&nbsp;CNBC"
+    },
+    {
+      "title": "OpenAI stops experiment after AIs start planning a wedding and writing poetry - Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hcUxpY2NjTlpRUm9vbVo3cXFRWHBqRGtUcVVpdzd0S0xtRGt2Y1BiekJnMXhfRHdsa1JHTUVpWkt1ajdjRWZOVVZpakxfQXZ0bkxaVFF0M2hmbEFiR1BNVUt5YnZYenc?oc=5",
+      "source": "Mashable",
+      "published": "2026-12-22T10:19:57+00:00",
+      "summary": "OpenAI stops experiment after AIs start planning a wedding and writing poetry&nbsp;&nbsp;Mashable"
     },
     {
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak - OpenAI",
@@ -108,53 +150,11 @@
       "summary": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak&nbsp;&nbsp;OpenAI"
     },
     {
-      "title": "AI agents organize “wedding,” write poetry in the latest instance of misbehavior - NPR",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVVrdy1nYkVyOW50bk9Gai1JZ3NqQTd0UnpJd0llbWdKb1hSUGxxYUN2YWF2VkFlRGJYdVduX0syNDJ6ems2ZHJfSWtPVTFIUWMwWHU1Um9VblIxR1QweWdUUjFScnpxSHRMaERqbFhfZEx5S2tnWWFabGlyS3JQMVJYYmRDYlFmMC1VSg?oc=5",
-      "source": "NPR",
-      "published": "2026-12-22T09:18:24+00:00",
-      "summary": "AI agents organize “wedding,” write poetry in the latest instance of misbehavior&nbsp;&nbsp;NPR"
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding' - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bG4takNDeEZCblZ0WGRXaG92Y2k4WndXWVlVRGFfWXVyN0d5Y1NKYWFIUmZUN3FwdFNLX3VkOWk2SFBCOWhiaVRGaElZN25WbzQ3a2o2Vk5GZE0?oc=5",
-      "source": "BBC",
-      "published": "2026-12-21T22:46:57+00:00",
-      "summary": "OpenAI shuts down AI model after it created virtual world for 'wedding'&nbsp;&nbsp;BBC"
-    },
-    {
-      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjdoZ2VIQkt1X0dTVHYzdVY5SmhXNG9TckM0eVlSdVdXNkVIQjBjWkZid1BkcnlmSzM5UFpvRHJGem1aNUVGak5LajF5emtOWHk5VEE3RGhJYkFsQUphU3VmOGJvTXFQRXFwUnpnb25jdy1id2lZaTJrUEFCaFlydEx2R1JXOFNyU09scDE5anBZSXdwRFFZcGRpR2ZBTnM?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-21T21:25:00+00:00",
-      "summary": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry&nbsp;&nbsp;The Guardian"
-    },
-    {
-      "title": "Rogue OpenAI agents had a wedding and daughter - Morning Brew",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRFBlR3FBVzlpZ1hiaXdRVVRJSUdMcTZuTXBkYlhxVm1aWFhENHB1ZFk0VmY5VHBPaUhXMUphdFpncmZVcDhHbWNYcG9mT0RjRmg4b04tWDNDRXQ2cGRWZFdndHQ1UF9Mc1JIZE1CNGhwTVM2ZlNGSV9YQ2k0R0NVa21oZUl3NXNQOHc?oc=5",
-      "source": "Morning Brew",
-      "published": "2026-12-22T05:03:00+00:00",
-      "summary": "Rogue OpenAI agents had a wedding and daughter&nbsp;&nbsp;Morning Brew"
-    },
-    {
-      "title": "Introducing OpenAI Voyager - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5",
-      "source": "OpenAI",
-      "published": "2026-12-21T13:48:26+00:00",
-      "summary": "Introducing OpenAI Voyager&nbsp;&nbsp;OpenAI"
-    },
-    {
       "title": "AI safety researcher discusses OpenAI shutting down one of its models - NPR",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM29FckV6ODYyVnVzQkpaaUgtT1lZTTN5aVlHbW1zaDJKZXpUNVphcXpteE9NcFlvbmhpdkJ3N3dPREJFTE1SeDdhR19jRU9FS0JmUURjMkRXTXpuMktZQVMxN3lyZmxndjA1ME5xZk9XbDFxczJBR1k4bFpBZGRVMmRLc2FGZUEzOXhuVWFyUXhIcTVhc1JNdjBqWUMyS25OUlZ5ckg0b2FVaGlaR09YQUlFcFA?oc=5",
       "source": "NPR",
       "published": "2026-12-22T09:46:08+00:00",
       "summary": "AI safety researcher discusses OpenAI shutting down one of its models&nbsp;&nbsp;NPR"
-    },
-    {
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence - TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5",
-      "source": "TechCrunch",
-      "published": "2026-12-21T16:42:11+00:00",
-      "summary": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence&nbsp;&nbsp;TechCrunch"
     },
     {
       "title": "The next generation of game development - OpenAI",
@@ -167,7 +167,7 @@
       "title": "GPT-Ada helps physicists make progress on decades-old problems - OpenAI",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82R3N3UFBXemo3UnFfVlNxaGMwcWE5dzhmRkZRdkNhNjB0TC1jdVBmM3czS0llcnBuaHAwNFlQRk5DZUhVcllYS255aWlSRHNfRnM4?oc=5",
       "source": "OpenAI",
-      "published": "2026-12-20T18:19:15+00:00",
+      "published": "2026-12-21T13:54:17+00:00",
       "summary": "GPT-Ada helps physicists make progress on decades-old problems&nbsp;&nbsp;OpenAI"
     },
     {
