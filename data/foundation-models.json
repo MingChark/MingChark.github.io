@@ -1,14 +1,7 @@
 {
-  "generated": "2026-12-22T22:50:48.177773+00:00",
+  "generated": "2026-12-23T05:25:42.795186+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
-    {
-      "title": "Meta brings the foundation model approach behind modern AI to brain research - The Decoder",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRm1sWURIaFFFcjQ3SjdEWi1aSk9RbFNUYm1saFpVMW5WcF96Ukd6T2NTUHpkQzdWM2FUNDJYUVJndzhtREhLZmxpdGN0dGRmcGZIUWFXZ2VpenotS0kwZFVBQW1XekpBM1MtanVHU0xOZ3hGOFQwZUtsUXZGazBoZXZPLWs5RFNDZnkzcVNzU084ZERvWDl3WmpPcE14dU4xazVZ?oc=5",
-      "source": "The Decoder",
-      "published": "2026-12-10T08:00:00+00:00",
-      "summary": "Meta brings the foundation model approach behind modern AI to brain research&nbsp;&nbsp;The Decoder"
-    },
     {
       "title": "Neural Network Foundation Model Theta Debuts - App Developer Magazine",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGdEemZvMDhTWFdmNU9SWHBqeExic2h5dk55NGVZbDlDVjgxdzQ5Q216NTBERFp5TXQzZkpmS0xrd19hQmpjQ0FZOF9FSHdyYUx0ejJiUUx2T0kyZk83MWQ2VEdaM1QwY3FFLWFDcXhBMmk0S2JIenAtVlM3aldacXZydm8?oc=5",
@@ -17,11 +10,11 @@
       "summary": "Neural Network Foundation Model Theta Debuts&nbsp;&nbsp;App Developer Magazine"
     },
     {
-      "title": "Japan's Noetra releases 110B and 226B models for its sovereign AI push - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOTdlaG5WTGdpV2t4Sko4Q1VTMkhnUUhCRER1V290dkx0VUc1UTdSQ2ZGUEU2Wno0NnpqMWdUY05qU0JMLWt1Z3J6czAwVHYzSG94RHZjcnlvcmVEWGRqeVdYaldYcEpsSWVvN2toZUF0aUxtWEFsX1F6TmRtajFwRy1mYUNvTHdpSXNBcE1rU0huNmFH?oc=5",
-      "source": "MLQ.ai",
-      "published": "2026-12-18T19:01:04+00:00",
-      "summary": "Japan's Noetra releases 110B and 226B models for its sovereign AI push&nbsp;&nbsp;MLQ.ai"
+      "title": "Meta brings the foundation model approach behind modern AI to brain research - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRm1sWURIaFFFcjQ3SjdEWi1aSk9RbFNUYm1saFpVMW5WcF96Ukd6T2NTUHpkQzdWM2FUNDJYUVJndzhtREhLZmxpdGN0dGRmcGZIUWFXZ2VpenotS0kwZFVBQW1XekpBM1MtanVHU0xOZ3hGOFQwZUtsUXZGazBoZXZPLWs5RFNDZnkzcVNzU084ZERvWDl3WmpPcE14dU4xazVZ?oc=5",
+      "source": "The Decoder",
+      "published": "2026-12-10T08:00:00+00:00",
+      "summary": "Meta brings the foundation model approach behind modern AI to brain research&nbsp;&nbsp;The Decoder"
     },
     {
       "title": "Theta: First Foundation Model of Neural Networks - Emergent",
@@ -38,13 +31,6 @@
       "summary": "A clinical multimodal vision language foundation model with fine-grain explainability&nbsp;&nbsp;Nature"
     },
     {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUdETW1TNzZiLWl5Z2lOUkhpRmtFMGNxY2dRVV9URkpQX3RVRGpVZGk5Q055WEY4elV1X2VHWlVCYzZTQUMydEk4YThidXZUOUh4dlBZVmpfZ21jaTZIeVRQaEFmdFN5MDNkNDhhYU5qdTJEN3ZQeGRXNG5NS215c3hxa2hFbEFjWW1DVE93UXFkdw?oc=5",
-      "source": "OpenAI",
-      "published": "2026-11-24T08:00:00+00:00",
-      "summary": "GPT-6 models demonstrate intrinsic protein-design capabilities&nbsp;&nbsp;OpenAI"
-    },
-    {
       "title": "Timestral: Mistral's time-series foundation models - Mistral AI",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05ZVhoN0NkX3dmRnJrMGtrbDRQb1NlaVRETlkzZmVyLWFrT1JNWkFhWG4xYnlrQWQzbmh5RS1EU01nYV92ZUMxR1l3?oc=5",
       "source": "Mistral AI",
@@ -52,11 +38,25 @@
       "summary": "Timestral: Mistral's time-series foundation models&nbsp;&nbsp;Mistral AI"
     },
     {
-      "title": "Introducing Geospatial Foundation Models in ArcGIS - Esri",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczVvSlk4Q1RJZlhEc3R2UnYwMmlod0x0N3d3ZTBxUU5CLUxxMl9oVU1oeWtDc0FyM0x6bktaSTlmM1dKUWR6cy1Ncnlia0o1czBKajRSdlJ2VE9ERDZjZG1PdGtsT2pfRUFLUWZpNWpPSEZYZmtycVlPLU4zZjluNFpjUzNDSkMweHNpT1AyazF0SHIyQVFFRVhQQXBkSW81Rjdqcm5HTEFhTU9JbFE?oc=5",
-      "source": "Esri",
-      "published": "2026-07-12T07:00:00+00:00",
-      "summary": "Introducing Geospatial Foundation Models in ArcGIS&nbsp;&nbsp;Esri"
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUdETW1TNzZiLWl5Z2lOUkhpRmtFMGNxY2dRVV9URkpQX3RVRGpVZGk5Q055WEY4elV1X2VHWlVCYzZTQUMydEk4YThidXZUOUh4dlBZVmpfZ21jaTZIeVRQaEFmdFN5MDNkNDhhYU5qdTJEN3ZQeGRXNG5NS215c3hxa2hFbEFjWW1DVE93UXFkdw?oc=5",
+      "source": "OpenAI",
+      "published": "2026-11-24T08:00:00+00:00",
+      "summary": "GPT-6 models demonstrate intrinsic protein-design capabilities&nbsp;&nbsp;OpenAI"
+    },
+    {
+      "title": "Japan's Noetra releases 110B and 226B models for its sovereign AI push - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOTdlaG5WTGdpV2t4Sko4Q1VTMkhnUUhCRER1V290dkx0VUc1UTdSQ2ZGUEU2Wno0NnpqMWdUY05qU0JMLWt1Z3J6czAwVHYzSG94RHZjcnlvcmVEWGRqeVdYaldYcEpsSWVvN2toZUF0aUxtWEFsX1F6TmRtajFwRy1mYUNvTHdpSXNBcE1rU0huNmFH?oc=5",
+      "source": "MLQ.ai",
+      "published": "2026-12-18T19:01:04+00:00",
+      "summary": "Japan's Noetra releases 110B and 226B models for its sovereign AI push&nbsp;&nbsp;MLQ.ai"
+    },
+    {
+      "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
+      "source": "Press Information Bureau",
+      "published": "2026-11-26T08:00:00+00:00",
+      "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
     },
     {
       "title": "Jais 3 Launches: 6 Arabic AI Models Span 375B Params [2026] - shattered.io",
@@ -66,11 +66,11 @@
       "summary": "Jais 3 Launches: 6 Arabic AI Models Span 375B Params [2026]&nbsp;&nbsp;shattered.io"
     },
     {
-      "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xaEhBQmp4enY1QXhRNGtxMlBIMUZfYXNZcUtPRi1oN2o1Rmd1U1RyZ0lmNlN0MlQxblJFNmkzQkR6ZjF0M1QzdEZqaTJRendKQ1pjeGp6R0xsUTBzSXFKZ20zeWpmeU15SjNFQU54NFFHQ1gydndfMF90Z2o?oc=5",
-      "source": "Press Information Bureau",
-      "published": "2026-11-26T08:00:00+00:00",
-      "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
+      "title": "Introducing Geospatial Foundation Models in ArcGIS - Esri",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczVvSlk4Q1RJZlhEc3R2UnYwMmlod0x0N3d3ZTBxUU5CLUxxMl9oVU1oeWtDc0FyM0x6bktaSTlmM1dKUWR6cy1Ncnlia0o1czBKajRSdlJ2VE9ERDZjZG1PdGtsT2pfRUFLUWZpNWpPSEZYZmtycVlPLU4zZjluNFpjUzNDSkMweHNpT1AyazF0SHIyQVFFRVhQQXBkSW81Rjdqcm5HTEFhTU9JbFE?oc=5",
+      "source": "Esri",
+      "published": "2026-07-12T07:00:00+00:00",
+      "summary": "Introducing Geospatial Foundation Models in ArcGIS&nbsp;&nbsp;Esri"
     },
     {
       "title": "Introducing Antares: Highly Efficient Open Weight AI Models for Vulnerability Localization - Cisco Blogs",
@@ -87,13 +87,6 @@
       "summary": "Mistral AI applies language model architecture to vehicle crash physics&nbsp;&nbsp;The Decoder"
     },
     {
-      "title": "An open vision-language model for diverse medical applications - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12S1R2MXpxNnpkQnEzUHVlcEtBNmxpdnNueFB6ck13Nmx4UkowTVpqMXVRb0VlZ0xLcW5LbEZkWGlSaTBOdV9pWkFFQTVrMnJJRU1mNzV3MDFtOERTREFZ?oc=5",
-      "source": "Nature",
-      "published": "2026-10-06T07:00:00+00:00",
-      "summary": "An open vision-language model for diverse medical applications&nbsp;&nbsp;Nature"
-    },
-    {
       "title": "Introducing TabFM: A zero-shot foundation model for tabular data - Google Research",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREYtTFhQT3lGcDlIMEVnWEJaX3hRLWZNVjNLWXFtWW9ncWxqcS13QzZ1am5yRHpEVG1wWG15dWgxVEUyWW1OVmVEbVpwa1V3S3hFMzEzR0xfdGI1VUhuZ09lYnFna191VUVFejJQdEU2VnZlUG5lLWN6ZENqTHpreE91aXpVNktUT3NYc1VhZl8yUkhpM25FUg?oc=5",
       "source": "Google Research",
@@ -101,11 +94,11 @@
       "summary": "Introducing TabFM: A zero-shot foundation model for tabular data&nbsp;&nbsp;Google Research"
     },
     {
-      "title": "HUMAIN M3: Saudi Arabia’s Arabic AI Model, Examined - vision2030.ai",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdHBqS3hSdlNWRWpNMC1SNjM1a0VCNjlqeUFGamxCektMTFU0eENlUC1ndm9QX1dHOThCc0tXZ1RYNFozQ1lKZlNoMjFIUXcwdko4OGhIZnktSjBTSUFLUy1rS2tyVDJpNTlaejRnNEVWclhFRHZDdzE0cVpXNzY0S24teEUwaExhUFVlVjBlRVY3YVk?oc=5",
-      "source": "vision2030.ai",
-      "published": "2026-09-27T07:00:00+00:00",
-      "summary": "HUMAIN M3: Saudi Arabia’s Arabic AI Model, Examined&nbsp;&nbsp;vision2030.ai"
+      "title": "An open vision-language model for diverse medical applications - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12S1R2MXpxNnpkQnEzUHVlcEtBNmxpdnNueFB6ck13Nmx4UkowTVpqMXVRb0VlZ0xLcW5LbEZkWGlSaTBOdV9pWkFFQTVrMnJJRU1mNzV3MDFtOERTREFZ?oc=5",
+      "source": "Nature",
+      "published": "2026-10-06T07:00:00+00:00",
+      "summary": "An open vision-language model for diverse medical applications&nbsp;&nbsp;Nature"
     },
     {
       "title": "Robot Foundation Models: A Complete Technical Survey - Medium",
@@ -123,10 +116,17 @@
     },
     {
       "title": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar - Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tRGR3cFhJSUZsZXRLUTg0SDNGc2NtQms5a3R4LTlzOGd2dXhsVk1xSEFhRTY2QlpESDkybDlMT0ZBa1F1NlZrOGJmcXBFcWphODRZdFhGVUZNZjgxYVhWdS1SVzFXQ2t4amd3Mm1XNU0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3QzRsY1l0S2J4VTMxeGVEZWJtSFVzMEpBcnRxalQ5MUlaNWg3SWJRb0FWbHpuVUFyYndoWExZQU5OSHp0MmhRa0lhWVpGQnAxTTBOdFdTZnhtRDhOTWt4OWdOY2NOV2RuS0dDdENlcmxqdmlfZnF6R2RVUQ?oc=5",
       "source": "Press Information Bureau",
       "published": "2026-11-03T08:00:00+00:00",
       "summary": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar&nbsp;&nbsp;Press Information Bureau"
+    },
+    {
+      "title": "HUMAIN M3: Saudi Arabia’s Arabic AI Model, Examined - vision2030.ai",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdHBqS3hSdlNWRWpNMC1SNjM1a0VCNjlqeUFGamxCektMTFU0eENlUC1ndm9QX1dHOThCc0tXZ1RYNFozQ1lKZlNoMjFIUXcwdko4OGhIZnktSjBTSUFLUy1rS2tyVDJpNTlaejRnNEVWclhFRHZDdzE0cVpXNzY0S24teEUwaExhUFVlVjBlRVY3YVk?oc=5",
+      "source": "vision2030.ai",
+      "published": "2026-09-27T07:00:00+00:00",
+      "summary": "HUMAIN M3: Saudi Arabia’s Arabic AI Model, Examined&nbsp;&nbsp;vision2030.ai"
     },
     {
       "title": "Timestral: Mistral 209M Forecasting Model, #1 on 3 Boards - explainx.ai",
@@ -134,13 +134,6 @@
       "source": "explainx.ai",
       "published": "2026-10-15T07:00:00+00:00",
       "summary": "Timestral: Mistral 209M Forecasting Model, #1 on 3 Boards&nbsp;&nbsp;explainx.ai"
-    },
-    {
-      "title": "X Square Robot Introduces WALL-OSS-1.0: Understand More, - GlobeNewswire",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNQjJreWVab3J3M09nQzdaM24yeUJaZVZFRXJPOGhUcGNRUWVNaWRQUmpIdF9td0I4THRsU3loa3ZHLXRjOFh3TzJEaEk1Tl9rTVloYVMwMXRVdjlxNm5vUkswUzV3a19Lbm9WYUZmbmFWeTJzbEw4SDFROXVUSnZmR0g2dGszejFybGNFYl9HWVVYZEhibWZzQzBQTXBEQ1d6bnRtTzJtSWxEOXZIdEFHNldSSk15a0UyTW5QeW1rTTlhWk9mQk5xT1dsdEdydWk2cW9iTmpxNW4tNzBTdzh3aTRyNHNMMG5sVUQ5OHZSNWFnS0ZtQXNpMmktWGRjdjF5ZW00dEdIc3ZMZkhsbURaVU83TzY?oc=5",
-      "source": "GlobeNewswire",
-      "published": "2026-11-23T08:00:00+00:00",
-      "summary": "X Square Robot Introduces WALL-OSS-1.0: Understand More,&nbsp;&nbsp;GlobeNewswire"
     },
     {
       "title": "Nuance Labs Raises $50M Series A to Build the Foundation Model for Human Conversation and Expression - Wowtale",
@@ -155,6 +148,13 @@
       "source": "Medium",
       "published": "2026-07-04T07:00:00+00:00",
       "summary": "TabFM and the Rise of Tabular Foundation Models&nbsp;&nbsp;Medium"
+    },
+    {
+      "title": "X Square Robot Introduces WALL-OSS-1.0: Understand More, - GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNQjJreWVab3J3M09nQzdaM24yeUJaZVZFRXJPOGhUcGNRUWVNaWRQUmpIdF9td0I4THRsU3loa3ZHLXRjOFh3TzJEaEk1Tl9rTVloYVMwMXRVdjlxNm5vUkswUzV3a19Lbm9WYUZmbmFWeTJzbEw4SDFROXVUSnZmR0g2dGszejFybGNFYl9HWVVYZEhibWZzQzBQTXBEQ1d6bnRtTzJtSWxEOXZIdEFHNldSSk15a0UyTW5QeW1rTTlhWk9mQk5xT1dsdEdydWk2cW9iTmpxNW4tNzBTdzh3aTRyNHNMMG5sVUQ5OHZSNWFnS0ZtQXNpMmktWGRjdjF5ZW00dEdIc3ZMZkhsbURaVU83TzY?oc=5",
+      "source": "GlobeNewswire",
+      "published": "2026-11-23T08:00:00+00:00",
+      "summary": "X Square Robot Introduces WALL-OSS-1.0: Understand More,&nbsp;&nbsp;GlobeNewswire"
     },
     {
       "title": "NVIDIA Just Released a Seriously Impressive AI Model for Robots—This Could Be the Big Catalyst - 24/7 Wall St.",
