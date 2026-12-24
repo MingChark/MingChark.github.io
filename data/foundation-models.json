@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T22:41:42.865618+00:00",
+  "generated": "2026-12-24T05:29:19.869168+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
@@ -80,13 +80,6 @@
       "summary": "Jais 3 Launches: 6 Arabic AI Models Span 375B Params [2026]&nbsp;&nbsp;shattered.io"
     },
     {
-      "title": "HOPPR Introduces New AI Model for Chest CT Exams - dicardiology.com",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUU8tWk5ZVHgxMGtuVUFMSmRQWkF3SGF1YUJGOU9LQzE2Vno0WHdvZG5Zel9wSE5vX3djTWFlZTVsRE1jRkRUZ0wzaVZlZ2I4MktkMGtiLURxd1lFLW1zNFdZWlhoZEc0WEVqaVRsMjFxenNnbmV1MUpQeUpuSlVDMDkzMllaOTV3?oc=5",
-      "source": "dicardiology.com",
-      "published": "2026-07-23T07:00:00+00:00",
-      "summary": "HOPPR Introduces New AI Model for Chest CT Exams&nbsp;&nbsp;dicardiology.com"
-    },
-    {
       "title": "Microsoft takes on AI rivals with three new foundational models - TechCrunch",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjVQNERwX2JBZ0ZzMHdZOTQ1LVJOQWN0TUJzT3JlbUU1eUI2NFRWSzZvRHJ2SXdZbFJwNzk5eWdGcDRIc2xMdTV0el9pVHEzMXhaUUswU2o3S1RQQkFObmRLeHZlcDNpME1YM0Y0SzJRZkNZV21la3YwRDdxbk9LV2NpWk85RXU2YUtUMV9oeHhPSk1GNGFHZHd1VmFjRDQ?oc=5",
       "source": "TechCrunch",
@@ -94,11 +87,18 @@
       "summary": "Microsoft takes on AI rivals with three new foundational models&nbsp;&nbsp;TechCrunch"
     },
     {
-      "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
-      "source": "Press Information Bureau",
-      "published": "2026-11-26T08:00:00+00:00",
-      "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
+      "title": "HOPPR Introduces New AI Model for Chest CT Exams - dicardiology.com",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUU8tWk5ZVHgxMGtuVUFMSmRQWkF3SGF1YUJGOU9LQzE2Vno0WHdvZG5Zel9wSE5vX3djTWFlZTVsRE1jRkRUZ0wzaVZlZ2I4MktkMGtiLURxd1lFLW1zNFdZWlhoZEc0WEVqaVRsMjFxenNnbmV1MUpQeUpuSlVDMDkzMllaOTV3?oc=5",
+      "source": "dicardiology.com",
+      "published": "2026-07-23T07:00:00+00:00",
+      "summary": "HOPPR Introduces New AI Model for Chest CT Exams&nbsp;&nbsp;dicardiology.com"
+    },
+    {
+      "title": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli - AI at Meta",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Rd2pOUU1CV2NoemxULUp1amQyRU02NkVBUmV1WnJfLVRHV0MyVFFPWl9fMTg3TUhhNFRibG4wbUU0Z2txeWc4MGRkYkdLLUJuMGVUWXh4ZnRJOERieDhNamhpVUxvZktJTENLdkFBVExVR2lmNV9z?oc=5",
+      "source": "AI at Meta",
+      "published": "2026-03-26T07:00:00+00:00",
+      "summary": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli&nbsp;&nbsp;AI at Meta"
     },
     {
       "title": "Timestral: Mistral's time-series foundation models - Mistral AI",
@@ -143,18 +143,11 @@
       "summary": "POLYT5: an encoder-decoder foundation chemical language model for generative polymer design&nbsp;&nbsp;Nature"
     },
     {
-      "title": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli - AI at Meta",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Rd2pOUU1CV2NoemxULUp1amQyRU02NkVBUmV1WnJfLVRHV0MyVFFPWl9fMTg3TUhhNFRibG4wbUU0Z2txeWc4MGRkYkdLLUJuMGVUWXh4ZnRJOERieDhNamhpVUxvZktJTENLdkFBVExVR2lmNV9z?oc=5",
-      "source": "AI at Meta",
-      "published": "2026-03-26T07:00:00+00:00",
-      "summary": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli&nbsp;&nbsp;AI at Meta"
-    },
-    {
-      "title": "Decipher-MR: a vision-language foundation model for 3D MRI representations - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DcnloMEdLYTFDNE53Zy1lVTdTS3djREk4a1BWYnNLVTBQNjJkVGlpVDgyUzJ6YmhmanF1WWVaZlBUdXFidVZTcHE0MlNfVlV4elZBZkxZcUo4ZFRFUWQ0?oc=5",
-      "source": "Nature",
-      "published": "2026-04-04T07:00:00+00:00",
-      "summary": "Decipher-MR: a vision-language foundation model for 3D MRI representations&nbsp;&nbsp;Nature"
+      "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
+      "source": "Press Information Bureau",
+      "published": "2026-11-26T08:00:00+00:00",
+      "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
     },
     {
       "title": "RLWRLD releases RLDX-1, a dexterity-first foundation model for robot hands - The Robot Report",
@@ -162,6 +155,13 @@
       "source": "The Robot Report",
       "published": "2026-05-11T07:00:00+00:00",
       "summary": "RLWRLD releases RLDX-1, a dexterity-first foundation model for robot hands&nbsp;&nbsp;The Robot Report"
+    },
+    {
+      "title": "Decipher-MR: a vision-language foundation model for 3D MRI representations - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DcnloMEdLYTFDNE53Zy1lVTdTS3djREk4a1BWYnNLVTBQNjJkVGlpVDgyUzJ6YmhmanF1WWVaZlBUdXFidVZTcHE0MlNfVlV4elZBZkxZcUo4ZFRFUWQ0?oc=5",
+      "source": "Nature",
+      "published": "2026-04-04T07:00:00+00:00",
+      "summary": "Decipher-MR: a vision-language foundation model for 3D MRI representations&nbsp;&nbsp;Nature"
     },
     {
       "title": "TabFM and the Rise of Tabular Foundation Models - Medium",
