@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T12:52:43.969342+00:00",
+  "generated": "2026-12-27T21:58:43.215354+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
       "title": "World Foundation Models: 10 Use Cases - AIMultiple",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DamlUTzNidFJuaFMxUnd3bGZDZjByXzQteUtFRl9WampYTDBUZGpwQ2JwVUtTcXI1ajRXMWF4dGZFcjVCbW15QVVYVWV1ZUFrV0VYQkh0ZTM?oc=5",
       "source": "AIMultiple",
-      "published": "2026-12-24T08:00:00+00:00",
+      "published": "1970-01-01T00:00:00+00:00",
       "summary": "World Foundation Models: 10 Use Cases&nbsp;&nbsp;AIMultiple"
     },
     {
@@ -31,11 +31,11 @@
       "summary": "A clinical multimodal vision language foundation model with fine-grain explainability&nbsp;&nbsp;Nature"
     },
     {
-      "title": "Timestral: Mistral's time-series foundation models - Mistral AI",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05ZVhoN0NkX3dmRnJrMGtrbDRQb1NlaVRETlkzZmVyLWFrT1JNWkFhWG4xYnlrQWQzbmh5RS1EU01nYV92ZUMxR1l3?oc=5",
+      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
       "source": "Mistral AI",
-      "published": "2026-10-15T07:00:00+00:00",
-      "summary": "Timestral: Mistral's time-series foundation models&nbsp;&nbsp;Mistral AI"
+      "published": "2026-12-03T14:28:28+00:00",
+      "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model&nbsp;&nbsp;Mistral AI"
     },
     {
       "title": "Neural Network Foundation Model Theta Debuts - App Developer Magazine",
@@ -50,13 +50,6 @@
       "source": "Google Research",
       "published": "2026-06-30T19:46:52+00:00",
       "summary": "Introducing TabFM: A zero-shot foundation model for tabular data&nbsp;&nbsp;Google Research"
-    },
-    {
-      "title": "Meta brings the foundation model approach behind modern AI to brain research - The Decoder",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRm1sWURIaFFFcjQ3SjdEWi1aSk9RbFNUYm1saFpVMW5WcF96Ukd6T2NTUHpkQzdWM2FUNDJYUVJndzhtREhLZmxpdGN0dGRmcGZIUWFXZ2VpenotS0kwZFVBQW1XekpBM1MtanVHU0xOZ3hGOFQwZUtsUXZGazBoZXZPLWs5RFNDZnkzcVNzU084ZERvWDl3WmpPcE14dU4xazVZ?oc=5",
-      "source": "The Decoder",
-      "published": "2026-12-10T08:00:00+00:00",
-      "summary": "Meta brings the foundation model approach behind modern AI to brain research&nbsp;&nbsp;The Decoder"
     },
     {
       "title": "Introducing Geospatial Foundation Models in ArcGIS - Esri",
@@ -115,11 +108,18 @@
       "summary": "Microsoft takes on AI rivals with three new foundational models&nbsp;&nbsp;TechCrunch"
     },
     {
-      "title": "An open vision-language model for diverse medical applications - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12S1R2MXpxNnpkQnEzUHVlcEtBNmxpdnNueFB6ck13Nmx4UkowTVpqMXVRb0VlZ0xLcW5LbEZkWGlSaTBOdV9pWkFFQTVrMnJJRU1mNzV3MDFtOERTREFZ?oc=5",
-      "source": "Nature",
-      "published": "2026-10-06T07:00:00+00:00",
-      "summary": "An open vision-language model for diverse medical applications&nbsp;&nbsp;Nature"
+      "title": "Mistral AI applies language model architecture to vehicle crash physics - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT05UUlBLZWV3YW81Uk9GNWRPZWZ1VDBzLVRRU2dCcVZ2OTBUa3Y2M2o3R1hVT1ZWdENnWFNjaUtrSEJ0YTd4ZHRadm9SYlNWbkFzUjZVZzlNYXRHZkt3NGd3ZEJEdUlsZ1J2R3AwaklQeVUwM0otcGlKVUFzTFBmRlktQU1yTGh1b2wzbDdiek9lMFBuMS1xamw5RXI?oc=5",
+      "source": "The Decoder",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "Mistral AI applies language model architecture to vehicle crash physics&nbsp;&nbsp;The Decoder"
+    },
+    {
+      "title": "Timestral: Mistral's time-series foundation models - Mistral AI",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05ZVhoN0NkX3dmRnJrMGtrbDRQb1NlaVRETlkzZmVyLWFrT1JNWkFhWG4xYnlrQWQzbmh5RS1EU01nYV92ZUMxR1l3?oc=5",
+      "source": "Mistral AI",
+      "published": "2026-10-15T07:00:00+00:00",
+      "summary": "Timestral: Mistral's time-series foundation models&nbsp;&nbsp;Mistral AI"
     },
     {
       "title": "End-to-end multimodal pathology foundation model with clinical dialogue - Nature",
@@ -141,13 +141,6 @@
       "source": "Nature",
       "published": "2026-03-03T08:00:00+00:00",
       "summary": "POLYT5: an encoder-decoder foundation chemical language model for generative polymer design&nbsp;&nbsp;Nature"
-    },
-    {
-      "title": "Mistral AI applies language model architecture to vehicle crash physics - The Decoder",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT05UUlBLZWV3YW81Uk9GNWRPZWZ1VDBzLVRRU2dCcVZ2OTBUa3Y2M2o3R1hVT1ZWdENnWFNjaUtrSEJ0YTd4ZHRadm9SYlNWbkFzUjZVZzlNYXRHZkt3NGd3ZEJEdUlsZ1J2R3AwaklQeVUwM0otcGlKVUFzTFBmRlktQU1yTGh1b2wzbDdiek9lMFBuMS1xamw5RXI?oc=5",
-      "source": "The Decoder",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "Mistral AI applies language model architecture to vehicle crash physics&nbsp;&nbsp;The Decoder"
     },
     {
       "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
@@ -176,6 +169,13 @@
       "source": "Medium",
       "published": "2026-07-04T07:00:00+00:00",
       "summary": "TabFM and the Rise of Tabular Foundation Models&nbsp;&nbsp;Medium"
+    },
+    {
+      "title": "Robot Foundation Models: A Complete Technical Survey - Medium",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRzNEV0tqYlI1NWhjcmJULVJYUGIwbWVWZVhmN2QxbzQxZTREZjBRZHhhNndGbnA1QV9UajV6OC1Gb3prX0I4R2dqN1oxZ3NkSHlFVnZmXzUyOXB5cnhCSldCX3RSZHhnemxwMVNWb05yV3RmZlJnakZWWXRZODR5MzNBeEtVdVNPWjlvci0xOUh0N2pfVk81MDdyZmY?oc=5",
+      "source": "Medium",
+      "published": "2026-08-17T07:00:00+00:00",
+      "summary": "Robot Foundation Models: A Complete Technical Survey&nbsp;&nbsp;Medium"
     }
   ]
 }
