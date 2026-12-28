@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T05:29:42.889169+00:00",
+  "generated": "2026-12-28T15:55:52.299151+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
@@ -17,13 +17,6 @@
       "summary": "Introducing the Third Generation of Apple’s Foundation Models&nbsp;&nbsp;Apple Machine Learning Research"
     },
     {
-      "title": "Japan’s Noetra releases first two government-backed AI language models for domestic non-commercial use - CASRAI",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUV81eGduLW8tVWlMU2ZMQm5tbVN3U1cwekhVV2JDeVhSNUk2dEtXeUI2OXlXRG9hcF9HVnN5elRDMjJ4R3B5SEVWMzU2ZUxqWWZPVFNYMWNTZFJMTnZfOUtsRV9kdHNNVjJXYWlHMEFGa1JkU2x0SU9fRTdwZlFWOEVCcmpDVjQtbmpIYkNWbzdGSXRlZ3VN?oc=5",
-      "source": "CASRAI",
-      "published": "2026-12-20T08:05:16+00:00",
-      "summary": "Japan’s Noetra releases first two government-backed AI language models for domestic non-commercial use&nbsp;&nbsp;CASRAI"
-    },
-    {
       "title": "A clinical multimodal vision language foundation model with fine-grain explainability - Nature",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NSkFyeDNuT2J1ME9SdzgyaURJNG5QQlEyVnRiaXpQZ1ZZVlVvVS1USnBrcm82VWp4TEkyamJldi1oS1BRZlBTdC1lV2ZlYlFJMkV3ZWN5VHFfWU9kT2ZZ?oc=5",
       "source": "Nature",
@@ -31,11 +24,11 @@
       "summary": "A clinical multimodal vision language foundation model with fine-grain explainability&nbsp;&nbsp;Nature"
     },
     {
-      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+      "title": "Timestral: Mistral's time-series foundation models - Mistral AI",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05ZVhoN0NkX3dmRnJrMGtrbDRQb1NlaVRETlkzZmVyLWFrT1JNWkFhWG4xYnlrQWQzbmh5RS1EU01nYV92ZUMxR1l3?oc=5",
       "source": "Mistral AI",
-      "published": "2026-12-03T14:28:28+00:00",
-      "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model&nbsp;&nbsp;Mistral AI"
+      "published": "2026-10-15T07:00:00+00:00",
+      "summary": "Timestral: Mistral's time-series foundation models&nbsp;&nbsp;Mistral AI"
     },
     {
       "title": "Neural Network Foundation Model Theta Debuts - App Developer Magazine",
@@ -115,11 +108,18 @@
       "summary": "Mistral AI applies language model architecture to vehicle crash physics&nbsp;&nbsp;The Decoder"
     },
     {
-      "title": "Timestral: Mistral's time-series foundation models - Mistral AI",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05ZVhoN0NkX3dmRnJrMGtrbDRQb1NlaVRETlkzZmVyLWFrT1JNWkFhWG4xYnlrQWQzbmh5RS1EU01nYV92ZUMxR1l3?oc=5",
+      "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
+      "source": "Press Information Bureau",
+      "published": "2026-11-26T08:00:00+00:00",
+      "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
+    },
+    {
+      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
       "source": "Mistral AI",
-      "published": "2026-10-15T07:00:00+00:00",
-      "summary": "Timestral: Mistral's time-series foundation models&nbsp;&nbsp;Mistral AI"
+      "published": "2026-12-03T14:28:28+00:00",
+      "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model&nbsp;&nbsp;Mistral AI"
     },
     {
       "title": "End-to-end multimodal pathology foundation model with clinical dialogue - Nature",
@@ -143,13 +143,6 @@
       "summary": "POLYT5: an encoder-decoder foundation chemical language model for generative polymer design&nbsp;&nbsp;Nature"
     },
     {
-      "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
-      "source": "Press Information Bureau",
-      "published": "2026-11-26T08:00:00+00:00",
-      "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
-    },
-    {
       "title": "Decipher-MR: a vision-language foundation model for 3D MRI representations - Nature",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DcnloMEdLYTFDNE53Zy1lVTdTS3djREk4a1BWYnNLVTBQNjJkVGlpVDgyUzJ6YmhmanF1WWVaZlBUdXFidVZTcHE0MlNfVlV4elZBZkxZcUo4ZFRFUWQ0?oc=5",
       "source": "Nature",
@@ -169,6 +162,13 @@
       "source": "Medium",
       "published": "2026-07-04T07:00:00+00:00",
       "summary": "TabFM and the Rise of Tabular Foundation Models&nbsp;&nbsp;Medium"
+    },
+    {
+      "title": "Predactiv Introduces the People Model, One of the First AI Foundation Models Built for People, Not Text - PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdEpna0NLVUhWN2hIeVhqMXhWWV94Tzd6VjBFNklKOGtRMTBkdVkxWkJMVHMwd05rZ0JaeFMwQ09sTmtiSEM3WmEydmVscVMxOFZkZHBqdkxhNlBzdFBucUQwYTVRRlBKbTJRcGxSeHNrRTVERUdRc1g2SHA4SUZTUkN1bUpFMDZ4bGdrWFVEczgzQ0Nvbm1KTUJsNFpKa1VnSDY1Q3Z4bzM1V19DR2s0Zm9VbHF1OE1fUlFYY2JBbENUd0Q1eUZaX0dKT3QwZ2djd0NTcnMyTHNtVGhDRy1wakdOODFwU0ZvSFdpSGVB?oc=5",
+      "source": "PR Newswire",
+      "published": "2026-09-30T07:00:00+00:00",
+      "summary": "Predactiv Introduces the People Model, One of the First AI Foundation Models Built for People, Not Text&nbsp;&nbsp;PR Newswire"
     },
     {
       "title": "Robot Foundation Models: A Complete Technical Survey - Medium",
