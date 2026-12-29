@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T14:44:52.042615+00:00",
+  "generated": "2026-12-29T23:15:47.508478+00:00",
   "query": "AI hardware OR AI chips OR GPU accelerator (Nvidia OR AMD OR TPU)",
   "articles": [
     {
@@ -10,13 +10,6 @@
       "summary": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?&nbsp;&nbsp;The Motley Fool"
     },
     {
-      "title": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so - Invezz",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSVVsdHlVVGw1V1JQQ3lOWGxxZWpJN3AtLXhNbmJ6YjZHOW04dTVaOGpOUG1aQXdweVFyLXFXVDhGQ1Blb0dZS0h6ZFFwWFBva3pQNko3SHNEYUNzOHBuS1VxSW9hSFhtRjVtMDdrdmgyemZrTm82ZFNudW9Ub19WckFHTGNGZUZDSHB5eFVkY2VCdTZKdEwzTXVpQ1RhOVQ1bENpMHRUOUNtRERCcVNzNGkyTQ?oc=5",
-      "source": "Invezz",
-      "published": "2026-12-29T12:50:09+00:00",
-      "summary": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so&nbsp;&nbsp;Invezz"
-    },
-    {
       "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs - Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNMm5KRHdNUUJRRFc4N3ZUSnVOLTgtczd6Z3dHYklFVUptYy14WTFfVW5sc3dNNzRzZEI1RlBiYlRTWUgxa041VklaZDhjY2pGTVhCNTBfSm5zQ0FhM01KZDcyM25UWWtGYkdkaHp3NU9ES3o1MFl0MkxSTWV2dExlX2E4ODJFUzM5eEZQU3otVTVHWXRxTkdPalpxN3dLMFJtTVJWeG5ObjctV1ExeUp4WlNzdUxvVERPSDhtWmRoeDJ5c29tLS1NZkV6bFZQMjY1M1hMcXl0b3V5LXp6ZExleWdWdHN5cXhQUThTRGk5QmdrdWZmTXJPMFlfR0pKc3EtWWxsR2ZLVWlmTjZEVThyVUphNEZodTJIcEFRUEFnS0xoVV96ckJEZUVKTVBnek1zamJ2TEZkdU5kZTRMQUNjcTQwVkw3UnVRdnExc3lEVUx4UENGenBMN1piWTVZdUF0NVh3?oc=5",
       "source": "Tom's Hardware",
@@ -24,11 +17,18 @@
       "summary": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs&nbsp;&nbsp;Tom's Hardware"
     },
     {
-      "title": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI - Analytics India Magazine",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRVpqTTNOaTBTZktRUjlFNk9JZVJYMWk1SVQzVjNHdEdVcXA2STdQM3FqaUxXTWZhSGdUVmZyN0NfTEowLURURnhxVVlMbmVsdm1TbjJHTUxMUEVDbjkzRHNVOWFHVkxjTk8zRzc4OHJlRXVaZ0JVRlF3dlllMkFXc1UzcHBaX2d3c0kwWGluVDRaMEsyZFNxSg?oc=5",
-      "source": "Analytics India Magazine",
-      "published": "2026-12-29T11:43:28+00:00",
-      "summary": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI&nbsp;&nbsp;Analytics India Magazine"
+      "title": "Intel D270: 2M Chips, $20B Reported, 0 Firm Orders - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOejhyOUlBcGZZekotczdLNU1PempFYkpYVk5XRzNsSFZWU3QwbVU2RjRpM2lhR2JScUozdnNZVl8tQVUyZ04tck1wcWZWbzVkUTFvWnM0M0ZMMDR2UnZrTnNrejI3YkpQc1VmNGNSX1VWOU1ERlRFWHhHUHFaWTFmUFI1Mm9vTFJMVXh2bE9jdjA2SlJvYnJMT3RianF1TVZ6MUIw?oc=5",
+      "source": "shattered.io",
+      "published": "2026-12-28T00:33:52+00:00",
+      "summary": "Intel D270: 2M Chips, $20B Reported, 0 Firm Orders&nbsp;&nbsp;shattered.io"
+    },
+    {
+      "title": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so - Invezz",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYk1BVFphX3A5azRlTHlDYlRvZl9TTGRMckFKcE0tY25ja1cwTTNLWkE3SzFSYTh2XzU4YS0wVFdZQ2RDbHVaLTBQN2hxWndEYmFIdjdacDcxR1BjYnpKVE5nTjhrSHpMSlZQQy1LZFNxTjA0M1B0WEFsOGFkTlMweFZEeTNSOWZ3QkItNzlQZnBpcXc4U2FfWUw3dGV0YVhHOG5ZRXRXWGRPMHc?oc=5",
+      "source": "Invezz",
+      "published": "2026-12-29T12:07:15+00:00",
+      "summary": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so&nbsp;&nbsp;Invezz"
     },
     {
       "title": "Nvidia AI Chips Use 6-9% of Global EUV Capacity in 2026 - AI Weekly",
@@ -38,11 +38,11 @@
       "summary": "Nvidia AI Chips Use 6-9% of Global EUV Capacity in 2026&nbsp;&nbsp;AI Weekly"
     },
     {
-      "title": "Tencent Moves to Lock In Enflame AI Chips Through 2028 as NVIDIA Supply Tightens - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01M1B3R1RhYm1yZENOT3ZNQktxbWJDQm91MUtYT2RwVmRkQllMMVQ4MkNTSlVkbDJUaXdmamdlTVdteFhHVkZmTUNZclMxT3RfYkh5Uldldm9iQ3hhQ2YyRnA3ckRnMHZnRl9JcF9CbDFocDBoMmc?oc=5",
+      "title": "Moore Threads Unveils 96GB S180 GPU, Pitched Against Nvidia's RTX 5080 - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aRU0xSGZRNmp1LWZLckJVX0tDQmItNHRoSnZWMlJFZ3dwTGtfTm9ZcnJHQ0dfalM1TlEyMWNmanpiU2UtYUxXcVJqdWRrLTdOY2Y2Q3ZVY0RteW5GRDV0Xy11UWhDeFNIT0xUVnhTa04wUjgzdEE?oc=5",
       "source": "BigGo Finance",
-      "published": "2026-12-28T23:55:00+00:00",
-      "summary": "Tencent Moves to Lock In Enflame AI Chips Through 2028 as NVIDIA Supply Tightens&nbsp;&nbsp;BigGo Finance"
+      "published": "2026-12-29T20:25:00+00:00",
+      "summary": "Moore Threads Unveils 96GB S180 GPU, Pitched Against Nvidia's RTX 5080&nbsp;&nbsp;BigGo Finance"
     },
     {
       "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance - Nikkei Asia",
@@ -52,32 +52,25 @@
       "summary": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance&nbsp;&nbsp;Nikkei Asia"
     },
     {
+      "title": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI - Analytics India Magazine",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRVpqTTNOaTBTZktRUjlFNk9JZVJYMWk1SVQzVjNHdEdVcXA2STdQM3FqaUxXTWZhSGdUVmZyN0NfTEowLURURnhxVVlMbmVsdm1TbjJHTUxMUEVDbjkzRHNVOWFHVkxjTk8zRzc4OHJlRXVaZ0JVRlF3dlllMkFXc1UzcHBaX2d3c0kwWGluVDRaMEsyZFNxSg?oc=5",
+      "source": "Analytics India Magazine",
+      "published": "2026-12-29T11:43:28+00:00",
+      "summary": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI&nbsp;&nbsp;Analytics India Magazine"
+    },
+    {
+      "title": "Moore Threads Unveils MTT S6000 and 256-GPU C256; NVIDIA GB300 Training Claim Lacks Test Details - Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDBUNVVGZTBOS19FazdKX2hTRDl6dEdiRk53V2NpSFFsNGg4R05EbkNHY21zZkx3OVEzTDk3WlE3VmlKS3JKby1Jb1hxSllGNElxVnBfck02RWNTRzBWczNmbFd5OThXN3c0dFVwVkktUHpUMDQ4NmJRTWlVN2RZS3dfRnVUVkpISVZhZ2ZNbVJzM0NFSGhFeHh6MExMZ1VBSVNySHBVNk5vYlBCZmtIU2lVV1VocnltTmxBTnVHUmZjUGVrVUhqTVF3TDI3UQ?oc=5",
+      "source": "Windows Forum",
+      "published": "2026-12-29T14:22:04+00:00",
+      "summary": "Moore Threads Unveils MTT S6000 and 256-GPU C256; NVIDIA GB300 Training Claim Lacks Test Details&nbsp;&nbsp;Windows Forum"
+    },
+    {
       "title": "AMD's New AI GPU Could Finally Challenge Nvidia's Market Dominance - NoobFeed",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VUF3VnZ3dzZ1TVpWeW1KV2lkTl9rZm5fcWpINDdQWk53MHoyTTFaS1llX0RXWWo5a1N1Y2ZHODRvOWc4WU5PWkxoYmpDakdibGpOSEE5QnhSaE5WMExIOHpuVFVSdTFpQWc?oc=5",
       "source": "NoobFeed",
       "published": "2026-12-26T23:20:44+00:00",
       "summary": "AMD's New AI GPU Could Finally Challenge Nvidia's Market Dominance&nbsp;&nbsp;NoobFeed"
-    },
-    {
-      "title": "Nvidia Now Uses 6-9% of World EUV Capacity, Up From 1% - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZi1nUDlLNjRBUV9DTmVaTUhRdjhiMkoxb3NEMld5alFXaFN5MXZSY0pfenUwRmJ4VlE4aWxTLVR3aml4ajRaTjh6SF9td3I2OXFXck8xblh0MkNpTVFBX3ptU19YOEFJNjF2NWZsSWhab2IzMzZvdWNDa0VYdm5zc0lKSjdDWXA2Tnloa2ZGTGdQOVRUcDE5Sg?oc=5",
-      "source": "shattered.io",
-      "published": "2026-12-28T06:23:53+00:00",
-      "summary": "Nvidia Now Uses 6-9% of World EUV Capacity, Up From 1%&nbsp;&nbsp;shattered.io"
-    },
-    {
-      "title": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaFBrZGZFNGtEd1QwVWVEOVc0dkFtVG1LWDZfNEh1Y19VQXFZeXdDTHBlcVNNdkhKbkNqU2E4YVM0ODlUZkExMC1CZ2FlZm5OZ0F4dHFxOTZyLVR4VndqaEgyVUZPdUhNTmVEV25WV1k2VXk0SUhZZjJKZXBEMWhGU045ZlFCSW5tY1FRaV94R01GNTE2U1F4WkhJckJXQzdVemhWbWJrdDJlWDRxaTBKTWwxbDB5N21CQ3FfTGFGaWEtdl9JV1BubDJZY3ljUE40TkE2NUZOQmN2RU5FeENHSzkxTEc4MVJBQ19HVUNkVXZpMU44?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "2026-12-28T17:53:00+00:00",
-      "summary": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide&nbsp;&nbsp;24/7 Wall St."
-    },
-    {
-      "title": "Broadcom says custom AI chips are gaining share from GPUs, while Nvidia remains the dominant accelerator supplier. - Pluang",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa3BqSi1tMUpONm04TFY5cG5fNkl4WmFZSWhrd2Y1b3ZUcVRUTkZ6RWFpWFgyU0tlMlkzaHc1dWpXOUgwVHFnMVdxUUNqSU1xQlNJcDAyUTIzT3plU0wyblVxWmJFbWpBZ2tZSGQ1REJtanJJcHd6X016TUsyM2pCd2NSQlBfcFl3R2FzOQ?oc=5",
-      "source": "Pluang",
-      "published": "2026-12-29T10:04:26+00:00",
-      "summary": "Broadcom says custom AI chips are gaining share from GPUs, while Nvidia remains the dominant accelerator supplier.&nbsp;&nbsp;Pluang"
     },
     {
       "title": "How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents | NVIDIA Technical Blog - NVIDIA Developer",
@@ -87,32 +80,32 @@
       "summary": "How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents | NVIDIA Technical Blog&nbsp;&nbsp;NVIDIA Developer"
     },
     {
-      "title": "Intel could land $22 billion in AI chip sales as Nvidia retreats from China - TechSpot",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdTZ3eHlJQUtJOWxTbzdEaEJjYkwxMmZiNGVaLVgxanVxdXF2aGlpdDNtUV80eXluU3Q4dWJUeERlUE11cTFhR0YycEVqTnlJZ1NHUUFIVllQN1NTdkV3V3VEcXRYMTFQMXQ0ZmZ6MjNvdmxzZ1VFYzBzRGVIbHVva0VnNVo0MzZoYUZV?oc=5",
-      "source": "TechSpot",
-      "published": "2026-12-23T12:28:00+00:00",
-      "summary": "Intel could land $22 billion in AI chip sales as Nvidia retreats from China&nbsp;&nbsp;TechSpot"
-    },
-    {
-      "title": "Old NVIDIA Tesla accelerators for $100–$384 were compared in artificial intelligence tasks. - GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPa2p2NlEweG9uclF0RTBYMHllNDRXNlMtM09xaWZUMjhOTDRoY0F0M1JQXzRJaU1DMjd3MEt6NXJBWkJhRlFLRGV6czZNUWtnMWVaVC1yNTFxVDJqNWs2SkdZZGE0TndwWmRlbDZ4XzUyNm9qMC1USnNfaEdYc1ZyZFdqXzJuMXp5eWt6YlVCZll0S2lXdHpwR2pWODNmb3FLakgxTDBOTEFJRGZRY19rV0lqUDRIRVdEeVBpUmd1OUw1MkZael9kb3ln?oc=5",
-      "source": "GameGPU",
-      "published": "2026-12-28T14:38:13+00:00",
-      "summary": "Old NVIDIA Tesla accelerators for $100–$384 were compared in artificial intelligence tasks.&nbsp;&nbsp;GameGPU"
-    },
-    {
-      "title": "Nvidia Rallies 12%, but Huawei Targets 2M China AI Chips - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYlFnWWNaMTJpMGFxZ1V2MnVWZHFjTkJLOFVocnRNTHdwRDM2YVR0SmpzbVJJeEt0Y1N0YUE1b2ZfdWJxaE5GRVRNQzk2Q0s0dTluUG5rS0ItWUtxelZPR3pvbmZxSkFWNHgwdFBxTXVIUnNESENqRnRBbU5YSkppUzFBRGl2akcySnI5ZF8xOEdLTGRWOFlxYXVWWQ?oc=5",
-      "source": "Benzinga",
-      "published": "2026-12-18T14:17:19+00:00",
-      "summary": "Nvidia Rallies 12%, but Huawei Targets 2M China AI Chips&nbsp;&nbsp;Benzinga"
-    },
-    {
       "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators - Google for Developers Blog",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXRvelhhaUhrZkVweUI0VDdIZHZOMXk4SVdwaXp6Z21TZXIxU3B2TVNIb1VybXNpaGdoQm1qTVhqU2pablJ1Zm00eDhZeVcySmhpNHFnbW53R25jMkN1WFJ5OXJ3R3JuN3JMdTRWY1NiZ0tTU0d1WEhicEtzbDZQRmI3MEZ1SmVWbUx0TUhtQVVUTG9HY2lSOA?oc=5",
       "source": "Google for Developers Blog",
       "published": "2026-12-17T08:00:00+00:00",
       "summary": "Run Gemma 4 faster on desktop with new LiteRT accelerators&nbsp;&nbsp;Google for Developers Blog"
+    },
+    {
+      "title": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1FSX29BS245c0tjZVR6UElrbURFbWVORGlEelFZYTFGUkFPRWdjSFJhcjF2YVNTRjdTa2NYX3lmdlUzUENNWG0yZFBFRFB5cGFlaVV3QkxCTm1Gdmh4d2ZWNFhINFVCTU1JYW9PUFpNYWpMMzFNSjA4bGxMdVZ4RDFweThsaHh4S2tpV29PUVRyWmVhb1pVWVBQRXE4SHFFX0Vkbno2allVRC1kU19PVUttUnFZeDRfOW5EXw?oc=5",
+      "source": "SiliconANGLE",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform&nbsp;&nbsp;SiliconANGLE"
+    },
+    {
+      "title": "Nvidia Now Uses 6-9% of World EUV Capacity, Up From 1% - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZi1nUDlLNjRBUV9DTmVaTUhRdjhiMkoxb3NEMld5alFXaFN5MXZSY0pfenUwRmJ4VlE4aWxTLVR3aml4ajRaTjh6SF9td3I2OXFXck8xblh0MkNpTVFBX3ptU19YOEFJNjF2NWZsSWhab2IzMzZvdWNDa0VYdm5zc0lKSjdDWXA2Tnloa2ZGTGdQOVRUcDE5Sg?oc=5",
+      "source": "shattered.io",
+      "published": "2026-12-28T06:23:53+00:00",
+      "summary": "Nvidia Now Uses 6-9% of World EUV Capacity, Up From 1%&nbsp;&nbsp;shattered.io"
+    },
+    {
+      "title": "Tencent Moves to Lock In Enflame AI Chips Through 2028 as NVIDIA Supply Tightens - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01M1B3R1RhYm1yZENOT3ZNQktxbWJDQm91MUtYT2RwVmRkQllMMVQ4MkNTSlVkbDJUaXdmamdlTVdteFhHVkZmTUNZclMxT3RfYkh5Uldldm9iQ3hhQ2YyRnA3ckRnMHZnRl9JcF9CbDFocDBoMmc?oc=5",
+      "source": "BigGo Finance",
+      "published": "2026-12-28T23:55:00+00:00",
+      "summary": "Tencent Moves to Lock In Enflame AI Chips Through 2028 as NVIDIA Supply Tightens&nbsp;&nbsp;BigGo Finance"
     },
     {
       "title": "Custom AI Chips to Outship GPUs in 2027: 25M Units - shattered.io",
@@ -136,18 +129,32 @@
       "summary": "TPU vs GPU in 2026: 288 GB, 432 GB, 0 Official Prices&nbsp;&nbsp;shattered.io"
     },
     {
-      "title": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform - SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1FSX29BS245c0tjZVR6UElrbURFbWVORGlEelFZYTFGUkFPRWdjSFJhcjF2YVNTRjdTa2NYX3lmdlUzUENNWG0yZFBFRFB5cGFlaVV3QkxCTm1Gdmh4d2ZWNFhINFVCTU1JYW9PUFpNYWpMMzFNSjA4bGxMdVZ4RDFweThsaHh4S2tpV29PUVRyWmVhb1pVWVBQRXE4SHFFX0Vkbno2allVRC1kU19PVUttUnFZeDRfOW5EXw?oc=5",
-      "source": "SiliconANGLE",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform&nbsp;&nbsp;SiliconANGLE"
-    },
-    {
       "title": "GPU vs TPU vs NPU: 4 AI Chip Camps Compared [2026] - shattered.io",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWbTc2bzFtMG5pelZtOUdyVUJDM01kNm9naG1VdjlwSW1FNl9KYTNUcHpuRGZ0QTF0NzdieU1Hc25nM0w1YThIdVVZQmszTGwtLU5ZbFJkOWdrTGg5ckpyaVc2T3A2LUt1ajVMalQ2Ni1FaDhvZmc?oc=5",
       "source": "shattered.io",
       "published": "2026-11-26T08:00:00+00:00",
       "summary": "GPU vs TPU vs NPU: 4 AI Chip Camps Compared [2026]&nbsp;&nbsp;shattered.io"
+    },
+    {
+      "title": "Minisforum teases eight-GPU AI server setup in a 10-inch rack - Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNzdRamx2WE8zcjFEb3lkYWJHVERodGFOZnFOWlc2S25ISlhwRkRhblRfeTRNT0oyY0FqNG1RR1ozdnhTYW9qWGhTbndjS0w0ZE9KejBzZi1PVXRnU2dYcnZ3UV9XbU5JcjdiSW12NmQ2N2lPZGxKRkk4TW5rLWxTekJHNGVzUE1iWEFESWRuTldoTUZvNnd4aEJ4SW9rM19KRk5rT1k3Zjk0Zw?oc=5",
+      "source": "Notebookcheck",
+      "published": "2026-12-26T23:41:00+00:00",
+      "summary": "Minisforum teases eight-GPU AI server setup in a 10-inch rack&nbsp;&nbsp;Notebookcheck"
+    },
+    {
+      "title": "Intel could land $22 billion in AI chip sales as Nvidia retreats from China - TechSpot",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdTZ3eHlJQUtJOWxTbzdEaEJjYkwxMmZiNGVaLVgxanVxdXF2aGlpdDNtUV80eXluU3Q4dWJUeERlUE11cTFhR0YycEVqTnlJZ1NHUUFIVllQN1NTdkV3V3VEcXRYMTFQMXQ0ZmZ6MjNvdmxzZ1VFYzBzRGVIbHVva0VnNVo0MzZoYUZV?oc=5",
+      "source": "TechSpot",
+      "published": "2026-12-23T12:28:00+00:00",
+      "summary": "Intel could land $22 billion in AI chip sales as Nvidia retreats from China&nbsp;&nbsp;TechSpot"
+    },
+    {
+      "title": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaFBrZGZFNGtEd1QwVWVEOVc0dkFtVG1LWDZfNEh1Y19VQXFZeXdDTHBlcVNNdkhKbkNqU2E4YVM0ODlUZkExMC1CZ2FlZm5OZ0F4dHFxOTZyLVR4VndqaEgyVUZPdUhNTmVEV25WV1k2VXk0SUhZZjJKZXBEMWhGU045ZlFCSW5tY1FRaV94R01GNTE2U1F4WkhJckJXQzdVemhWbWJrdDJlWDRxaTBKTWwxbDB5N21CQ3FfTGFGaWEtdl9JV1BubDJZY3ljUE40TkE2NUZOQmN2RU5FeENHSzkxTEc4MVJBQ19HVUNkVXZpMU44?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "2026-12-28T17:53:00+00:00",
+      "summary": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide&nbsp;&nbsp;24/7 Wall St."
     },
     {
       "title": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory | NVIDIA Technical Blog - NVIDIA Developer",
@@ -157,25 +164,18 @@
       "summary": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory | NVIDIA Technical Blog&nbsp;&nbsp;NVIDIA Developer"
     },
     {
+      "title": "Broadcom says custom AI chips are gaining share from GPUs, while Nvidia remains the dominant accelerator supplier. - Pluang",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa3BqSi1tMUpONm04TFY5cG5fNkl4WmFZSWhrd2Y1b3ZUcVRUTkZ6RWFpWFgyU0tlMlkzaHc1dWpXOUgwVHFnMVdxUUNqSU1xQlNJcDAyUTIzT3plU0wyblVxWmJFbWpBZ2tZSGQ1REJtanJJcHd6X016TUsyM2pCd2NSQlBfcFl3R2FzOQ?oc=5",
+      "source": "Pluang",
+      "published": "2026-12-29T10:04:26+00:00",
+      "summary": "Broadcom says custom AI chips are gaining share from GPUs, while Nvidia remains the dominant accelerator supplier.&nbsp;&nbsp;Pluang"
+    },
+    {
       "title": "Microsoft challenges Nvidia with new Maia 300 AI chip promising 40% greater efficiency - Ynetnews",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TaW9GR0FyMklyc3piSVNLNDRRcEZ5M09yaXpaR3EzV05aUlZoRXEzQ2Q2X3I1bTBDZUg1NDJtaFE5RkNScl9XMG40cHFGRWZaakVJX3ozZzRZV3YzQ0R2MGR0b3FmZUw3bl9veA?oc=5",
       "source": "Ynetnews",
       "published": "2026-12-10T08:00:00+00:00",
       "summary": "Microsoft challenges Nvidia with new Maia 300 AI chip promising 40% greater efficiency&nbsp;&nbsp;Ynetnews"
-    },
-    {
-      "title": "Nvidia (NVDA) Has Lost Its China AI Accelerator Market - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXBrdnEtYnZLWk95RmJjZlRTeFR2ZjZDaGM5dDR4VW9KNWdDZjRjTmJidlY0eWExNVJVYUZ2NGJlNlo3NXZYMzFTZkhYeUU4ZC1RSGUzMXhLYkdkRUZXMEt5bVJRY1E0LW52Z0QzaWFYRTE3bDh1SVBMWnRNZUs0dndHVXBXdmZkYjBoRWFsX0p6RG8?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-10-25T07:00:00+00:00",
-      "summary": "Nvidia (NVDA) Has Lost Its China AI Accelerator Market&nbsp;&nbsp;Yahoo Finance"
-    },
-    {
-      "title": "Intel to Price Crescent Island D270 AI Accelerator at $8000–$11000 with 160GB of Memory - GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVDlBM0VxWkpXbUVYSFo3ajVvbldxMl8xVDZQMmFFN3lnNDBuTjJqUmtmLWc2dXY1blZnTFJDZnVHNWJPMkkxZFAxaXJPcUlXMmttclpybkl2eHVnbS1HR0ZsM3RMb3Y2QllsZkNUanRJbWlIVnQ3a0RzU01BS21lY2t0NVVET0tVMXZqNGxnd2RkTnVNUWFiSzJtNFI4QXA4cklfRGVRQmR6TUtJS2pEYVVibXgzWTlWQ1BR?oc=5",
-      "source": "GameGPU",
-      "published": "2026-12-27T19:21:18+00:00",
-      "summary": "Intel to Price Crescent Island D270 AI Accelerator at $8000–$11000 with 160GB of Memory&nbsp;&nbsp;GameGPU"
     }
   ]
 }
