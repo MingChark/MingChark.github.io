@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T23:15:47.508478+00:00",
+  "generated": "2026-12-30T05:38:18.490013+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
@@ -73,13 +73,6 @@
       "summary": "Introducing Antares: Highly Efficient Open Weight AI Models for Vulnerability Localization&nbsp;&nbsp;Cisco Blogs"
     },
     {
-      "title": "Theta: First Foundation Model of Neural Networks - Emergent",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXVG5IdTBraS1iTGRzdmNUQ2RpVUVsT2U4bGJ0dEp1NDRsVmhDOEtOczdkTjI4TkFQNnhnblNrRG5XVUhvc283YUYxTHU0cXVacWhBWVRMbWNueDhWQ3FyX3AyT2RCOFpqRTUwLW5maGkxbjR2TW5nLQ?oc=5",
-      "source": "Emergent",
-      "published": "2026-12-09T08:00:00+00:00",
-      "summary": "Theta: First Foundation Model of Neural Networks&nbsp;&nbsp;Emergent"
-    },
-    {
       "title": "HOPPR Introduces New AI Model for Chest CT Exams - dicardiology.com",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUU8tWk5ZVHgxMGtuVUFMSmRQWkF3SGF1YUJGOU9LQzE2Vno0WHdvZG5Zel9wSE5vX3djTWFlZTVsRE1jRkRUZ0wzaVZlZ2I4MktkMGtiLURxd1lFLW1zNFdZWlhoZEc0WEVqaVRsMjFxenNnbmV1MUpQeUpuSlVDMDkzMllaOTV3?oc=5",
       "source": "dicardiology.com",
@@ -92,6 +85,13 @@
       "source": "shattered.io",
       "published": "2026-10-15T07:00:00+00:00",
       "summary": "Jais 3 Launches: 6 Arabic AI Models Span 375B Params [2026]&nbsp;&nbsp;shattered.io"
+    },
+    {
+      "title": "Amazon is back in the LLM race with open-weights Ergo - The Register",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaXcza3QwZmYxUEQ5MEY4RU5RWHc3YWNGY3k3QkxPbTIzcFRSX0JrX0hKdUVYYWtHbUIxOUpVc3lnNC1Jd1R6MUNGc3lsSk1HM3MxVmdmSU5CMzVhZ0FNNTUyQW80by1uWklhUXA3TlhwM2hnRmlMckRaeWlJZk4ySm9zempDRnM5bWlkanFLaHJwd3N5czd2Tk1KUi1ZNFc4eG5NaFh3QVJYSTdVTWx3?oc=5",
+      "source": "The Register",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "Amazon is back in the LLM race with open-weights Ergo&nbsp;&nbsp;The Register"
     },
     {
       "title": "Microsoft takes on AI rivals with three new foundational models - TechCrunch",
@@ -150,6 +150,13 @@
       "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
     },
     {
+      "title": "Theta: First Foundation Model of Neural Networks - Emergent",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXVG5IdTBraS1iTGRzdmNUQ2RpVUVsT2U4bGJ0dEp1NDRsVmhDOEtOczdkTjI4TkFQNnhnblNrRG5XVUhvc283YUYxTHU0cXVacWhBWVRMbWNueDhWQ3FyX3AyT2RCOFpqRTUwLW5maGkxbjR2TW5nLQ?oc=5",
+      "source": "Emergent",
+      "published": "2026-12-09T08:00:00+00:00",
+      "summary": "Theta: First Foundation Model of Neural Networks&nbsp;&nbsp;Emergent"
+    },
+    {
       "title": "Decipher-MR: a vision-language foundation model for 3D MRI representations - Nature",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DcnloMEdLYTFDNE53Zy1lVTdTS3djREk4a1BWYnNLVTBQNjJkVGlpVDgyUzJ6YmhmanF1WWVaZlBUdXFidVZTcHE0MlNfVlV4elZBZkxZcUo4ZFRFUWQ0?oc=5",
       "source": "Nature",
@@ -169,13 +176,6 @@
       "source": "The Robot Report",
       "published": "2026-05-11T07:00:00+00:00",
       "summary": "RLWRLD releases RLDX-1, a dexterity-first foundation model for robot hands&nbsp;&nbsp;The Robot Report"
-    },
-    {
-      "title": "TabFM and the Rise of Tabular Foundation Models - Medium",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeU9KMEhILXk0OFptSkdoMWZFWFpNUlZ2eXFQOVQ1UjdoMjQ1LXRCU29oQjdkU0FiNlZZNlhuNzRNTTVBMzE3eVRWMWJ6Z2lDRi1oWEZueklxbm5pWkpuc0sxYVozeEpsVGhOX2lXWGMxZlBLZzFUdVBkeUIyTnRmd1hMSU1RNy1icTBNLWZWeVZFaUtUVVAw?oc=5",
-      "source": "Medium",
-      "published": "2026-07-04T07:00:00+00:00",
-      "summary": "TabFM and the Rise of Tabular Foundation Models&nbsp;&nbsp;Medium"
     }
   ]
 }
