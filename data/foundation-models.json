@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T23:48:08.400327+00:00",
+  "generated": "2026-12-31T05:39:29.447018+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
@@ -10,18 +10,18 @@
       "summary": "Xiaomi Upgrades Robot Foundation Model, 200 Open Tasks Ready Out of the Box, Full Open-Source Release Coming Soon&nbsp;&nbsp;BigGo Finance"
     },
     {
-      "title": "World Foundation Models: 10 Use Cases - AIMultiple",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DamlUTzNidFJuaFMxUnd3bGZDZjByXzQteUtFRl9WampYTDBUZGpwQ2JwVUtTcXI1ajRXMWF4dGZFcjVCbW15QVVYVWV1ZUFrV0VYQkh0ZTM?oc=5",
-      "source": "AIMultiple",
-      "published": "2026-12-24T08:00:00+00:00",
-      "summary": "World Foundation Models: 10 Use Cases&nbsp;&nbsp;AIMultiple"
-    },
-    {
       "title": "Introducing the Third Generation of Apple’s Foundation Models - Apple Machine Learning Research",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWFwVWV1S21nVERzdE5Zb2Q4UldqWkFFRjBBQ3cxWXRoSUtPcXc5N25VQU45N3Fma09fSGpKd2E5QUNwOXFjZFd0MEdVOUZiZU4telJOTzA5TWp3dmdSbDk2MllkZW1MS3pHbUZPbDIxUlNMVjBnZVpKaFhoM2J0NXF2Q1lfY2NBMHdzTnpBc3BBdHVKR19oaUxrdU9kX1k?oc=5",
       "source": "Apple Machine Learning Research",
       "published": "2026-06-08T07:00:00+00:00",
       "summary": "Introducing the Third Generation of Apple’s Foundation Models&nbsp;&nbsp;Apple Machine Learning Research"
+    },
+    {
+      "title": "World Foundation Models: 10 Use Cases - AIMultiple",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DamlUTzNidFJuaFMxUnd3bGZDZjByXzQteUtFRl9WampYTDBUZGpwQ2JwVUtTcXI1ajRXMWF4dGZFcjVCbW15QVVYVWV1ZUFrV0VYQkh0ZTM?oc=5",
+      "source": "AIMultiple",
+      "published": "2026-12-24T08:00:00+00:00",
+      "summary": "World Foundation Models: 10 Use Cases&nbsp;&nbsp;AIMultiple"
     },
     {
       "title": "A clinical multimodal vision language foundation model with fine-grain explainability - Nature",
@@ -73,13 +73,6 @@
       "summary": "What is a foundation model, and who builds them?&nbsp;&nbsp;CEO Economy"
     },
     {
-      "title": "Introducing Antares: Highly Efficient Open Weight AI Models for Vulnerability Localization - Cisco Blogs",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdEZfMDBtQWp3M1lIcDZNazhRaXZ3al9UMXlYaW9ueVgyRm9BVjc3bkRrdXpSQ0l5TkJMYmpjWGVLQkloTWJPS3lwYWQ2cC05YWQwQ294S1FfcWdrMmk1Nk53Ym5EZWlCMW1aajY0RG85cDUtcW5ZcGZGRjFjakxFdm9JYUNrZ2ZhN25qNGh0QkF1azRSZFppRzZtQWJZMEVGa2M1VmIzQVpteWtFNUNaX0liTFgzSFBaTkE?oc=5",
-      "source": "Cisco Blogs",
-      "published": "2026-07-21T07:00:00+00:00",
-      "summary": "Introducing Antares: Highly Efficient Open Weight AI Models for Vulnerability Localization&nbsp;&nbsp;Cisco Blogs"
-    },
-    {
       "title": "NVIDIA Backs 4 Korean AI Startups at Seoul Forum - shattered.io",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2dMMDlSM0tUbEsxMGxVMnUtSkZiNm1uemN2bjRaUmZxV3JoU2d3MXNTMm9RZjNlb3VDRmpaRjRrRXJVSWRPZ3JnV1dRNnZUVWM5X2U1SExFQWNSVHQ1RlZlVFduWmpqU3o0SlRGYjEwNWdHY3hzVlg2dm5tZW0tTw?oc=5",
       "source": "shattered.io",
@@ -106,6 +99,13 @@
       "source": "The Register",
       "published": "2026-12-02T08:00:00+00:00",
       "summary": "Amazon is back in the LLM race with open-weights Ergo&nbsp;&nbsp;The Register"
+    },
+    {
+      "title": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli - AI at Meta",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Rd2pOUU1CV2NoemxULUp1amQyRU02NkVBUmV1WnJfLVRHV0MyVFFPWl9fMTg3TUhhNFRibG4wbUU0Z2txeWc4MGRkYkdLLUJuMGVUWXh4ZnRJOERieDhNamhpVUxvZktJTENLdkFBVExVR2lmNV9z?oc=5",
+      "source": "AI at Meta",
+      "published": "2026-03-26T07:00:00+00:00",
+      "summary": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli&nbsp;&nbsp;AI at Meta"
     },
     {
       "title": "An open vision-language model for diverse medical applications - Nature",
@@ -143,13 +143,6 @@
       "summary": "POLYT5: an encoder-decoder foundation chemical language model for generative polymer design&nbsp;&nbsp;Nature"
     },
     {
-      "title": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli - AI at Meta",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Rd2pOUU1CV2NoemxULUp1amQyRU02NkVBUmV1WnJfLVRHV0MyVFFPWl9fMTg3TUhhNFRibG4wbUU0Z2txeWc4MGRkYkdLLUJuMGVUWXh4ZnRJOERieDhNamhpVUxvZktJTENLdkFBVExVR2lmNV9z?oc=5",
-      "source": "AI at Meta",
-      "published": "2026-03-26T07:00:00+00:00",
-      "summary": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli&nbsp;&nbsp;AI at Meta"
-    },
-    {
       "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
       "source": "Press Information Bureau",
@@ -176,6 +169,13 @@
       "source": "The Robot Report",
       "published": "2026-05-11T07:00:00+00:00",
       "summary": "RLWRLD releases RLDX-1, a dexterity-first foundation model for robot hands&nbsp;&nbsp;The Robot Report"
+    },
+    {
+      "title": "Mistral AI applies language model architecture to vehicle crash physics - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT05UUlBLZWV3YW81Uk9GNWRPZWZ1VDBzLVRRU2dCcVZ2OTBUa3Y2M2o3R1hVT1ZWdENnWFNjaUtrSEJ0YTd4ZHRadm9SYlNWbkFzUjZVZzlNYXRHZkt3NGd3ZEJEdUlsZ1J2R3AwaklQeVUwM0otcGlKVUFzTFBmRlktQU1yTGh1b2wzbDdiek9lMFBuMS1xamw5RXI?oc=5",
+      "source": "The Decoder",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "Mistral AI applies language model architecture to vehicle crash physics&nbsp;&nbsp;The Decoder"
     }
   ]
 }
