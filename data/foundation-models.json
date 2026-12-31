@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T14:05:46.841595+00:00",
+  "generated": "2026-12-31T23:17:08.750529+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
@@ -38,13 +38,6 @@
       "summary": "Xiaomi Upgrades Robot Foundation Model, 200 Open Tasks Ready Out of the Box, Full Open-Source Release Coming Soon&nbsp;&nbsp;BigGo Finance"
     },
     {
-      "title": "Introducing Geospatial Foundation Models in ArcGIS - Esri",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczVvSlk4Q1RJZlhEc3R2UnYwMmlod0x0N3d3ZTBxUU5CLUxxMl9oVU1oeWtDc0FyM0x6bktaSTlmM1dKUWR6cy1Ncnlia0o1czBKajRSdlJ2VE9ERDZjZG1PdGtsT2pfRUFLUWZpNWpPSEZYZmtycVlPLU4zZjluNFpjUzNDSkMweHNpT1AyazF0SHIyQVFFRVhQQXBkSW81Rjdqcm5HTEFhTU9JbFE?oc=5",
-      "source": "Esri",
-      "published": "2026-07-12T07:00:00+00:00",
-      "summary": "Introducing Geospatial Foundation Models in ArcGIS&nbsp;&nbsp;Esri"
-    },
-    {
       "title": "Introducing TabFM: A zero-shot foundation model for tabular data - Google Research",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREYtTFhQT3lGcDlIMEVnWEJaX3hRLWZNVjNLWXFtWW9ncWxqcS13QzZ1am5yRHpEVG1wWG15dWgxVEUyWW1OVmVEbVpwa1V3S3hFMzEzR0xfdGI1VUhuZ09lYnFna191VUVFejJQdEU2VnZlUG5lLWN6ZENqTHpreE91aXpVNktUT3NYc1VhZl8yUkhpM25FUg?oc=5",
       "source": "Google Research",
@@ -57,6 +50,13 @@
       "source": "App Developer Magazine",
       "published": "2026-12-10T08:00:00+00:00",
       "summary": "Neural Network Foundation Model Theta Debuts&nbsp;&nbsp;App Developer Magazine"
+    },
+    {
+      "title": "Introducing Geospatial Foundation Models in ArcGIS - Esri",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczVvSlk4Q1RJZlhEc3R2UnYwMmlod0x0N3d3ZTBxUU5CLUxxMl9oVU1oeWtDc0FyM0x6bktaSTlmM1dKUWR6cy1Ncnlia0o1czBKajRSdlJ2VE9ERDZjZG1PdGtsT2pfRUFLUWZpNWpPSEZYZmtycVlPLU4zZjluNFpjUzNDSkMweHNpT1AyazF0SHIyQVFFRVhQQXBkSW81Rjdqcm5HTEFhTU9JbFE?oc=5",
+      "source": "Esri",
+      "published": "2026-07-12T07:00:00+00:00",
+      "summary": "Introducing Geospatial Foundation Models in ArcGIS&nbsp;&nbsp;Esri"
     },
     {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI",
@@ -92,6 +92,13 @@
       "source": "TechCrunch",
       "published": "2026-04-02T07:00:00+00:00",
       "summary": "Microsoft takes on AI rivals with three new foundational models&nbsp;&nbsp;TechCrunch"
+    },
+    {
+      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model - MarkTechPost",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRWdCR01ZRkxxc0tuc3BCUUhfYW1jbDlfczBMRTdtQWxZaTZqVk1BOE9LQkluYTZfR1ZPYmxObi1INTFmX1lyWDh2eVJqUU5ZZVEySHBVMHNHTlZaNkpueUVtOWhuSkR6VFcwR2UteFNRWXozbnZncXlPZ3d0QWZZRHNSeDFTQdIBhgFBVV95cUxNRWdCR01ZRkxxc0tuc3BCUUhfYW1jbDlfczBMRTdtQWxZaTZqVk1BOE9LQkluYTZfR1ZPYmxObi1INTFmX1lyWDh2eVJqUU5ZZVEySHBVMHNHTlZaNkpueUVtOWhuSkR6VFcwR2UteFNRWXozbnZncXlPZ3d0QWZZRHNSeDFTQQ?oc=5",
+      "source": "MarkTechPost",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model&nbsp;&nbsp;MarkTechPost"
     },
     {
       "title": "Amazon is back in the LLM race with open-weights Ergo - The Register",
@@ -169,13 +176,6 @@
       "source": "Emergent",
       "published": "2026-12-09T08:00:00+00:00",
       "summary": "Theta: First Foundation Model of Neural Networks&nbsp;&nbsp;Emergent"
-    },
-    {
-      "title": "RLWRLD releases RLDX-1, a dexterity-first foundation model for robot hands - The Robot Report",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzE2aUVaa2FrWGpodm5LNl9zdDVQOXIxSE8wVnFscTZHVW0xLVhCdEdPNXNxeHV1V1pxMmFlUlZHMnZOSmtKNTU3MjhyaFk4UzV2N2RvQ3NyNlNQcFdXMG9mNGRqdjFiNVcyeVJaUi1yWmpLX0loTzlFUGg0ZzB1eTdLRVU4NnVSM2l2MlJRRmljZ0JDZXpjdVFMR0ZhTlcxRkpDX3BEQlE?oc=5",
-      "source": "The Robot Report",
-      "published": "2026-05-11T07:00:00+00:00",
-      "summary": "RLWRLD releases RLDX-1, a dexterity-first foundation model for robot hands&nbsp;&nbsp;The Robot Report"
     }
   ]
 }
