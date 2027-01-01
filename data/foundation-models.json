@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T14:50:19.896468+00:00",
+  "generated": "2027-01-01T23:24:02.515822+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
@@ -94,11 +94,11 @@
       "summary": "Microsoft takes on AI rivals with three new foundational models&nbsp;&nbsp;TechCrunch"
     },
     {
-      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model - MarkTechPost",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRWdCR01ZRkxxc0tuc3BCUUhfYW1jbDlfczBMRTdtQWxZaTZqVk1BOE9LQkluYTZfR1ZPYmxObi1INTFmX1lyWDh2eVJqUU5ZZVEySHBVMHNHTlZaNkpueUVtOWhuSkR6VFcwR2UteFNRWXozbnZncXlPZ3d0QWZZRHNSeDFTQdIBhgFBVV95cUxNRWdCR01ZRkxxc0tuc3BCUUhfYW1jbDlfczBMRTdtQWxZaTZqVk1BOE9LQkluYTZfR1ZPYmxObi1INTFmX1lyWDh2eVJqUU5ZZVEySHBVMHNHTlZaNkpueUVtOWhuSkR6VFcwR2UteFNRWXozbnZncXlPZ3d0QWZZRHNSeDFTQQ?oc=5",
-      "source": "MarkTechPost",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model&nbsp;&nbsp;MarkTechPost"
+      "title": "Amazon is back in the LLM race with open-weights Ergo - The Register",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaXcza3QwZmYxUEQ5MEY4RU5RWHc3YWNGY3k3QkxPbTIzcFRSX0JrX0hKdUVYYWtHbUIxOUpVc3lnNC1Jd1R6MUNGc3lsSk1HM3MxVmdmSU5CMzVhZ0FNNTUyQW80by1uWklhUXA3TlhwM2hnRmlMckRaeWlJZk4ySm9zempDRnM5bWlkanFLaHJwd3N5czd2Tk1KUi1ZNFc4eG5NaFh3QVJYSTdVTWx3?oc=5",
+      "source": "The Register",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "Amazon is back in the LLM race with open-weights Ergo&nbsp;&nbsp;The Register"
     },
     {
       "title": "An open vision-language model for diverse medical applications - Nature",
@@ -150,13 +150,6 @@
       "summary": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli&nbsp;&nbsp;AI at Meta"
     },
     {
-      "title": "Amazon is back in the LLM race with open-weights Ergo - The Register",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaXcza3QwZmYxUEQ5MEY4RU5RWHc3YWNGY3k3QkxPbTIzcFRSX0JrX0hKdUVYYWtHbUIxOUpVc3lnNC1Jd1R6MUNGc3lsSk1HM3MxVmdmSU5CMzVhZ0FNNTUyQW80by1uWklhUXA3TlhwM2hnRmlMckRaeWlJZk4ySm9zempDRnM5bWlkanFLaHJwd3N5czd2Tk1KUi1ZNFc4eG5NaFh3QVJYSTdVTWx3?oc=5",
-      "source": "The Register",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Amazon is back in the LLM race with open-weights Ergo&nbsp;&nbsp;The Register"
-    },
-    {
       "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - www.pib.gov.in",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
       "source": "www.pib.gov.in",
@@ -176,6 +169,13 @@
       "source": "The Robot Report",
       "published": "2026-05-11T07:00:00+00:00",
       "summary": "RLWRLD releases RLDX-1, a dexterity-first foundation model for robot hands&nbsp;&nbsp;The Robot Report"
+    },
+    {
+      "title": "Theta: First Foundation Model of Neural Networks - Emergent",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXVG5IdTBraS1iTGRzdmNUQ2RpVUVsT2U4bGJ0dEp1NDRsVmhDOEtOczdkTjI4TkFQNnhnblNrRG5XVUhvc283YUYxTHU0cXVacWhBWVRMbWNueDhWQ3FyX3AyT2RCOFpqRTUwLW5maGkxbjR2TW5nLQ?oc=5",
+      "source": "Emergent",
+      "published": "2026-12-09T08:00:00+00:00",
+      "summary": "Theta: First Foundation Model of Neural Networks&nbsp;&nbsp;Emergent"
     }
   ]
 }
