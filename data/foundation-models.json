@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T23:17:08.750529+00:00",
+  "generated": "2027-01-01T05:58:24.370692+00:00",
   "query": "foundation model OR large language model release",
   "articles": [
     {
@@ -94,18 +94,11 @@
       "summary": "Microsoft takes on AI rivals with three new foundational models&nbsp;&nbsp;TechCrunch"
     },
     {
-      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model - MarkTechPost",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRWdCR01ZRkxxc0tuc3BCUUhfYW1jbDlfczBMRTdtQWxZaTZqVk1BOE9LQkluYTZfR1ZPYmxObi1INTFmX1lyWDh2eVJqUU5ZZVEySHBVMHNHTlZaNkpueUVtOWhuSkR6VFcwR2UteFNRWXozbnZncXlPZ3d0QWZZRHNSeDFTQdIBhgFBVV95cUxNRWdCR01ZRkxxc0tuc3BCUUhfYW1jbDlfczBMRTdtQWxZaTZqVk1BOE9LQkluYTZfR1ZPYmxObi1INTFmX1lyWDh2eVJqUU5ZZVEySHBVMHNHTlZaNkpueUVtOWhuSkR6VFcwR2UteFNRWXozbnZncXlPZ3d0QWZZRHNSeDFTQQ?oc=5",
-      "source": "MarkTechPost",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model&nbsp;&nbsp;MarkTechPost"
-    },
-    {
-      "title": "Amazon is back in the LLM race with open-weights Ergo - The Register",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaXcza3QwZmYxUEQ5MEY4RU5RWHc3YWNGY3k3QkxPbTIzcFRSX0JrX0hKdUVYYWtHbUIxOUpVc3lnNC1Jd1R6MUNGc3lsSk1HM3MxVmdmSU5CMzVhZ0FNNTUyQW80by1uWklhUXA3TlhwM2hnRmlMckRaeWlJZk4ySm9zempDRnM5bWlkanFLaHJwd3N5czd2Tk1KUi1ZNFc4eG5NaFh3QVJYSTdVTWx3?oc=5",
-      "source": "The Register",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Amazon is back in the LLM race with open-weights Ergo&nbsp;&nbsp;The Register"
+      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+      "source": "Mistral AI",
+      "published": "2026-12-03T14:28:28+00:00",
+      "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model&nbsp;&nbsp;Mistral AI"
     },
     {
       "title": "An open vision-language model for diverse medical applications - Nature",
@@ -150,6 +143,13 @@
       "summary": "A disease-centric vision-language foundation model for precision oncology in kidney cancer&nbsp;&nbsp;Nature"
     },
     {
+      "title": "Amazon is back in the LLM race with open-weights Ergo - The Register",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaXcza3QwZmYxUEQ5MEY4RU5RWHc3YWNGY3k3QkxPbTIzcFRSX0JrX0hKdUVYYWtHbUIxOUpVc3lnNC1Jd1R6MUNGc3lsSk1HM3MxVmdmSU5CMzVhZ0FNNTUyQW80by1uWklhUXA3TlhwM2hnRmlMckRaeWlJZk4ySm9zempDRnM5bWlkanFLaHJwd3N5czd2Tk1KUi1ZNFc4eG5NaFh3QVJYSTdVTWx3?oc=5",
+      "source": "The Register",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "Amazon is back in the LLM race with open-weights Ergo&nbsp;&nbsp;The Register"
+    },
+    {
       "title": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli - AI at Meta",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Rd2pOUU1CV2NoemxULUp1amQyRU02NkVBUmV1WnJfLVRHV0MyVFFPWl9fMTg3TUhhNFRibG4wbUU0Z2txeWc4MGRkYkdLLUJuMGVUWXh4ZnRJOERieDhNamhpVUxvZktJTENLdkFBVExVR2lmNV9z?oc=5",
       "source": "AI at Meta",
@@ -157,11 +157,11 @@
       "summary": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli&nbsp;&nbsp;AI at Meta"
     },
     {
-      "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - Press Information Bureau",
+      "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities - www.pib.gov.in",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNnotSC1HM0g3YUVoc0picWpXY3BNaExCcllWN1UtNlgtNzlaSmhudzR5SWZ6VlJSci1EczVRUURiTEx2TDlqcVc3Yk9kbzhWZ0ZSQk1fX09UQlpZUElscGtFZF9IUTJa?oc=5",
-      "source": "Press Information Bureau",
+      "source": "www.pib.gov.in",
       "published": "2026-11-26T08:00:00+00:00",
-      "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;Press Information Bureau"
+      "summary": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities&nbsp;&nbsp;www.pib.gov.in"
     },
     {
       "title": "Decipher-MR: a vision-language foundation model for 3D MRI representations - Nature",
