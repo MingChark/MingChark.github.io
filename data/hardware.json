@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T05:58:24.370692+00:00",
+  "generated": "2027-01-01T14:50:19.896468+00:00",
   "query": "AI hardware OR AI chips OR GPU accelerator (Nvidia OR AMD OR TPU)",
   "articles": [
     {
@@ -10,11 +10,11 @@
       "summary": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test&nbsp;&nbsp;24/7 Wall St."
     },
     {
-      "title": "Beyond Nvidia: AI Chip Competition Is Rewriting Memory Demand - Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVBGcWpCamRycUJ2Q2ZkeW9tNWk4SHMzcE0tWUZoN2M5ckVlVDV6Rm1DdDJ6NTFxZU9pM1lQcHdtSkRCaExSN1VfcXlJT1F2TG05RFNoRy1GMjRLbklZX0JQWjM0eFdsdzRvSjNIbmQtVVlTblZ4bnlXN0UwaEZVbQ?oc=5",
-      "source": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
-      "published": "2026-12-31T02:31:06+00:00",
-      "summary": "Beyond Nvidia: AI Chip Competition Is Rewriting Memory Demand&nbsp;&nbsp;Dr. Robert Castellano's Semiconductor Deep Dive Newsletter"
+      "title": "Google TPUs to Match Nvidia in 2027: 4 Systems, 0 Prices - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUjFjVkZjaWFtbTd1X05Xci1HRU9XMjFFZ180ejVlU2pPOEh4Yi14cVlYRjFuWWkyM0NMeVdfdkMzMHM1VjFSMWNqTVlxWXZlRERtYXBEZUxxbWY5VUVOdVA0Z0FiTWRDSnd4aHpwSFhfRkZCVnkzY0w1YzN5MzRmMThSeHI5TFdRak5BNEJpankwaHZFZ2h3X1RIMEo4QQ?oc=5",
+      "source": "shattered.io",
+      "published": "2027-01-01T10:00:00+00:00",
+      "summary": "Google TPUs to Match Nvidia in 2027: 4 Systems, 0 Prices&nbsp;&nbsp;shattered.io"
     },
     {
       "title": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027 - Yahoo Finance",
@@ -24,32 +24,18 @@
       "summary": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027&nbsp;&nbsp;Yahoo Finance"
     },
     {
-      "title": "TechInsights obtains Huawei Ascend 950PR and AMD EPYC 9006 chips for teardown - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBUWV5LVlINmR1VWMyemd0MlJBam9OZVFWM2pWNlQ0aXlJQ2tQbGMycVZST1gyRllRMi1WUU84bW52aVFJVGJ4al9kOWtNWnRLb0hseWd6YjdZckN1dEtULXNnZTBmck14VWtEdG9VeUVDUjNUc1RuZ2xhR2NtRE0?oc=5",
-      "source": "Crypto Briefing",
-      "published": "2026-12-31T16:54:10+00:00",
-      "summary": "TechInsights obtains Huawei Ascend 950PR and AMD EPYC 9006 chips for teardown&nbsp;&nbsp;Crypto Briefing"
+      "title": "Beyond Nvidia: AI Chip Competition Is Rewriting Memory Demand - Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVBGcWpCamRycUJ2Q2ZkeW9tNWk4SHMzcE0tWUZoN2M5ckVlVDV6Rm1DdDJ6NTFxZU9pM1lQcHdtSkRCaExSN1VfcXlJT1F2TG05RFNoRy1GMjRLbklZX0JQWjM0eFdsdzRvSjNIbmQtVVlTblZ4bnlXN0UwaEZVbQ?oc=5",
+      "source": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
+      "published": "2026-12-31T02:31:06+00:00",
+      "summary": "Beyond Nvidia: AI Chip Competition Is Rewriting Memory Demand&nbsp;&nbsp;Dr. Robert Castellano's Semiconductor Deep Dive Newsletter"
     },
     {
-      "title": "Intel Explorer Island GPU: Xe5 Leak, 0 Confirmations - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUld1STdUc000VVRma2FTZ2ZJTGpGX05HdnhleTJIQm1mZTJFTFRvVWR4dTZYblJsNDF2WkRfbkhVLXRKSE1HUTdCMF8zR0lyNHFVUEJ4YzF3cUdtblM1dnlVczBEYl9HTndiQjBadzZuakE1T3FRR01mZWEyY0NTaWdLQzA?oc=5",
-      "source": "shattered.io",
-      "published": "2026-12-31T07:20:43+00:00",
-      "summary": "Intel Explorer Island GPU: Xe5 Leak, 0 Confirmations&nbsp;&nbsp;shattered.io"
-    },
-    {
-      "title": "Nvidia and 3 AI Infrastructure Stocks for Data Center Growth - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQjF0UU5KRGY4VTlQclk3RnJKNHp2THVLdjZoS2hzT2RsWWIzVnNWVTItVGh5WEdaOGs4ZlQtalJWUmRQWFd6MTQ2M2hVOE5QTGhkRF9ZLU96WVh3QklEMWdHTHBES0QtUGlMUWFWc1A1SlJUR2d2Q1RhREdLRHNNYTc4Q21laFhiakR0NldSZFFhZlhZZ0xMbk5EcjNOUXFoR0pnMWpnSXhBWGd5RGlIYnVsQ1RYNUVHNFp1aFNWZmNVUXc4YU9sd25wajlPYlg0ZHRidlo5dVRSSXPSAeABQVVfeXFMTzd5TXdnUzFlNUF0VjUzc2xrSmtTYWx6cElvODN5QkJWcl9sbHhPZTJ5MmRrYzhMNGdfc1NDYXhYSUIwMXVweXV0TDF6aGxPVkd6ZVI1dWJhcUJHQ21nZWJwZFFDUnIyQXZFdFlrclN4WU5MNnNfbTh5anFRTEVxRkhkbElnQ1hqRlhkOURRMXBfcUJiVHI5Nkw1aTA3bTJfT3BoUER1YzF4UHNKa1JfbzBaUzlwempzWm5JVUxaVEpQQzFiQl8wcFF0aXJQd0Z3V1Jsc2dyLVotekZGODVaVWE?oc=5",
-      "source": "Simply Wall St",
-      "published": "2027-01-01T00:13:42+00:00",
-      "summary": "Nvidia and 3 AI Infrastructure Stocks for Data Center Growth&nbsp;&nbsp;Simply Wall St"
-    },
-    {
-      "title": "Epoch AI: Nvidia holds 63% of AI chip compute share as Google hits 25% - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVV9fQW1LTkpHNjVuT3g2NUJzZ1pDMkY4bGRVQTBPeXZabVhNNXJWOFpZQXZzUjhSY3RPd21ZczJHSFA4MU5ubXk4QXF6WTRaejJXNjM3NVVGS1ljSXdkY3A3d2FFOGNwNDFiR3Voa0JFMmhGM3NNaGtyU0NhN0g4XzhtUDdVeFNWcDgxM0h1U1lKQQ?oc=5",
-      "source": "MLQ.ai",
-      "published": "2026-12-31T14:10:54+00:00",
-      "summary": "Epoch AI: Nvidia holds 63% of AI chip compute share as Google hits 25%&nbsp;&nbsp;MLQ.ai"
+      "title": "Nvidia AI Chips Use 6-9% of Global EUV Capacity in 2026 | AI Weekly - AI Weekly",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXdzM2dHU0pUVW5iX2M0Mml2UVN5T2ZBajR4aWk5OE45MnhIclZ4SmtVR0VwWUt5YlpWT1hxMThJNmE4S3ZxLXo2alZBUU1MenBJdFlER1dRWmJwQ2tOZzNGaE9oTlJacEVma2RNRHY3bWNUTktVMnNNWkJEV2t6bUtQTHVRY0N4?oc=5",
+      "source": "AI Weekly",
+      "published": "2026-12-28T10:59:45+00:00",
+      "summary": "Nvidia AI Chips Use 6-9% of Global EUV Capacity in 2026 | AI Weekly&nbsp;&nbsp;AI Weekly"
     },
     {
       "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI - Tom's Hardware",
@@ -66,39 +52,11 @@
       "summary": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?&nbsp;&nbsp;The Motley Fool"
     },
     {
-      "title": "AMD: A Broader AI Opportunity Makes The Pullback Attractive (NASDAQ:AMD) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRllvZzRfTTZVZEhWR2RwQUpJbEpuMEpETnpzc1d2Y1RzMnZTNW1UWVNDc0R5eDY4WGNOZ0xjRnRCRVhsdlc2VTRjZTBMeEFmSGdnY3c2dEMwTjRHaHlRTU1MdUZ2aHpLSmYwcXotZ3NTZVYyTGpGRm9RaG5ucXlRMXFBeUtsdnNBMHJwUmFkallsdWNtVU41RGNncDQxZC00?oc=5",
-      "source": "Seeking Alpha",
-      "published": "2026-12-29T16:35:16+00:00",
-      "summary": "AMD: A Broader AI Opportunity Makes The Pullback Attractive (NASDAQ:AMD)&nbsp;&nbsp;Seeking Alpha"
-    },
-    {
-      "title": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so - Invezz",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYk1BVFphX3A5azRlTHlDYlRvZl9TTGRMckFKcE0tY25ja1cwTTNLWkE3SzFSYTh2XzU4YS0wVFdZQ2RDbHVaLTBQN2hxWndEYmFIdjdacDcxR1BjYnpKVE5nTjhrSHpMSlZQQy1LZFNxTjA0M1B0WEFsOGFkTlMweFZEeTNSOWZ3QkItNzlQZnBpcXc4U2FfWUw3dGV0YVhHOG5ZRXRXWGRPMHc?oc=5",
-      "source": "Invezz",
-      "published": "2026-12-29T12:07:15+00:00",
-      "summary": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so&nbsp;&nbsp;Invezz"
-    },
-    {
       "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance - Nikkei Asia",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5",
       "source": "Nikkei Asia",
       "published": "2026-12-27T16:17:00+00:00",
       "summary": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance&nbsp;&nbsp;Nikkei Asia"
-    },
-    {
-      "title": "Microsoft Maia 200 Runs Copilot as Nvidia Rubin Racks Reach Azure: AI Inference Chip Competition Grows - Windows Forum",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNamRPbVBtbjZxdHQzdVRrX2RJNXZKNzVvb24wRU83Z1p5ZTkwdGZFX0tpUUtjZnlOWk5LcFVpMVh5bG95VjNwX1dmeEx0VlFmMElhTFp0bWtLRDFoRmg5RWlLRWNScVdwMDdvTlJ5WmtrZFJ2bmh3cVA1M3c4QzVOUzlTODJhSnoxd0w5S2JXNDRYSE8xcVE1b0xVOC1ReVRGU2tIMml6dzhlS1FHOUR1cVRvUUI0UmgxUVdldkNmN0tfcFZjakhBMURhcmJwM2ltajQyZG13?oc=5",
-      "source": "Windows Forum",
-      "published": "2026-12-31T01:12:35+00:00",
-      "summary": "Microsoft Maia 200 Runs Copilot as Nvidia Rubin Racks Reach Azure: AI Inference Chip Competition Grows&nbsp;&nbsp;Windows Forum"
-    },
-    {
-      "title": "Nvidia's Customers Turn to Google and AMD Chips: Is CUDA Losing Its Moat? - Coinpaper",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbS1XaXNmWUVvNU5QZm9YVGQ2VlBZbmpPcGEyNkFkS0ZFMkhKdUFWUFo4SEhEMF9QNHR2eVVCX1VFNlEtRHZOdGptTmVRdVFaODRWZVlUcnhpTzk1MVh2bEk0MzZMT3V5SERuMlZabDV1S0Q5bkVPVEtoeTh3SWZMblg5cU5fVGdmM3RBUWZCM3VnRm1DQnQ4ZWlpX2p5WEF0?oc=5",
-      "source": "Coinpaper",
-      "published": "2026-12-30T01:55:51+00:00",
-      "summary": "Nvidia's Customers Turn to Google and AMD Chips: Is CUDA Losing Its Moat?&nbsp;&nbsp;Coinpaper"
     },
     {
       "title": "How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents | NVIDIA Technical Blog - NVIDIA Developer",
@@ -108,53 +66,39 @@
       "summary": "How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents | NVIDIA Technical Blog&nbsp;&nbsp;NVIDIA Developer"
     },
     {
-      "title": "The 10 Hottest AI Chips Of 2026 - CRN",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFRia1dOZzNIZTB5Z2N4MzU1WjVpR2U1TVNYOElnR2dfa1JIaHJJbjBrQmlIa2NjY1B6Rk04Vy1uZHNWRERFcTdnTkFhMXVEWVhvNEh6QXNwR2xnOW9vbFZYTmZUMUg3WGxTaUhDWFJSY2FnLU92WUVfLXNpZEloZEFRV1kyYnVFeWItcw?oc=5",
-      "source": "CRN",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "The 10 Hottest AI Chips Of 2026&nbsp;&nbsp;CRN"
+      "title": "AMD's New AI GPU Could Finally Challenge Nvidia's Market Dominance - NoobFeed",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VUF3VnZ3dzZ1TVpWeW1KV2lkTl9rZm5fcWpINDdQWk53MHoyTTFaS1llX0RXWWo5a1N1Y2ZHODRvOWc4WU5PWkxoYmpDakdibGpOSEE5QnhSaE5WMExIOHpuVFVSdTFpQWc?oc=5",
+      "source": "NoobFeed",
+      "published": "2026-12-26T23:20:44+00:00",
+      "summary": "AMD's New AI GPU Could Finally Challenge Nvidia's Market Dominance&nbsp;&nbsp;NoobFeed"
     },
     {
-      "title": "Microsoft challenges Nvidia with new Maia 300 AI chip promising 40% greater efficiency - Ynetnews",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TaW9GR0FyMklyc3piSVNLNDRRcEZ5M09yaXpaR3EzV05aUlZoRXEzQ2Q2X3I1bTBDZUg1NDJtaFE5RkNScl9XMG40cHFGRWZaakVJX3ozZzRZV3YzQ0R2MGR0b3FmZUw3bl9veA?oc=5",
-      "source": "Ynetnews",
-      "published": "2026-12-10T08:00:00+00:00",
-      "summary": "Microsoft challenges Nvidia with new Maia 300 AI chip promising 40% greater efficiency&nbsp;&nbsp;Ynetnews"
+      "title": "Nvidia's Customers Turn to Google and AMD Chips: Is CUDA Losing Its Moat? - Coinpaper",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbS1XaXNmWUVvNU5QZm9YVGQ2VlBZbmpPcGEyNkFkS0ZFMkhKdUFWUFo4SEhEMF9QNHR2eVVCX1VFNlEtRHZOdGptTmVRdVFaODRWZVlUcnhpTzk1MVh2bEk0MzZMT3V5SERuMlZabDV1S0Q5bkVPVEtoeTh3SWZMblg5cU5fVGdmM3RBUWZCM3VnRm1DQnQ4ZWlpX2p5WEF0?oc=5",
+      "source": "Coinpaper",
+      "published": "2026-12-30T01:55:51+00:00",
+      "summary": "Nvidia's Customers Turn to Google and AMD Chips: Is CUDA Losing Its Moat?&nbsp;&nbsp;Coinpaper"
     },
     {
-      "title": "Nvidia and 2 AI Chip Stocks in Focus After Intel China Orders - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQlozQjQ1MF9nSFNqUktxeUlZMTRvNnRMdVRqRS1qeWNQeGl6bzQzME9zRUQxMjJjd3hVbTZael9xNE5Xd240ZXJaV2JNTlV3SjcxQUlKU3lId1Y1Wmt5RXUyNTZYbzhxRVlUYW9QcWRfbGJtcVFsRDRHX3ZlcG5oMDRETy1ZZ2hOR1RjR0U1Qng?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T08:00:00+00:00",
-      "summary": "Nvidia and 2 AI Chip Stocks in Focus After Intel China Orders&nbsp;&nbsp;Yahoo Finance"
+      "title": "GPU scarcity gives four alt AI accelerator makers a hearing at SC26 - news.lavx.hu",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkpLUFpERHMtVTItNi1mMlRLTEVFR3hPT2tONmhxWEJESWprN1JDcmdpbmstRW9fUk1hTGNkQktYeFJvV20wRUlqYWdLbWhQNlZBcmV3dFdydmZHVTNBUVpIZjBFdmU3OFpFb1dTa3hjTXlNR3ZzcDUxLWk1elRRTVdfLXRkUVB0dFprQVhVWnJEakYtQ2EwdHFVUlg?oc=5",
+      "source": "news.lavx.hu",
+      "published": "2027-01-01T10:46:45+00:00",
+      "summary": "GPU scarcity gives four alt AI accelerator makers a hearing at SC26&nbsp;&nbsp;news.lavx.hu"
     },
     {
-      "title": "Custom AI Chips to Outship GPUs in 2027: 25M Units - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWRyemt6Q1QxOG1rbkVNYWlFaGxFdUJoUHliWklNblMtMGhLLWRNaGJBMjN2ZjAyT3RPOEdNU0VaSk8yQlFhaGg5YTNzSVZQb3FwVUJ6WnZQRmJzTFFFcU1RaGlTMlQ1RGs4Y2FmRy1ZcWpzRnFBU2RzVy1fdDJEVjlvZHJUUi02ZFZoLVVwRzZHV2p4YmRiU0wwVDk?oc=5",
-      "source": "shattered.io",
-      "published": "2026-12-23T08:00:00+00:00",
-      "summary": "Custom AI Chips to Outship GPUs in 2027: 25M Units&nbsp;&nbsp;shattered.io"
+      "title": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so - Invezz",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYk1BVFphX3A5azRlTHlDYlRvZl9TTGRMckFKcE0tY25ja1cwTTNLWkE3SzFSYTh2XzU4YS0wVFdZQ2RDbHVaLTBQN2hxWndEYmFIdjdacDcxR1BjYnpKVE5nTjhrSHpMSlZQQy1LZFNxTjA0M1B0WEFsOGFkTlMweFZEeTNSOWZ3QkItNzlQZnBpcXc4U2FfWUw3dGV0YVhHOG5ZRXRXWGRPMHc?oc=5",
+      "source": "Invezz",
+      "published": "2026-12-29T12:07:15+00:00",
+      "summary": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so&nbsp;&nbsp;Invezz"
     },
     {
-      "title": "Nvidia's China AI-chip share falls as Huawei closes gap, report finds - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ2lCcTJZLWVsU3NJWjJRV2xZd0RXM1NtbWNnQUtfb1RsSjlNVmFEWnVxYVJ5Y0pXS0lWV284NlVCWkp2Qy1jbm5na2ZFeE5BYmNlWFVaVGttNElacjE1SGlaeVBOc1J5Z042bUlOS3JPbWpHcloxVDF5X3B2NG5hSEdCcHp0SGswU3d5VWNNWE02bE1KS0VyTVROTlJxUTRFUzNQM3hrbERWWWh5X21pSFg2ajBBOG02cXdzS1UyV09MY0k?oc=5",
-      "source": "Reuters",
-      "published": "2026-10-12T07:00:00+00:00",
-      "summary": "Nvidia's China AI-chip share falls as Huawei closes gap, report finds&nbsp;&nbsp;Reuters"
-    },
-    {
-      "title": "Broadcom CEO Says Custom Chips Are Stealing Share From Nvidia GPUs. Here Is What It Means for 2027 - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44WEo1aGpEM21VTkwyNDJzc3N3M2E0anlNWmVWTWhuZEtRU3ZEUmNLYm55d19rZTRpcTlUZWtLSWZtMVhnT1g4RkJndGxxdE1QclEtUHpOQjZtdVA4dlRHOFo1Q284SjhjbVJaRWljMGpyNHRiaXc?oc=5",
-      "source": "BigGo Finance",
-      "published": "2026-12-30T06:05:00+00:00",
-      "summary": "Broadcom CEO Says Custom Chips Are Stealing Share From Nvidia GPUs. Here Is What It Means for 2027&nbsp;&nbsp;BigGo Finance"
-    },
-    {
-      "title": "GPU vs TPU vs NPU: 4 AI Chip Camps Compared [2026] - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWbTc2bzFtMG5pelZtOUdyVUJDM01kNm9naG1VdjlwSW1FNl9KYTNUcHpuRGZ0QTF0NzdieU1Hc25nM0w1YThIdVVZQmszTGwtLU5ZbFJkOWdrTGg5ckpyaVc2T3A2LUt1ajVMalQ2Ni1FaDhvZmc?oc=5",
-      "source": "shattered.io",
-      "published": "2026-11-26T08:00:00+00:00",
-      "summary": "GPU vs TPU vs NPU: 4 AI Chip Camps Compared [2026]&nbsp;&nbsp;shattered.io"
+      "title": "TechInsights obtains Huawei Ascend 950PR and AMD EPYC 9006 chips for teardown - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBUWV5LVlINmR1VWMyemd0MlJBam9OZVFWM2pWNlQ0aXlJQ2tQbGMycVZST1gyRllRMi1WUU84bW52aVFJVGJ4al9kOWtNWnRLb0hseWd6YjdZckN1dEtULXNnZTBmck14VWtEdG9VeUVDUjNUc1RuZ2xhR2NtRE0?oc=5",
+      "source": "Crypto Briefing",
+      "published": "2026-12-31T16:54:10+00:00",
+      "summary": "TechInsights obtains Huawei Ascend 950PR and AMD EPYC 9006 chips for teardown&nbsp;&nbsp;Crypto Briefing"
     },
     {
       "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators - Google for Developers Blog",
@@ -164,6 +108,55 @@
       "summary": "Run Gemma 4 faster on desktop with new LiteRT accelerators&nbsp;&nbsp;Google for Developers Blog"
     },
     {
+      "title": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1FSX29BS245c0tjZVR6UElrbURFbWVORGlEelFZYTFGUkFPRWdjSFJhcjF2YVNTRjdTa2NYX3lmdlUzUENNWG0yZFBFRFB5cGFlaVV3QkxCTm1Gdmh4d2ZWNFhINFVCTU1JYW9PUFpNYWpMMzFNSjA4bGxMdVZ4RDFweThsaHh4S2tpV29PUVRyWmVhb1pVWVBQRXE4SHFFX0Vkbno2allVRC1kU19PVUttUnFZeDRfOW5EXw?oc=5",
+      "source": "SiliconANGLE",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform&nbsp;&nbsp;SiliconANGLE"
+    },
+    {
+      "title": "Custom AI Chips to Outship GPUs in 2027: 25M Units - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWRyemt6Q1QxOG1rbkVNYWlFaGxFdUJoUHliWklNblMtMGhLLWRNaGJBMjN2ZjAyT3RPOEdNU0VaSk8yQlFhaGg5YTNzSVZQb3FwVUJ6WnZQRmJzTFFFcU1RaGlTMlQ1RGs4Y2FmRy1ZcWpzRnFBU2RzVy1fdDJEVjlvZHJUUi02ZFZoLVVwRzZHV2p4YmRiU0wwVDk?oc=5",
+      "source": "shattered.io",
+      "published": "2026-12-23T08:00:00+00:00",
+      "summary": "Custom AI Chips to Outship GPUs in 2027: 25M Units&nbsp;&nbsp;shattered.io"
+    },
+    {
+      "title": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory | NVIDIA Technical Blog - NVIDIA Developer",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWNVcnZJbFJvVWlUZjFEOUladm5ad0lmZTZnSmE0TjFSRGFiQzB5XzBVRUpTNVdTMzk2ZUlsOXFyWHRIaTFMX09rdTNyZFRuNm1nbkowQ2RLTDlxdUhxZXd1clRxT3RQV0ZLUmxBWjJTenV0N1FZaXZwRTZfaDI4dzJ0MmxlN3RoUzJ1ZHpfNnRZQTRFa00zQUhuODhjT2JpV0pCLUw2VThCUzJ5RUNYa1g5bnNqUQ?oc=5",
+      "source": "NVIDIA Developer",
+      "published": "2026-11-11T08:00:00+00:00",
+      "summary": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory | NVIDIA Technical Blog&nbsp;&nbsp;NVIDIA Developer"
+    },
+    {
+      "title": "GPU vs TPU vs NPU: 4 AI Chip Camps Compared [2026] - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWbTc2bzFtMG5pelZtOUdyVUJDM01kNm9naG1VdjlwSW1FNl9KYTNUcHpuRGZ0QTF0NzdieU1Hc25nM0w1YThIdVVZQmszTGwtLU5ZbFJkOWdrTGg5ckpyaVc2T3A2LUt1ajVMalQ2Ni1FaDhvZmc?oc=5",
+      "source": "shattered.io",
+      "published": "2026-11-26T08:00:00+00:00",
+      "summary": "GPU vs TPU vs NPU: 4 AI Chip Camps Compared [2026]&nbsp;&nbsp;shattered.io"
+    },
+    {
+      "title": "Microsoft Maia 200 Runs Copilot as Nvidia Rubin Racks Reach Azure: AI Inference Chip Competition Grows - Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNamRPbVBtbjZxdHQzdVRrX2RJNXZKNzVvb24wRU83Z1p5ZTkwdGZFX0tpUUtjZnlOWk5LcFVpMVh5bG95VjNwX1dmeEx0VlFmMElhTFp0bWtLRDFoRmg5RWlLRWNScVdwMDdvTlJ5WmtrZFJ2bmh3cVA1M3c4QzVOUzlTODJhSnoxd0w5S2JXNDRYSE8xcVE1b0xVOC1ReVRGU2tIMml6dzhlS1FHOUR1cVRvUUI0UmgxUVdldkNmN0tfcFZjakhBMURhcmJwM2ltajQyZG13?oc=5",
+      "source": "Windows Forum",
+      "published": "2026-12-31T01:12:35+00:00",
+      "summary": "Microsoft Maia 200 Runs Copilot as Nvidia Rubin Racks Reach Azure: AI Inference Chip Competition Grows&nbsp;&nbsp;Windows Forum"
+    },
+    {
+      "title": "Broadcom CEO Says Custom Chips Are Stealing Share From Nvidia GPUs. Here Is What It Means for 2027 - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44WEo1aGpEM21VTkwyNDJzc3N3M2E0anlNWmVWTWhuZEtRU3ZEUmNLYm55d19rZTRpcTlUZWtLSWZtMVhnT1g4RkJndGxxdE1QclEtUHpOQjZtdVA4dlRHOFo1Q284SjhjbVJaRWljMGpyNHRiaXc?oc=5",
+      "source": "BigGo Finance",
+      "published": "2026-12-30T06:05:00+00:00",
+      "summary": "Broadcom CEO Says Custom Chips Are Stealing Share From Nvidia GPUs. Here Is What It Means for 2027&nbsp;&nbsp;BigGo Finance"
+    },
+    {
+      "title": "DeepSeek Trains AI Model Using Nvidia and Huawei Chips - The Daily Inqilab",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUoyUWJqa2c1V21halJtS0liM3FlUWoxRngxdXJWcF9CdDBmTkVnaHItU2lkWGc2SDFwd3hGN2dLMUxlMU5paWdiRlhDWG91TU9vWUY0SVBxRGhMQVJiZ3B3ekM5YUdEY013SDlIdGxCVjdCaDFQelhBcjE3djhiQmhLeXJwdVhxN1Nr?oc=5",
+      "source": "The Daily Inqilab",
+      "published": "2027-01-01T06:36:50+00:00",
+      "summary": "DeepSeek Trains AI Model Using Nvidia and Huawei Chips&nbsp;&nbsp;The Daily Inqilab"
+    },
+    {
       "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUTc2ZWhFRERWX0M4WWdoVDhnM2h1VzR6ZjR1OURfQ19qTWlhR1M3RjZ6dG5KSDZGRUxRS01vNWFvTmE2SXR1d0JWWlAydEFGSFBwNURxTzZfY0J2ZVFsZXJGUl9QLVVWUzM3Zl84c1dySy1DOW5xcjIwNGdoRXhIWjh4LTZEOTBOZHZJZFRHVmZzdw?oc=5",
       "source": "Nasdaq",
@@ -171,11 +164,18 @@
       "summary": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?&nbsp;&nbsp;Nasdaq"
     },
     {
-      "title": "What’s new in AI infrastructure and orchestration in December - Google Cloud",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEJLWXRCYmZVWWdnRnoyMUh4dWktaWJEV1NJenBuRTNfMWQyd1RXTkx0V0wycnJFbmxxNHFnZFBsWFZKdl9SN1dXUjFTbVJ4Q1VYbjZCM0ZPMWNDcmRoM3R3ZmZNTUt4TE9vdHpEQTZFSF9oUXg5aXVZWEZhTGVJeURWOXBJaHF4MzE0N21TMW0tZmNTTUtXT19MUl8?oc=5",
-      "source": "Google Cloud",
-      "published": "2026-12-22T08:00:00+00:00",
-      "summary": "What’s new in AI infrastructure and orchestration in December&nbsp;&nbsp;Google Cloud"
+      "title": "Epoch AI: Nvidia holds 63% of AI chip compute share as Google hits 25% - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVV9fQW1LTkpHNjVuT3g2NUJzZ1pDMkY4bGRVQTBPeXZabVhNNXJWOFpZQXZzUjhSY3RPd21ZczJHSFA4MU5ubXk4QXF6WTRaejJXNjM3NVVGS1ljSXdkY3A3d2FFOGNwNDFiR3Voa0JFMmhGM3NNaGtyU0NhN0g4XzhtUDdVeFNWcDgxM0h1U1lKQQ?oc=5",
+      "source": "MLQ.ai",
+      "published": "2026-12-31T14:10:54+00:00",
+      "summary": "Epoch AI: Nvidia holds 63% of AI chip compute share as Google hits 25%&nbsp;&nbsp;MLQ.ai"
+    },
+    {
+      "title": "Microsoft challenges Nvidia with new Maia 300 AI chip promising 40% greater efficiency - Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TaW9GR0FyMklyc3piSVNLNDRRcEZ5M09yaXpaR3EzV05aUlZoRXEzQ2Q2X3I1bTBDZUg1NDJtaFE5RkNScl9XMG40cHFGRWZaakVJX3ozZzRZV3YzQ0R2MGR0b3FmZUw3bl9veA?oc=5",
+      "source": "Ynetnews",
+      "published": "2026-12-10T08:00:00+00:00",
+      "summary": "Microsoft challenges Nvidia with new Maia 300 AI chip promising 40% greater efficiency&nbsp;&nbsp;Ynetnews"
     }
   ]
 }
