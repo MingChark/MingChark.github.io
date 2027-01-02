@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T05:29:06.180439+00:00",
+  "generated": "2027-01-02T13:16:50.127681+00:00",
   "query": "AI hardware OR AI chips OR GPU accelerator (Nvidia OR AMD OR TPU)",
   "articles": [
     {
@@ -17,6 +17,13 @@
       "summary": "Beyond Nvidia: AI Chip Competition Is Rewriting Memory Demand&nbsp;&nbsp;Dr. Robert Castellano's Semiconductor Deep Dive Newsletter"
     },
     {
+      "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims — the green team slid slightly but still provided over 62% of AI compute - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOclE0VkI2TXBMZEZvMTNpeW1DVnRucVMzZ0htR2VYR3VpR2xkTnFZR3BQZWM1RzRLRUtnbFM5cU9KTS1IUGJTcEdSWkNaY2dqQWd4QlNhT29NVDZyNG41X2pKRmhWZzZoWF9LOGhIU1FLaGUyZTZpRUZYaVZUZGVSbVkwUmx4TkJ3a0ZWWC1xdm9yNDRHVmlJVHlHMFo4a2hZb1Q1bU1UVnB2ZjNOWWZXY1RwdkhKNDlBcHcxMmZsNHdfNkxaWDNPQld0Y3A5SXFvZTBiZENDUzNxVjRRS1d6aWhMX1dUTDZVbnZ6T1IxT2dLbF9qTVBBbTVNUEVNWlFGQzd4eER4eV9oUU1Ra2hpa2dkNmtkMXFNaUFkYVF6Wk9vUDB3c0h6dFowbHdHRm5XMXNWYmo5OWxidjNpemdiZmdiSXk0SzhOYnQzYTNmQVlOLXJSaERnYl9qclpwTU8zWnBBdXRuUjBhcTdoMEI3clNIanVibGM?oc=5",
+      "source": "Tom's Hardware",
+      "published": "2027-01-01T15:00:00+00:00",
+      "summary": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims — the green team slid slightly but still provided over 62% of AI compute&nbsp;&nbsp;Tom's Hardware"
+    },
+    {
       "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb25lZ0tXZHZfTHkwa2RENUlPZ1BpR3NzbXNULWR6TlRaYmV2UXh2TU1yV1R6djRETE5GZmpHVWxUaTZ5aHF2QmU0Um1kQUVxTUU3TFptQWxwWVRGZkZOcnpGdGJkSk52bkFoX3FualJJenB2bDZmR3JNWWlQNWVDdW1aY3YyU0NWemh2V0FfRjhVLU1kd2t5S2dCM3d1dDdVZXJQVUMtY1dOZw?oc=5",
       "source": "Nasdaq",
@@ -24,18 +31,18 @@
       "summary": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout&nbsp;&nbsp;Nasdaq"
     },
     {
-      "title": "Google TPUs to Match Nvidia in 2027: 4 Systems, 0 Prices - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUjFjVkZjaWFtbTd1X05Xci1HRU9XMjFFZ180ejVlU2pPOEh4Yi14cVlYRjFuWWkyM0NMeVdfdkMzMHM1VjFSMWNqTVlxWXZlRERtYXBEZUxxbWY5VUVOdVA0Z0FiTWRDSnd4aHpwSFhfRkZCVnkzY0w1YzN5MzRmMThSeHI5TFdRak5BNEJpankwaHZFZ2h3X1RIMEo4QQ?oc=5",
-      "source": "shattered.io",
-      "published": "2027-01-01T10:05:54+00:00",
-      "summary": "Google TPUs to Match Nvidia in 2027: 4 Systems, 0 Prices&nbsp;&nbsp;shattered.io"
-    },
-    {
       "title": "The rise of the alt AI accelerators - The Register",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaHZYWXpZYU5ic0tDSThxeVV3dnkwZXViYUdRMEYxMVlSblNIQTdIUEJoZ2tNVnRYSDRFSVNCZ3laYmE4dGVOUHhqVl92TDNTaTl2SFVpaVdsRkcyemRqSFV0YWVEenp6UHJ5bkZqRVliZ21uckp6SUROZVZhZEVlQmhqZWxDZ2lZZEIxeWdoVQ?oc=5",
       "source": "The Register",
       "published": "2027-01-01T09:14:00+00:00",
       "summary": "The rise of the alt AI accelerators&nbsp;&nbsp;The Register"
+    },
+    {
+      "title": "Google TPUs to Match Nvidia in 2027: 4 Systems, 0 Prices - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUjFjVkZjaWFtbTd1X05Xci1HRU9XMjFFZ180ejVlU2pPOEh4Yi14cVlYRjFuWWkyM0NMeVdfdkMzMHM1VjFSMWNqTVlxWXZlRERtYXBEZUxxbWY5VUVOdVA0Z0FiTWRDSnd4aHpwSFhfRkZCVnkzY0w1YzN5MzRmMThSeHI5TFdRak5BNEJpankwaHZFZ2h3X1RIMEo4QQ?oc=5",
+      "source": "shattered.io",
+      "published": "2027-01-01T10:05:54+00:00",
+      "summary": "Google TPUs to Match Nvidia in 2027: 4 Systems, 0 Prices&nbsp;&nbsp;shattered.io"
     },
     {
       "title": "Nvidia AI Chips Use 6-9% of Global EUV Capacity in 2026 | AI Weekly - AI Weekly",
@@ -50,13 +57,6 @@
       "source": "Nikkei Asia",
       "published": "2026-12-27T16:17:00+00:00",
       "summary": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance&nbsp;&nbsp;Nikkei Asia"
-    },
-    {
-      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQb2hkTEZWUTBDWlNVS0ppTThEZlBfMHdMcU8zcmd4enc1YUdIZUJyN2hKX2lMWkczUzdlMUNVLUZJM2x5YVpvS2J4RmtNamNOZ2ZkM0ZDVC16MTJKcnQ5anBzQVNLUjhYUzhTRHVvWjdWM0IyNXdtU0hkVlU0OFBzUjhRdEFLbHJzdjhfeEFTRGp5Um9GYlRhNU1pZ1RqNkJGblBIVFNTcDJTcjRWT0NIVy12Y0VIRk5EZzl0YjhKeE9uYmI0M2dzN09SWE5FcTBCeV8wRDRCSFJ3WUxMUlJoeElFS3JvMmtJV3R6azZMaTl6RUpTel9pcGpOaW5DMlIyN1g1Zl9EN1oydjFHTGZpbTJ3ZkNudHNSR1B2ZTRrVXRmWW9nMlY2N1hR?oc=5",
-      "source": "Tom's Hardware",
-      "published": "2026-12-29T19:59:46+00:00",
-      "summary": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI&nbsp;&nbsp;Tom's Hardware"
     },
     {
       "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? - The Motley Fool",
@@ -80,13 +80,6 @@
       "summary": "Nvidia's Customers Turn to Google and AMD Chips: Is CUDA Losing Its Moat?&nbsp;&nbsp;Coinpaper"
     },
     {
-      "title": "AMD's New AI GPU Could Finally Challenge Nvidia's Market Dominance - NoobFeed",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VUF3VnZ3dzZ1TVpWeW1KV2lkTl9rZm5fcWpINDdQWk53MHoyTTFaS1llX0RXWWo5a1N1Y2ZHODRvOWc4WU5PWkxoYmpDakdibGpOSEE5QnhSaE5WMExIOHpuVFVSdTFpQWc?oc=5",
-      "source": "NoobFeed",
-      "published": "2026-12-26T23:20:44+00:00",
-      "summary": "AMD's New AI GPU Could Finally Challenge Nvidia's Market Dominance&nbsp;&nbsp;NoobFeed"
-    },
-    {
       "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators - Google for Developers Blog",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXRvelhhaUhrZkVweUI0VDdIZHZOMXk4SVdwaXp6Z21TZXIxU3B2TVNIb1VybXNpaGdoQm1qTVhqU2pablJ1Zm00eDhZeVcySmhpNHFnbW53R25jMkN1WFJ5OXJ3R3JuN3JMdTRWY1NiZ0tTU0d1WEhicEtzbDZQRmI3MEZ1SmVWbUx0TUhtQVVUTG9HY2lSOA?oc=5",
       "source": "Google for Developers Blog",
@@ -101,18 +94,25 @@
       "summary": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform&nbsp;&nbsp;SiliconANGLE"
     },
     {
-      "title": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so - Invezz",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcTBJcTJibjJLNTJEX0F1bWhpVi1xbnd6NFltdGktYXVVM3paWGJmWnh0MmxNVjg1ZkxVZGhnV0o1R3lJc2NyUjZ6cl82ZkU2YlNYbTJVMXZpZzFsNzlKZUJOLW5fVzB1bm9rWE1tZ3Y0MVdYNGlqclJwWE9HSHdfVGRXWWtiWDlDWG5Obk4yRmxwV0ExWjhVY0t2U3BlRGRYQjEwajlIZUxUa0U0SlJn?oc=5",
-      "source": "Invezz",
-      "published": "2026-12-29T12:26:03+00:00",
-      "summary": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so&nbsp;&nbsp;Invezz"
+      "title": "Nvidia (NVDA) Has Lost Its China AI Accelerator Market - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXBrdnEtYnZLWk95RmJjZlRTeFR2ZjZDaGM5dDR4VW9KNWdDZjRjTmJidlY0eWExNVJVYUZ2NGJlNlo3NXZYMzFTZkhYeUU4ZC1RSGUzMXhLYkdkRUZXMEt5bVJRY1E0LW52Z0QzaWFYRTE3bDh1SVBMWnRNZUs0dndHVXBXdmZkYjBoRWFsX0p6RG8?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-10-25T07:00:00+00:00",
+      "summary": "Nvidia (NVDA) Has Lost Its China AI Accelerator Market&nbsp;&nbsp;Yahoo Finance"
     },
     {
-      "title": "Microsoft Maia 200 Runs Copilot as Nvidia Rubin Racks Reach Azure: AI Inference Chip Competition Grows - Windows Forum",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNamRPbVBtbjZxdHQzdVRrX2RJNXZKNzVvb24wRU83Z1p5ZTkwdGZFX0tpUUtjZnlOWk5LcFVpMVh5bG95VjNwX1dmeEx0VlFmMElhTFp0bWtLRDFoRmg5RWlLRWNScVdwMDdvTlJ5WmtrZFJ2bmh3cVA1M3c4QzVOUzlTODJhSnoxd0w5S2JXNDRYSE8xcVE1b0xVOC1ReVRGU2tIMml6dzhlS1FHOUR1cVRvUUI0UmgxUVdldkNmN0tfcFZjakhBMURhcmJwM2ltajQyZG13?oc=5",
-      "source": "Windows Forum",
-      "published": "2026-12-31T01:12:35+00:00",
-      "summary": "Microsoft Maia 200 Runs Copilot as Nvidia Rubin Racks Reach Azure: AI Inference Chip Competition Grows&nbsp;&nbsp;Windows Forum"
+      "title": "AMD's New AI GPU Could Finally Challenge Nvidia's Market Dominance - NoobFeed",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VUF3VnZ3dzZ1TVpWeW1KV2lkTl9rZm5fcWpINDdQWk53MHoyTTFaS1llX0RXWWo5a1N1Y2ZHODRvOWc4WU5PWkxoYmpDakdibGpOSEE5QnhSaE5WMExIOHpuVFVSdTFpQWc?oc=5",
+      "source": "NoobFeed",
+      "published": "2026-12-26T23:20:44+00:00",
+      "summary": "AMD's New AI GPU Could Finally Challenge Nvidia's Market Dominance&nbsp;&nbsp;NoobFeed"
+    },
+    {
+      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQb2hkTEZWUTBDWlNVS0ppTThEZlBfMHdMcU8zcmd4enc1YUdIZUJyN2hKX2lMWkczUzdlMUNVLUZJM2x5YVpvS2J4RmtNamNOZ2ZkM0ZDVC16MTJKcnQ5anBzQVNLUjhYUzhTRHVvWjdWM0IyNXdtU0hkVlU0OFBzUjhRdEFLbHJzdjhfeEFTRGp5Um9GYlRhNU1pZ1RqNkJGblBIVFNTcDJTcjRWT0NIVy12Y0VIRk5EZzl0YjhKeE9uYmI0M2dzN09SWE5FcTBCeV8wRDRCSFJ3WUxMUlJoeElFS3JvMmtJV3R6azZMaTl6RUpTel9pcGpOaW5DMlIyN1g1Zl9EN1oydjFHTGZpbTJ3ZkNudHNSR1B2ZTRrVXRmWW9nMlY2N1hR?oc=5",
+      "source": "Tom's Hardware",
+      "published": "2026-12-29T19:59:46+00:00",
+      "summary": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI&nbsp;&nbsp;Tom's Hardware"
     },
     {
       "title": "Custom AI Chips to Outship GPUs in 2027: 25M Units - shattered.io",
@@ -136,6 +136,27 @@
       "summary": "GPU vs TPU vs NPU: 4 AI Chip Camps Compared [2026]&nbsp;&nbsp;shattered.io"
     },
     {
+      "title": "Dell boosts AI Data Platform with Nvidia GPU acceleration - IT Pro",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXdnRDBSa2lGWVAwQnZtR05oZ1R2Z2tqWmVmRExHdGktc2VTM0ZtUGx4TzhWUWdkRXQ4NlVoejNvS3htTDVSblNudXVEOHJ1anBXS1dJaU55Q3E4YXdlT0FkQ1lnNjV3WUxXdExPTEtJaXB1bWFERUl4UnNMZ3pUV1VsVGFvd2ZPYVJlQlQ0amRGVWFqMUxXc0hYRkItX3VBeFRfdGVkYzFHVDVKdWc?oc=5",
+      "source": "IT Pro",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Dell boosts AI Data Platform with Nvidia GPU acceleration&nbsp;&nbsp;IT Pro"
+    },
+    {
+      "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "2026-12-19T08:00:00+00:00",
+      "summary": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments&nbsp;&nbsp;24/7 Wall St."
+    },
+    {
+      "title": "Microsoft Maia 200 Runs Copilot as Nvidia Rubin Racks Reach Azure: AI Inference Chip Competition Grows - Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNamRPbVBtbjZxdHQzdVRrX2RJNXZKNzVvb24wRU83Z1p5ZTkwdGZFX0tpUUtjZnlOWk5LcFVpMVh5bG95VjNwX1dmeEx0VlFmMElhTFp0bWtLRDFoRmg5RWlLRWNScVdwMDdvTlJ5WmtrZFJ2bmh3cVA1M3c4QzVOUzlTODJhSnoxd0w5S2JXNDRYSE8xcVE1b0xVOC1ReVRGU2tIMml6dzhlS1FHOUR1cVRvUUI0UmgxUVdldkNmN0tfcFZjakhBMURhcmJwM2ltajQyZG13?oc=5",
+      "source": "Windows Forum",
+      "published": "2026-12-31T01:12:35+00:00",
+      "summary": "Microsoft Maia 200 Runs Copilot as Nvidia Rubin Racks Reach Azure: AI Inference Chip Competition Grows&nbsp;&nbsp;Windows Forum"
+    },
+    {
       "title": "Epoch AI: Nvidia holds 63% of AI chip compute share as Google hits 25% - MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVV9fQW1LTkpHNjVuT3g2NUJzZ1pDMkY4bGRVQTBPeXZabVhNNXJWOFpZQXZzUjhSY3RPd21ZczJHSFA4MU5ubXk4QXF6WTRaejJXNjM3NVVGS1ljSXdkY3A3d2FFOGNwNDFiR3Voa0JFMmhGM3NNaGtyU0NhN0g4XzhtUDdVeFNWcDgxM0h1U1lKQQ?oc=5",
       "source": "MLQ.ai",
@@ -155,27 +176,6 @@
       "source": "Ynetnews",
       "published": "2026-12-10T08:00:00+00:00",
       "summary": "Microsoft challenges Nvidia with new Maia 300 AI chip promising 40% greater efficiency&nbsp;&nbsp;Ynetnews"
-    },
-    {
-      "title": "DeepSeek Trains AI Model Using Nvidia and Huawei Chips - The Daily Inqilab",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUoyUWJqa2c1V21halJtS0liM3FlUWoxRngxdXJWcF9CdDBmTkVnaHItU2lkWGc2SDFwd3hGN2dLMUxlMU5paWdiRlhDWG91TU9vWUY0SVBxRGhMQVJiZ3B3ekM5YUdEY013SDlIdGxCVjdCaDFQelhBcjE3djhiQmhLeXJwdVhxN1Nr?oc=5",
-      "source": "The Daily Inqilab",
-      "published": "2027-01-01T19:07:47+00:00",
-      "summary": "DeepSeek Trains AI Model Using Nvidia and Huawei Chips&nbsp;&nbsp;The Daily Inqilab"
-    },
-    {
-      "title": "Intel could land $22 billion in AI chip sales as Nvidia retreats from China - TechSpot",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdTZ3eHlJQUtJOWxTbzdEaEJjYkwxMmZiNGVaLVgxanVxdXF2aGlpdDNtUV80eXluU3Q4dWJUeERlUE11cTFhR0YycEVqTnlJZ1NHUUFIVllQN1NTdkV3V3VEcXRYMTFQMXQ0ZmZ6MjNvdmxzZ1VFYzBzRGVIbHVva0VnNVo0MzZoYUZV?oc=5",
-      "source": "TechSpot",
-      "published": "2026-12-23T12:28:00+00:00",
-      "summary": "Intel could land $22 billion in AI chip sales as Nvidia retreats from China&nbsp;&nbsp;TechSpot"
-    },
-    {
-      "title": "Dell boosts AI Data Platform with Nvidia GPU acceleration - IT Pro",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXdnRDBSa2lGWVAwQnZtR05oZ1R2Z2tqWmVmRExHdGktc2VTM0ZtUGx4TzhWUWdkRXQ4NlVoejNvS3htTDVSblNudXVEOHJ1anBXS1dJaU55Q3E4YXdlT0FkQ1lnNjV3WUxXdExPTEtJaXB1bWFERUl4UnNMZ3pUV1VsVGFvd2ZPYVJlQlQ0amRGVWFqMUxXc0hYRkItX3VBeFRfdGVkYzFHVDVKdWc?oc=5",
-      "source": "IT Pro",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "Dell boosts AI Data Platform with Nvidia GPU acceleration&nbsp;&nbsp;IT Pro"
     }
   ]
 }
